@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T22:50:50.457Z",
-  "reportDate": "2026-11-28",
+  "generatedAt": "2026-11-29T00:11:19.306Z",
+  "reportDate": "2026-11-29",
   "mode": "fred-api+market-supplements",
   "source": {
     "name": "FRED",
@@ -10,9 +10,9 @@
   "headline": "나스닥 주도 강세, 10년물 4.94% · VIX 23.81",
   "subheadline": "FRED+시장시세 기반 브리핑 · 자료 상태 양호 · 정상 발행",
   "reportCalendar": {
-    "reportDate": "2026-11-28",
+    "reportDate": "2026-11-29",
     "reportTimeZone": "Asia/Seoul",
-    "generatedAt": "2026-11-27T22:50:50.457Z",
+    "generatedAt": "2026-11-29T00:11:19.306Z",
     "usEquityReferenceDate": "2026-11-27",
     "latestUsEquityDate": "2026-11-27",
     "usEquityStatus": "prior-session",
@@ -49,7 +49,7 @@
         "DCOILBRENTEU": "2026-11-27"
       }
     },
-    "note": "한국시간 2026-11-28 발행본의 미국 주식 기준일은 2026-11-27다. 주말·휴장 또는 공급자 갱신 지연 때는 개별 지표 관측일을 함께 확인해야 한다."
+    "note": "한국시간 2026-11-29 발행본의 미국 주식 기준일은 2026-11-27다. 주말·휴장 또는 공급자 갱신 지연 때는 개별 지표 관측일을 함께 확인해야 한다."
   },
   "highlights": [
     "오늘의 요약: 나스닥 주도 강세. 금리 상승 압력, 투자심리 개선 확인 조합이다.",
@@ -73,7 +73,7 @@
       "해석 유의: 주요 지표 기준일은 보고서 작성에 무리가 없는 상태다."
     ],
     "dataQuality": {
-      "reportDate": "2026-11-28",
+      "reportDate": "2026-11-29",
       "score": 100,
       "confidence": "high",
       "confidenceLabel": "자료 상태 양호",
@@ -165,7 +165,7 @@
     "qualityLine": "주요 지표의 기준일은 보고서 작성에 무리가 없는 수준이다."
   },
   "freshnessSummary": {
-    "reportDate": "2026-11-28",
+    "reportDate": "2026-11-29",
     "status": "healthy",
     "freshCount": 14,
     "delayedCount": 0,
@@ -173,9 +173,9 @@
     "items": []
   },
   "marketSupplementMeta": {
-    "generatedAt": "2026-11-27T22:50:50.457Z",
+    "generatedAt": "2026-11-29T00:11:19.306Z",
     "available": 12,
-    "applied": 9,
+    "applied": 8,
     "replacements": [
       {
         "id": "SP500",
@@ -185,15 +185,6 @@
         "toDate": "2026-11-27",
         "source": "Naver Finance world index API",
         "sourceSymbol": ".INX"
-      },
-      {
-        "id": "NASDAQCOM",
-        "label": "나스닥종합지수",
-        "policy": "replace",
-        "fromDate": "2026-11-25",
-        "toDate": "2026-11-27",
-        "source": "Naver Finance world index API",
-        "sourceSymbol": ".IXIC"
       },
       {
         "id": "DGS2",
@@ -263,7 +254,7 @@
   "notes": [
     "주요 지표의 기준일은 보고서 작성에 무리가 없는 수준이다.",
     "현재 선택한 핵심 시리즈는 모두 허용한 최신 범위 안에 들어왔다.",
-    "FRED 기준일이 늦은 9개 지표는 Yahoo Finance 시장 종가/대용 시세로 최신성을 보강했다.",
+    "FRED 기준일이 늦은 8개 지표는 Yahoo Finance 시장 종가/대용 시세로 최신성을 보강했다.",
     "핵심 시계열은 FRED API의 fred/series/observations 엔드포인트를 기준으로 가져온다.",
     "주식지수와 변동성 계열 일부는 FRED 안에서도 원 데이터 공급자의 별도 저작권/사용 조건이 붙을 수 있으니 공개 배포 전 각 시리즈 노트를 확인해야 한다.",
     "뉴스·실적·정책 이벤트를 붙이지 않은 규칙 기반 해석이므로, 원인 설명은 실시간 헤드라인과 함께 교차 확인해야 한다."
@@ -293,14 +284,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance world index API",
             "sourceSymbol": ".INX",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-11-27T22:50:39.637Z"
+            "fetchedAt": "2026-11-29T00:11:08.295Z"
           },
           "fredReference": {
             "latestValue": 7182.78,
@@ -319,31 +310,17 @@
           "latestValue": 24129.5,
           "previousValue": 23585.8,
           "absoluteChange": 543.7,
-          "percentChange": 2.31,
+          "percentChange": 2.3052,
           "observationDate": "2026-11-27",
-          "previousObservationDate": null,
-          "sourceUrl": "https://m.stock.naver.com/worldstock/index/.IXIC",
-          "mode": "market-supplement",
+          "previousObservationDate": "2026-11-25",
+          "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM",
+          "mode": "fred-api",
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
-          },
-          "marketSupplement": {
-            "source": "Naver Finance world index API",
-            "sourceSymbol": ".IXIC",
-            "replacementPolicy": "replace",
-            "note": null,
-            "fetchedAt": "2026-11-27T22:50:39.922Z"
-          },
-          "fredReference": {
-            "latestValue": 23585.8,
-            "previousValue": 23733.54,
-            "observationDate": "2026-11-25",
-            "previousObservationDate": "2026-11-24",
-            "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQCOM"
+            "referenceDate": "2026-11-29"
           }
         },
         {
@@ -365,7 +342,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         }
       ]
@@ -394,7 +371,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         },
         {
@@ -416,7 +393,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         },
         {
@@ -443,7 +420,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         }
       ]
@@ -472,14 +449,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "U.S. Treasury Daily Treasury Rates XML",
             "sourceSymbol": "BC_2YEAR",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-11-27T22:50:41.641Z"
+            "fetchedAt": "2026-11-29T00:11:10.006Z"
           },
           "fredReference": {
             "latestValue": 4.61,
@@ -508,14 +485,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "U.S. Treasury Daily Treasury Rates XML",
             "sourceSymbol": "BC_10YEAR",
             "replacementPolicy": "replace",
             "note": "미 재무부 Daily Treasury Rates를 우선 사용하고 실패 시 ^TNX 대용 시세를 쓴다.",
-            "fetchedAt": "2026-11-27T22:50:41.641Z"
+            "fetchedAt": "2026-11-29T00:11:10.006Z"
           },
           "fredReference": {
             "latestValue": 4.85,
@@ -544,7 +521,7 @@
             "status": "fresh",
             "businessDaysOld": 1,
             "label": "허용 범위 1영업일",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         },
         {
@@ -567,7 +544,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         }
       ]
@@ -596,14 +573,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance world index API",
             "sourceSymbol": ".VIX",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-11-27T22:50:40.336Z"
+            "fetchedAt": "2026-11-29T00:11:09.120Z"
           },
           "fredReference": {
             "latestValue": 26.8,
@@ -639,14 +616,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance exchange API",
             "sourceSymbol": "FX_USDKRW",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-11-27T22:50:41.922Z"
+            "fetchedAt": "2026-11-29T00:11:10.338Z"
           },
           "fredReference": {
             "latestValue": 1342.41,
@@ -675,7 +652,7 @@
             "status": "fresh",
             "businessDaysOld": 5,
             "label": "허용 범위 5영업일",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           }
         },
         {
@@ -697,14 +674,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance exchange API",
             "sourceSymbol": "FX_USDKRW/FX_JPYKRW",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-11-27T22:50:42.573Z"
+            "fetchedAt": "2026-11-29T00:11:10.969Z"
           },
           "fredReference": {
             "latestValue": 158.76,
@@ -740,14 +717,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance market index API",
             "sourceSymbol": "CLcv1",
             "replacementPolicy": "proxy",
             "note": "FRED WTI 현물 지연 시 NYMEX WTI 근월물 종가를 최신 시장 대용치로 쓴다.",
-            "fetchedAt": "2026-11-27T22:50:42.854Z"
+            "fetchedAt": "2026-11-29T00:11:11.303Z"
           },
           "fredReference": {
             "latestValue": 82.24,
@@ -763,10 +740,10 @@
           "group": "commodities",
           "format": "usd",
           "decimals": 2,
-          "latestValue": 95.27,
+          "latestValue": 95.44,
           "previousValue": 96.57,
-          "absoluteChange": -1.3,
-          "percentChange": -1.35,
+          "absoluteChange": -1.13,
+          "percentChange": -1.17,
           "observationDate": "2026-11-27",
           "previousObservationDate": null,
           "sourceUrl": "https://m.stock.naver.com/marketindex/energy/LCOcv1",
@@ -776,14 +753,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-11-28"
+            "referenceDate": "2026-11-29"
           },
           "marketSupplement": {
             "source": "Naver Finance market index API",
             "sourceSymbol": "LCOcv1",
             "replacementPolicy": "proxy",
             "note": "FRED Brent 현물 지연 시 ICE Brent 근월물 종가를 최신 시장 대용치로 쓴다.",
-            "fetchedAt": "2026-11-27T22:50:42.980Z"
+            "fetchedAt": "2026-11-29T00:11:11.459Z"
           },
           "fredReference": {
             "latestValue": 91.8,
@@ -797,8 +774,8 @@
     }
   ],
   "contextEnrichment": {
-    "generatedAt": "2026-11-27T22:50:51.528Z",
-    "today": "2026-11-28",
+    "generatedAt": "2026-11-29T00:11:20.292Z",
+    "today": "2026-11-29",
     "model": "gemini-2.5-flash",
     "sectorEtfs": {
       "items": [
@@ -811,7 +788,7 @@
         },
         {
           "ticker": "XLK",
-          "percentChange": -0.8,
+          "percentChange": -0.79,
           "label": "미국 기술 ETF",
           "close": 155.79,
           "observationDate": "2026-11-25"
@@ -825,10 +802,10 @@
         },
         {
           "ticker": "SOXX",
-          "percentChange": -0.5,
+          "percentChange": 4.76,
           "label": "미국 반도체 ETF",
-          "close": 127.98,
-          "observationDate": "2026-11-25"
+          "close": 134.07,
+          "observationDate": "2026-11-27"
         },
         {
           "ticker": "XLV",
@@ -842,27 +819,27 @@
           "percentChange": 0.67,
           "label": "미국 필수소비재 ETF",
           "close": 90.46,
-          "observationDate": "2026-11-25"
+          "observationDate": "2026-11-23"
         },
         {
           "ticker": "XLY",
-          "percentChange": -0.2,
+          "percentChange": 2.11,
           "label": "미국 임의소비재 ETF",
-          "close": 117.49,
-          "observationDate": "2026-11-25"
+          "close": 119.97,
+          "observationDate": "2026-11-27"
         },
         {
           "ticker": "XLI",
-          "percentChange": 0.83,
+          "percentChange": 1.6,
           "label": "미국 산업재 ETF",
-          "close": 162.95,
-          "observationDate": "2026-11-25"
+          "close": 165.56,
+          "observationDate": "2026-11-27"
         },
         {
           "ticker": "XLU",
-          "percentChange": 0.48,
+          "percentChange": 0.3,
           "label": "미국 유틸리티 ETF",
-          "close": 43.61,
+          "close": 43.55,
           "observationDate": "2026-11-27"
         },
         {
@@ -875,48 +852,155 @@
       ],
       "groundingSources": [
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ8F-MhQub19x2Nn8mwXaH9C2WWk2IFjsZdh1BelosJLBAR-qkPiiihe7nfXTdUBDxULuuNtl9bEiqagxkah7DhQ0WoYKdZfi8Ri4c6-HlF3adaFw99ZjJ_mkqLvjvEkKegCeGcGFWd1XwS1009ub7R0dtLD0=",
-          "title": "barchart.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjwSnjswuerdRVsMGMwcQcTD3wZ7JWBUtakp9pIsgYVbZcmsSMhkFqjJwsge_5kE9pT-pYlrcl0OAXpTmKr6QcATH8cPPLheTPA44Iuhuhft7iLOHbh-VaQ4pZEMmSK8O0mzkG5w==",
-          "title": "stockanalysis.com"
-        },
-        {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIQGlrVVbh9vmY_V55DwfDrwhaX-lVyWSBcd893MC7VlORKAzOLD_C9OUi0tprB1vSH6Jd8YNv-aslw9xV_vYe6PgdgLFLHX4CP_SGJYtWMrwKwGTPzJI2aXd3YGwZUbj5n4Hl8xmDGhWdTJM=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEobRQ1NY3_J0TGFnsG3LXLjPBfS66x6FGBzJwdmhI-5i-RSnamjB3WaHRw83XglnAQOTEiHKgaQlDGWISB-P1zDvvQpJOAI8Ri0EeKHYg5_QlcMN-ABDzJNype0UAUmsbceZ2KDvdl4lV7Ze9lMKSMOm_tk0iDdQ==",
           "title": "marketchameleon.com"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMju8Rt_KVDRto53HyBxvXOoRKOdTogLLFt9O1HPnphFpX54BIfyei4GVywwa-pJ8CzSoXmXKvOpOl_cqFjJZeqHtW6syhdUw7Lkdf3wWXezVEZuKqatchm0V4jN32siIudMBp1w==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOuYBRTeZpI-D5LbQK9K__Bk0eAukF88JF3aRME8wdwbr4eBlC9s_lGif8h1mPttybAlqfF4cbC0i2mYrClLq19CtsbH2j3_Uojq_tqtdbmGzAdHOklOcljqLopDId8leao9zvqYI7ON0FaLZjL6pWsm9-wJE=",
+          "title": "barchart.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2M8kE55GbeJOVsvsZJOnluG2qQdVFErDqNt2OGpYCIMLBOww4xgG7ruxZAKkHmIGItaiYGVgzTvQ7q8HhgZfnTiViDW74MrB9J4ur_pRy7HGxQ_QKDUArAeO48V4YHXcfA_C7Gi3HKW72dKMw-Scg790ZeXbThbWXozWsqG5MN_me6zgb5y9rIOOA",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsd9Y7adtmfyakog_pudmBZjJFfUdWDeqdefiR8xdAM7PUlzKPQbmD1LTnSZr6zQxuqosTXdYsQCxb8ZaVjlMtKkPqtMZFHQKFv7k4Q5kZ0GUpoorJuN7KuKRBDsrqkT6VK2DxQA==",
           "title": "stockanalysis.com"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHDByLyw6WUnAsv-Mn1gvwwhNNPO7fM51hHlf7a4uJdoDQD4gRaNujpxXA-r7MnkLNiy5sELlrnAxRp62EKiJGIpcT3azwX4i5qmA2ds2JdSdU_Y9dEqZn1dyWUdf8agNtnB1kg8wC_kNOvyk=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR7ZlHpCgrKg2mO6jFHV-FZnSv61ZTapzeZXuUuK1y2Ib7mofB8-qKKdix3D9TjAaNt9c2qBTa2rqRk8jzpbqdPWXQJNmhX5-ywWwKoccNEpjo9hF58lAj2fcmH3yl2GTcwgvsE1xzpve4M38=",
           "title": "marketchameleon.com"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW8Fy2bF3Dc0g9IMWdO8cJADJdIFPEz5k4vKy3uLvy24CZR2jVsbToRleqwlDGTuJCk88KqGGmTo5xKmVGzgi_G5Rs-4eOxdsDDt2fkNNlCAXOFNjbhjgh7-Jj5IX1gX1lZyonCwfg6UGQc5O-4CPHv7btBXw=",
-          "title": "barchart.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0V80azQr-ycv_LGuVH3Np2dtxheRA1H9gfoHpMCV7FoL0OKXzjwaZ3Y3dJgfvYvCmXk_DP4kOI46G-I4ffLnERFB51idBIpUtPk4yHjxBNoef5WcPtYSs00c7z7tC4YsKamtNttWsN8o3",
+          "title": "morningstar.com"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_bJH4TwQ_a4OzRuGuT_ly1Wr2l4G66isT4-UU2ly6OSUDo1jmRWBH_TSLpmunenrdOtl8_2Y7VSpcktf3ycB9ciafXtI8foGeihY_Xlq5GIEuczsRAn0-Y9cZDZSKrGJQYIJhEQ==",
-          "title": "barchart.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERdGlXacdAchse-mzLUX0B9I65kVIsad_UiYzcuAOci0HLOLLeGt4QFhJn_ch0-cEYGbi6g4f9NKjyznQ-IfC7Ji3U1VhIa8j-TMvNASlyMbVMWfIU-rGeGqtybYl_tlLU1lI5q2vg85YR73g=",
+          "title": "marketchameleon.com"
         },
         {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd9IyiQbWj2qfZQA7ga7SdyGzpJm3tZSONR5aVu2Y9puDeOSXmv-NxXzLKYJZZ2ornKZt5Xmw9LdwtUXRmMgmTMCZyAoFz95kqtZhvC-ID0hXihoZcD4n1pUNA_VsHnlYYYM9XigeObKt8ksMIdG20xMe8dz5uF5I=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWiM1P_RqlLK6DGY8Eb7c0T-BxJedC--IcL45ulYAtr20FFAucOp3LZ-1_XhVh3XG9A7AXueU6nA1OvPI8jeBfJrGgNS_p1qyt0Xb1UvpxyYg-p3xhXox5qMsG47R_DZ-UxgDRtPHqrg0-LXkT8L78qiA3QeuDH50=",
           "title": "marketchameleon.com"
         }
       ],
-      "fetchedAt": "2026-11-27T22:51:14.048Z"
+      "fetchedAt": "2026-11-29T00:11:42.386Z"
+    },
+    "eventCalendar": {
+      "events": [
+        {
+          "date": "2026-11-29",
+          "category": "korean-macro",
+          "name": "산업 생산 (YoY) (10월)",
+          "consensus": "N/A",
+          "importance": "medium",
+          "whyItMatters": "This data reflects the output of Korean factories and mines, indicating the overall health of the industrial sector."
+        },
+        {
+          "date": "2026-11-29",
+          "category": "geopolitical",
+          "name": "OPEC 회의",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "This full ministerial meeting will set OPEC+ policy for 2027, significantly impacting global oil supply and prices."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "economic-data",
+          "name": "ISM Manufacturing PMI (11월)",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "This report provides an early look at the health of the manufacturing sector, a key component of the US economy."
+        },
+        {
+          "date": "2026-12-01",
+          "category": "economic-data",
+          "name": "JOLTS Job Openings (10월)",
+          "consensus": "N/A",
+          "importance": "medium",
+          "whyItMatters": "The Job Openings and Labor Turnover Survey (JOLTS) indicates labor demand, offering insights into the tightness of the job market."
+        },
+        {
+          "date": "2026-12-04",
+          "category": "economic-data",
+          "name": "Nonfarm Payrolls (11월)",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "This is a crucial indicator of US labor market health, significantly influencing Federal Reserve policy decisions."
+        },
+        {
+          "date": "2026-12-09",
+          "category": "fomc",
+          "name": "FOMC 정책 결정 발표",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "The Federal Open Market Committee's decision on interest rates is a major market mover, impacting borrowing costs and economic growth."
+        },
+        {
+          "date": "2026-12-10",
+          "category": "economic-data",
+          "name": "CPI (11월)",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "The Consumer Price Index is a key measure of inflation, directly affecting purchasing power and the Fed's monetary policy stance."
+        },
+        {
+          "date": "2026-12-10",
+          "category": "economic-data",
+          "name": "Core CPI (11월)",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "Excluding volatile food and energy prices, Core CPI provides a clearer picture of underlying inflation trends."
+        },
+        {
+          "date": "2026-12-15",
+          "category": "korean-macro",
+          "name": "한국은행 금융통화위원회 정책금리 결정",
+          "consensus": "N/A",
+          "importance": "high",
+          "whyItMatters": "The Bank of Korea's decision on its base rate is crucial for the Korean economy, impacting lending, inflation, and the value of the won."
+        }
+      ],
+      "groundingSources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0JZfdUctz8ofc3YgvekuitdrHeaWqQaBZVXIVsbr6jYk6peumCToMeZDtJgSFki0jAKDIVC8gByNFUTAu7pRp54p1esz2bua4q4BaufCzNQ14OrRpGrczIC4ENjiyh1V8c-DAbh9XlOpYa0E3Lsc=",
+          "title": "stockmarketwatch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ7c1OdgnaRyev84Wb8ohuU_mn5oGoLSHr0wkkA-G5Udhttm9ltQ2w26_0NfQcCSYFe9__DFm22R8-IQfS5FcnxflpPE6-VQ7F6SXIqUztwWP2IlX_jzBXvd343LyX3gvW6ae_Hy9jHrRqM6aTM9xoJGEk32opE6MjG4xhXISAJHgcdgl4cLWzXDOjeaHb5xc=",
+          "title": "guggenheiminvestments.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGAz8i7l7z6TQzNFNC0aDGsaNkKVePiFNi2WMRqsKFLfiFl-UsDCxKxCExy8ecBbENhwlw13ZrLWQ_NH3JoIi5FSGvdskdU5fSM5TYVJQDXWHsPMajoF4l4MEPR47GNAhxmsRsV6Vyf3lt1K_1-uwp8oUYIlTUC-2Z47r6JS4J60a1mOzi4rnzn9Fuh7p7XbxV_BtX7thsEsypdUqRB49vNkRW152dfP2XDf4JvUI=",
+          "title": "delta.exchange"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlkQokjFbjT-MhurIybQPVWQYYOLq7WYxw9OMBWJ4BLJ0qdAYIW_FooofGifAdikgUWM_VRMSu-c7jiqMaBovY0ewM8lVETMOY0UbZ7VbJOr35HWZRAhR-R3KMpPfg_vAlHZM-SgsRuD-DT6HvpNCA_6mW3y5v",
+          "title": "fedratecalc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy4Pjy3pqRcv-E1kkNg4vg9UsCuctyWJab3iSMDHlMtQSRf540exDrPY6NizWqktdHWGOQP2nn_ZarJ7FyF-PydvtjLu4WlLj_F79sjlQgN7tIVbQtJToaI7aHCVMjmgq1CdYU5Ok=",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38PBiK0KQpmqZfvks0lCX0tkLZmPSEGmpnKq_jSEQDfB4m5HsBL5D1PFqLr2Y9adKrkF65qezRP6adMRSCfx8Rm6jHZTKl63uGLbdgt8JktkMF7jP_kEtibQtLgkuH8kirGGJZ9IIEigW6QsBoF6oODMCLS0QcErI7nsgp5xWIkicHD8QMKl0edVRlPPefWQ2kyAO6psq0RqO9KwEpj7DgO0l9opAvIxnC2HWmA8hqpwsN7sT1rU=",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrNyXQ_-Zva7Z8fv4zx-dxRl4VEmWW_l8ArKTmW3W8P-rqtg-HoOTlwZAMRff8zeInUPhycLF0BvV731RnddTcymTbz8IWHTKRauKmTFBoLeKc4395eNDW0qlQ538cfXRINwp5kMj22X8ydxV9TTTtBuwMcp8puL23nwrW7ZRwgSVbYMhI2zqpolVKztVH92Iox3JxeYovE5rvjYCx31F_FcsMN5Fe6KOyEFhteHsISWbZZEA72mMW",
+          "title": "globenewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMYkQZTSSzgQvVY5vajklVpTv7R1rUEqW85uFrvzRQuVQcgIowMxXaIlUXsCHU0ziLMs_7GCavHaZN6dBy7k2vW3oilzbjhPzqizTsUq-eytmFnr1C6F5JwzXWxhwODRenT4fEku-3",
+          "title": "investing.com"
+        }
+      ],
+      "fetchedAt": "2026-11-29T00:12:58.260Z"
     },
     "errors": [
       {
         "step": "crossAsset",
-        "message": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 21.033106338s.\",\n    \"status\": \"RE"
-      },
-      {
-        "step": "calendar",
-        "message": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13.022652774s.\",\n    \"status\": \"RE"
+        "message": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 52.596473755s.\",\n    \"status\": \"RE"
       }
     ]
   }

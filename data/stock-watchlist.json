@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:51:49.404Z",
+  "generatedAt": "2026-11-29T00:13:00.443Z",
   "title": "관심 종목 매크로·마이크로 분석",
   "description": "관심 목록은 코스피지수, 코스피 인버스 레버리지 ETF, NVIDIA, SK하이닉스, 삼성전자로 구성한다.",
   "source": {
@@ -7,12 +7,12 @@
     "briefingsPath": "data/briefings.json",
     "priceHistoryPath": "data/watchlist-prices.json",
     "configPath": "config/watchlist-stocks.json",
-    "snapshotGeneratedAt": "2026-11-27T22:50:50.457Z",
-    "latestBriefingDate": "2026-11-28",
-    "priceHistoryGeneratedAt": "2026-11-27T22:51:49.162Z"
+    "snapshotGeneratedAt": "2026-11-29T00:11:19.306Z",
+    "latestBriefingDate": "2026-11-29",
+    "priceHistoryGeneratedAt": "2026-11-29T00:13:00.260Z"
   },
   "macroBackdrop": {
-    "reportDate": "2026-11-28",
+    "reportDate": "2026-11-29",
     "title": "나스닥 주도 강세, 10년물 4.94% · VIX 23.81",
     "summary": "주가지수는 올랐지만 경계감도 함께 남았다. S&P500지수는 +1.60%, 나스닥 종합지수는 +2.31%, 다우존스30 산업평균지수는 +1.18%를 기록했다. 나스닥이 +2.31%를 기록하며 대형 성장주가 상대적으로 강했다. 주가가 상승했음에도 변동성이 높아 기술적 반등의 지속성을 추가로 확인해야 하는 국면이다. 미 국채 10년물 금리는 4.94%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +1.06%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
     "signals": [
@@ -133,7 +133,7 @@
         "asOf": "2026-11-27",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=KOSPI",
-        "historyLength": 245,
+        "historyLength": 243,
         "score": 25,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -1573,7 +1573,7 @@
         "asOf": "2026-11-27",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=252670",
-        "historyLength": 245,
+        "historyLength": 243,
         "score": 100,
         "tone": "상방 우위",
         "toneClass": "positive",
@@ -2999,22 +2999,22 @@
       },
       "price": 149.3,
       "changePercent": -3.91,
-      "macroScore": 54,
+      "macroScore": 64,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
         "ticker": "SOXX",
         "label": "미국 반도체 ETF",
-        "close": 127.98,
-        "percentChange": -0.5,
-        "observationDate": "2026-11-25"
+        "close": 134.07,
+        "percentChange": 4.76,
+        "observationDate": "2026-11-27"
       },
       "technical": {
         "status": "ready",
         "asOf": "2026-11-25",
         "source": "nasdaq-historical",
         "sourceUrl": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
-        "historyLength": 250,
+        "historyLength": 249,
         "score": 0,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -4330,7 +4330,7 @@
         ]
       },
       "forecast": {
-        "score": 24,
+        "score": 29,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -4338,15 +4338,15 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -7.34,
-            "upProbabilityPct": 34,
+            "expectedReturnPct": -6.5,
+            "upProbabilityPct": 37,
             "rangeLowPct": -12.23,
             "rangeHighPct": 12.23
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -30.01,
-            "upProbabilityPct": 29,
+            "expectedReturnPct": -28.35,
+            "upProbabilityPct": 33,
             "rangeLowPct": -34.68,
             "rangeHighPct": 34.68
           }
@@ -4459,7 +4459,7 @@
         "asOf": "2026-11-27",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=000660",
-        "historyLength": 245,
+        "historyLength": 243,
         "score": 18,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -4475,8 +4475,8 @@
           "ma120": 1726941.6667,
           "rsi14": 49.7,
           "macd": -94795.4673,
-          "macdSignal": -95744.0021,
-          "macdHistogram": 948.5348,
+          "macdSignal": -95744.002,
+          "macdHistogram": 948.5347,
           "dailyVolatility20d": 5.84,
           "annualVolatility20d": 92.69,
           "slope60d": -33.63,
@@ -5904,7 +5904,7 @@
         "asOf": "2026-11-27",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=005930",
-        "historyLength": 245,
+        "historyLength": 243,
         "score": 8,
         "tone": "하방 경계",
         "toneClass": "negative",
