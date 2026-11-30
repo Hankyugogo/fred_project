@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:11:12.498Z",
+  "generatedAt": "2026-11-30T00:24:12.080Z",
   "source": "Yahoo Finance v8 chart API",
   "purpose": "FRED 지연 시 최신 시장 종가/대용 시세로 보강",
   "items": [
@@ -20,7 +20,7 @@
       "sourceUrl": "https://m.stock.naver.com/worldstock/index/.INX",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:08.295Z"
+      "fetchedAt": "2026-11-30T00:22:43.903Z"
     },
     {
       "id": "NASDAQCOM",
@@ -39,7 +39,7 @@
       "sourceUrl": "https://m.stock.naver.com/worldstock/index/.IXIC",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:08.630Z"
+      "fetchedAt": "2026-11-30T00:22:54.982Z"
     },
     {
       "id": "DJIA",
@@ -58,7 +58,7 @@
       "sourceUrl": "https://m.stock.naver.com/worldstock/index/.DJI",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:08.965Z"
+      "fetchedAt": "2026-11-30T00:23:06.101Z"
     },
     {
       "id": "VIXCLS",
@@ -77,7 +77,7 @@
       "sourceUrl": "https://m.stock.naver.com/worldstock/index/.VIX",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:09.120Z"
+      "fetchedAt": "2026-11-30T00:23:06.311Z"
     },
     {
       "id": "DGS2",
@@ -96,7 +96,7 @@
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:10.006Z"
+      "fetchedAt": "2026-11-30T00:23:06.588Z"
     },
     {
       "id": "DGS10",
@@ -115,7 +115,7 @@
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "replacementPolicy": "replace",
       "note": "미 재무부 Daily Treasury Rates를 우선 사용하고 실패 시 ^TNX 대용 시세를 쓴다.",
-      "fetchedAt": "2026-11-29T00:11:10.006Z"
+      "fetchedAt": "2026-11-30T00:23:06.588Z"
     },
     {
       "id": "DEXKOUS",
@@ -123,18 +123,18 @@
       "group": "fx",
       "format": "krw",
       "decimals": 2,
-      "latestValue": 1336.5,
-      "previousValue": 1344,
-      "absoluteChange": -7.5,
-      "percentChange": -0.56,
-      "observationDate": "2026-11-28",
+      "latestValue": 1337,
+      "previousValue": 1337.5,
+      "absoluteChange": -0.5,
+      "percentChange": -0.04,
+      "observationDate": "2026-11-30",
       "previousObservationDate": null,
       "source": "Naver Finance exchange API",
       "sourceSymbol": "FX_USDKRW",
       "sourceUrl": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:10.338Z"
+      "fetchedAt": "2026-11-30T00:23:17.215Z"
     },
     {
       "id": "DEXJPUS",
@@ -142,18 +142,18 @@
       "group": "fx",
       "format": "index",
       "decimals": 2,
-      "latestValue": 159.57,
-      "previousValue": 159.26,
-      "absoluteChange": 0.31,
-      "percentChange": 0.1947,
-      "observationDate": "2026-11-28",
+      "latestValue": 159.64,
+      "previousValue": 159.51,
+      "absoluteChange": 0.13,
+      "percentChange": 0.0868,
+      "observationDate": "2026-11-30",
       "previousObservationDate": null,
       "source": "Naver Finance exchange API",
       "sourceSymbol": "FX_USDKRW/FX_JPYKRW",
       "sourceUrl": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW%2FFX_JPYKRW",
       "replacementPolicy": "replace",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:10.969Z"
+      "fetchedAt": "2026-11-30T00:23:28.307Z"
     },
     {
       "id": "DCOILWTICO",
@@ -161,18 +161,18 @@
       "group": "commodities",
       "format": "usd",
       "decimals": 2,
-      "latestValue": 83.08,
-      "previousValue": 83.68,
-      "absoluteChange": -0.6,
-      "percentChange": -0.72,
-      "observationDate": "2026-11-27",
+      "latestValue": 83.32,
+      "previousValue": 83.08,
+      "absoluteChange": 0.24,
+      "percentChange": 0.29,
+      "observationDate": "2026-11-29",
       "previousObservationDate": null,
       "source": "Naver Finance market index API",
       "sourceSymbol": "CLcv1",
       "sourceUrl": "https://m.stock.naver.com/marketindex/energy/CLcv1",
       "replacementPolicy": "proxy",
       "note": "FRED WTI 현물 지연 시 NYMEX WTI 근월물 종가를 최신 시장 대용치로 쓴다.",
-      "fetchedAt": "2026-11-29T00:11:11.303Z"
+      "fetchedAt": "2026-11-30T00:23:39.326Z"
     },
     {
       "id": "DCOILBRENTEU",
@@ -180,18 +180,18 @@
       "group": "commodities",
       "format": "usd",
       "decimals": 2,
-      "latestValue": 95.44,
-      "previousValue": 96.57,
-      "absoluteChange": -1.13,
-      "percentChange": -1.17,
-      "observationDate": "2026-11-27",
+      "latestValue": 95.22,
+      "previousValue": 95.44,
+      "absoluteChange": -0.22,
+      "percentChange": -0.23,
+      "observationDate": "2026-11-30",
       "previousObservationDate": null,
       "source": "Naver Finance market index API",
       "sourceSymbol": "LCOcv1",
       "sourceUrl": "https://m.stock.naver.com/marketindex/energy/LCOcv1",
       "replacementPolicy": "proxy",
       "note": "FRED Brent 현물 지연 시 ICE Brent 근월물 종가를 최신 시장 대용치로 쓴다.",
-      "fetchedAt": "2026-11-29T00:11:11.459Z"
+      "fetchedAt": "2026-11-30T00:23:39.541Z"
     },
     {
       "id": "GOLD",
@@ -199,18 +199,18 @@
       "group": "commodities",
       "format": "usd",
       "decimals": 2,
-      "latestValue": 3639.6,
-      "previousValue": 3535.8,
-      "absoluteChange": 103.8,
-      "percentChange": 2.94,
-      "observationDate": "2026-11-27",
+      "latestValue": 3685.8,
+      "previousValue": 3639.6,
+      "absoluteChange": 46.2,
+      "percentChange": 1.27,
+      "observationDate": "2026-11-29",
       "previousObservationDate": null,
       "source": "Naver Finance market index API",
       "sourceSymbol": "GCcv1",
       "sourceUrl": "https://m.stock.naver.com/marketindex/metals/GCcv1",
       "replacementPolicy": "proxy",
       "note": null,
-      "fetchedAt": "2026-11-29T00:11:11.793Z"
+      "fetchedAt": "2026-11-30T00:23:50.800Z"
     },
     {
       "id": "COPPER",
@@ -218,18 +218,18 @@
       "group": "commodities",
       "format": "usd",
       "decimals": 2,
-      "latestValue": 5.52,
-      "previousValue": 5.34,
-      "absoluteChange": 0.18,
-      "percentChange": 3.38,
-      "observationDate": "2026-11-27",
+      "latestValue": 5.55,
+      "previousValue": 5.52,
+      "absoluteChange": 0.03,
+      "percentChange": 0.54,
+      "observationDate": "2026-11-29",
       "previousObservationDate": null,
       "source": "Naver Finance market index API",
       "sourceSymbol": "HGcv1",
       "sourceUrl": "https://m.stock.naver.com/marketindex/metals/HGcv1",
       "replacementPolicy": "proxy",
       "note": "Stooq HG.F는 센트 단위로 제공되어 0.01 스케일을 적용한다.",
-      "fetchedAt": "2026-11-29T00:11:12.128Z"
+      "fetchedAt": "2026-11-30T00:24:01.435Z"
     },
     {
       "id": "BTC",
@@ -239,8 +239,8 @@
       "stooq": "btcusd",
       "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD",
       "replacementPolicy": "replace",
-      "error": "Stooq: HTTP 404; Yahoo: query1.finance.yahoo.com: HTTP 429; query1.finance.yahoo.com/curl: Unexpected token 'T', \"Too Many Requests\" is not valid JSON; query2.finance.yahoo.com: HTTP 429; query2.finance.yahoo.com/curl: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
-      "fetchedAt": "2026-11-29T00:11:12.498Z"
+      "error": "Stooq: fetch failed; Yahoo: query1.finance.yahoo.com: HTTP 429; query1.finance.yahoo.com/curl: Unexpected token 'T', \"Too Many Requests\" is not valid JSON; query2.finance.yahoo.com: HTTP 429; query2.finance.yahoo.com/curl: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
+      "fetchedAt": "2026-11-30T00:24:12.080Z"
     }
   ]
 }
