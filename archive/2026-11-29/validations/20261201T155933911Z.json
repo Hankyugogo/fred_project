@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "reportDate": "2026-11-29",
+  "briefingTitle": "[데일리 마감] 나스닥 2.31% 상승…장기금리 4.94% 부담",
+  "sourceRunId": "20261129T001346334Z",
+  "sourceGeneratedAt": "2026-11-29T00:11:19.306Z",
+  "validatedAt": "2026-12-01T15:59:33.982Z",
+  "validationRunId": "20261201T155933911Z",
+  "basis": {
+    "macroHistoryGeneratedAt": "2026-12-01T15:58:55.778Z",
+    "macroHistoryRange": "~14mo",
+    "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
+  },
+  "overall": {
+    "status": "partial",
+    "score": 66.7,
+    "classification": "mixed"
+  },
+  "horizons": [
+    {
+      "horizonSessions": 1,
+      "status": "complete",
+      "score": 66.7,
+      "classification": "mixed",
+      "hitCount": 2,
+      "partialCount": 0,
+      "missCount": 1,
+      "checks": [
+        {
+          "id": "equity-follow-through",
+          "label": "주식 방향성",
+          "expected": "up",
+          "actual": "up",
+          "result": "hit"
+        },
+        {
+          "id": "rate-follow-through",
+          "label": "금리 방향성",
+          "expected": "up",
+          "actual": "mixed",
+          "result": "miss"
+        },
+        {
+          "id": "volatility-follow-through",
+          "label": "변동성 방향성",
+          "expected": "down",
+          "actual": "down",
+          "result": "hit"
+        }
+      ],
+      "observations": {
+        "SP500": {
+          "id": "SP500",
+          "label": "S&P 500",
+          "baseDate": "2026-11-27",
+          "baseValue": 7297.49,
+          "targetDate": "2026-11-30",
+          "actualValue": 7344.73,
+          "horizonSessions": 1,
+          "absoluteChange": 47.24,
+          "percentChange": 0.6473,
+          "status": "complete"
+        },
+        "NASDAQCOM": {
+          "id": "NASDAQCOM",
+          "label": "나스닥종합지수",
+          "baseDate": "2026-11-27",
+          "baseValue": 24129.5,
+          "targetDate": "2026-11-30",
+          "actualValue": 24479.21,
+          "horizonSessions": 1,
+          "absoluteChange": 349.71,
+          "percentChange": 1.4493,
+          "status": "complete"
+        },
+        "DJIA": {
+          "id": "DJIA",
+          "label": "다우지수",
+          "baseDate": "2026-11-27",
+          "baseValue": 50774.94,
+          "targetDate": "2026-11-30",
+          "actualValue": 50823.73,
+          "horizonSessions": 1,
+          "absoluteChange": 48.79,
+          "percentChange": 0.0961,
+          "status": "complete"
+        },
+        "DGS10": {
+          "id": "DGS10",
+          "label": "미 국채 10년물",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "targetDate": "2026-11-30",
+          "actualValue": 4.93,
+          "horizonSessions": 1,
+          "absoluteChange": -0.01,
+          "percentChange": -0.2024,
+          "status": "complete"
+        },
+        "DGS2": {
+          "id": "DGS2",
+          "label": "미 국채 2년물",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.69,
+          "targetDate": "2026-11-30",
+          "actualValue": 4.74,
+          "horizonSessions": 1,
+          "absoluteChange": 0.05,
+          "percentChange": 1.0661,
+          "status": "complete"
+        },
+        "VIXCLS": {
+          "id": "VIXCLS",
+          "label": "VIX",
+          "baseDate": "2026-11-27",
+          "baseValue": 23.81,
+          "targetDate": "2026-11-30",
+          "actualValue": 21.96,
+          "horizonSessions": 1,
+          "absoluteChange": -1.85,
+          "percentChange": -7.7698,
+          "status": "complete"
+        },
+        "DEXKOUS": {
+          "id": "DEXKOUS",
+          "label": "달러/원 환율",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "targetDate": "2026-12-02",
+          "actualValue": 1327.5,
+          "horizonSessions": 1,
+          "absoluteChange": -9,
+          "percentChange": -0.6734,
+          "status": "complete"
+        },
+        "DCOILWTICO": {
+          "id": "DCOILWTICO",
+          "label": "WTI 유가",
+          "baseDate": "2026-11-27",
+          "baseValue": 83.08,
+          "targetDate": "2026-12-01",
+          "actualValue": 86.34,
+          "horizonSessions": 1,
+          "absoluteChange": 3.26,
+          "percentChange": 3.9239,
+          "status": "complete"
+        }
+      },
+      "watchLevels": [
+        {
+          "text": "미 국채 10년물 4.50% 상향 돌파",
+          "id": "DGS10",
+          "thresholds": [
+            4.5
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "checkedThroughDate": "2026-11-30",
+          "min": 4.93,
+          "max": 4.93,
+          "touchedThresholds": []
+        },
+        {
+          "text": "달러/원 환율 1,350원 돌파",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1350
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "checkedThroughDate": "2026-12-02",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
+        },
+        {
+          "text": "SOXX(미 반도체 ETF) 4.76% 상승세 유지",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "2026-11-29 OPEC 회의 결과",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "달러/원 환율 1,400원 돌파",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1400
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "checkedThroughDate": "2026-12-02",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
+        },
+        {
+          "text": "변동성지수(VIX) 20선 상회",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피 외국인 순매수 전환",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "장단기 금리차 0bp 도달",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "SOXX(미 반도체 ETF) 월간 상대강도",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "분기 실적 가이던스 변화",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "연방준비제도(연준) 금리 인하 횟수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 국채 10년물 4.00~4.50% 레인지 유지",
+          "id": "DGS10",
+          "thresholds": [
+            4,
+            4.5
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "checkedThroughDate": "2026-11-30",
+          "min": 4.93,
+          "max": 4.93,
+          "touchedThresholds": []
+        },
+        {
+          "text": "광의 달러지수(DXY) 방향성",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "AI 설비투자 전망치 변화",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        }
+      ]
+    },
+    {
+      "horizonSessions": 5,
+      "status": "pending",
+      "score": null,
+      "classification": "pending",
+      "hitCount": 0,
+      "partialCount": 0,
+      "missCount": 0,
+      "checks": [
+        {
+          "id": "equity-follow-through",
+          "label": "주식 방향성",
+          "expected": "up",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "rate-follow-through",
+          "label": "금리 방향성",
+          "expected": "up",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "volatility-follow-through",
+          "label": "변동성 방향성",
+          "expected": "down",
+          "actual": "pending",
+          "result": "pending"
+        }
+      ],
+      "observations": {
+        "SP500": {
+          "id": "SP500",
+          "label": "S&P 500",
+          "baseDate": "2026-11-27",
+          "baseValue": 7297.49,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-01"
+        },
+        "NASDAQCOM": {
+          "id": "NASDAQCOM",
+          "label": "나스닥종합지수",
+          "baseDate": "2026-11-27",
+          "baseValue": 24129.5,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-01"
+        },
+        "DJIA": {
+          "id": "DJIA",
+          "label": "다우지수",
+          "baseDate": "2026-11-27",
+          "baseValue": 50774.94,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-01"
+        },
+        "DGS10": {
+          "id": "DGS10",
+          "label": "미 국채 10년물",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-11-30"
+        },
+        "DGS2": {
+          "id": "DGS2",
+          "label": "미 국채 2년물",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.69,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-11-30"
+        },
+        "VIXCLS": {
+          "id": "VIXCLS",
+          "label": "VIX",
+          "baseDate": "2026-11-27",
+          "baseValue": 23.81,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-01"
+        },
+        "DEXKOUS": {
+          "id": "DEXKOUS",
+          "label": "달러/원 환율",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
+        },
+        "DCOILWTICO": {
+          "id": "DCOILWTICO",
+          "label": "WTI 유가",
+          "baseDate": "2026-11-27",
+          "baseValue": 83.08,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-01"
+        }
+      },
+      "watchLevels": [
+        {
+          "text": "미 국채 10년물 4.50% 상향 돌파",
+          "id": "DGS10",
+          "thresholds": [
+            4.5
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "checkedThroughDate": "2026-11-30",
+          "min": 4.93,
+          "max": 4.93,
+          "touchedThresholds": []
+        },
+        {
+          "text": "달러/원 환율 1,350원 돌파",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1350
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "checkedThroughDate": "2026-12-02",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
+        },
+        {
+          "text": "SOXX(미 반도체 ETF) 4.76% 상승세 유지",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "2026-11-29 OPEC 회의 결과",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "달러/원 환율 1,400원 돌파",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1400
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-28",
+          "baseValue": 1336.5,
+          "checkedThroughDate": "2026-12-02",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
+        },
+        {
+          "text": "변동성지수(VIX) 20선 상회",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피 외국인 순매수 전환",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "장단기 금리차 0bp 도달",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "SOXX(미 반도체 ETF) 월간 상대강도",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "분기 실적 가이던스 변화",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "연방준비제도(연준) 금리 인하 횟수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 국채 10년물 4.00~4.50% 레인지 유지",
+          "id": "DGS10",
+          "thresholds": [
+            4,
+            4.5
+          ],
+          "status": "not_touched",
+          "baseDate": "2026-11-27",
+          "baseValue": 4.94,
+          "checkedThroughDate": "2026-11-30",
+          "min": 4.93,
+          "max": 4.93,
+          "touchedThresholds": []
+        },
+        {
+          "text": "광의 달러지수(DXY) 방향성",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "AI 설비투자 전망치 변화",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        }
+      ]
+    }
+  ]
+}
