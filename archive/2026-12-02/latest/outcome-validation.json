@@ -4,34 +4,34 @@
   "briefingTitle": "[데일리 마감] 나스닥 1.14% 강세…금리인상 우려 속 기술주 선방",
   "sourceRunId": "20261201T155933722Z",
   "sourceGeneratedAt": "2026-12-01T15:56:35.472Z",
-  "validatedAt": "2026-12-01T15:59:33.996Z",
-  "validationRunId": "20261201T155933911Z",
+  "validatedAt": "2026-12-02T16:43:16.851Z",
+  "validationRunId": "20261202T164316746Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-01T15:58:55.778Z",
+    "macroHistoryGeneratedAt": "2026-12-02T16:43:03.751Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
   "overall": {
-    "status": "pending",
-    "score": null,
-    "classification": "pending"
+    "status": "partial",
+    "score": 50,
+    "classification": "mixed"
   },
   "horizons": [
     {
       "horizonSessions": 1,
-      "status": "pending",
-      "score": null,
-      "classification": "pending",
-      "hitCount": 0,
+      "status": "complete",
+      "score": 50,
+      "classification": "mixed",
+      "hitCount": 1,
       "partialCount": 0,
-      "missCount": 0,
+      "missCount": 1,
       "checks": [
         {
           "id": "equity-follow-through",
           "label": "주식 방향성",
           "expected": "up",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "mixed",
+          "result": "miss"
         },
         {
           "id": "rate-follow-through",
@@ -44,8 +44,8 @@
           "id": "volatility-follow-through",
           "label": "변동성 방향성",
           "expected": "down",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "down",
+          "result": "hit"
         }
       ],
       "observations": {
@@ -54,30 +54,36 @@
           "label": "S&P 500",
           "baseDate": "2026-12-01",
           "baseValue": 7408.2,
+          "targetDate": "2026-12-02",
+          "actualValue": 7400.22,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "absoluteChange": -7.98,
+          "percentChange": -0.1077,
+          "status": "complete"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
           "label": "나스닥종합지수",
           "baseDate": "2026-12-01",
           "baseValue": 24757.92,
+          "targetDate": "2026-12-02",
+          "actualValue": 24625.05,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "absoluteChange": -132.87,
+          "percentChange": -0.5367,
+          "status": "complete"
         },
         "DJIA": {
           "id": "DJIA",
           "label": "다우지수",
           "baseDate": "2026-12-01",
           "baseValue": 51052.53,
+          "targetDate": "2026-12-02",
+          "actualValue": 51302.59,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "absoluteChange": 250.06,
+          "percentChange": 0.4898,
+          "status": "complete"
         },
         "DGS10": {
           "id": "DGS10",
@@ -104,30 +110,36 @@
           "label": "VIX",
           "baseDate": "2026-12-01",
           "baseValue": 19.94,
+          "targetDate": "2026-12-02",
+          "actualValue": 18.98,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "absoluteChange": -0.96,
+          "percentChange": -4.8144,
+          "status": "complete"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
           "label": "달러/원 환율",
           "baseDate": "2026-12-02",
           "baseValue": 1327.5,
+          "targetDate": "2026-12-03",
+          "actualValue": 1326.6,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-02"
+          "absoluteChange": -0.9,
+          "percentChange": -0.0678,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
           "label": "WTI 유가",
           "baseDate": "2026-12-01",
           "baseValue": 86.34,
+          "targetDate": "2026-12-02",
+          "actualValue": 86.48,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "absoluteChange": 0.14,
+          "percentChange": 0.1621,
+          "status": "complete"
         }
       },
       "watchLevels": [
@@ -147,9 +159,13 @@
           "thresholds": [
             1320
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-02",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-03",
+          "min": 1326.6,
+          "max": 1326.6,
+          "touchedThresholds": []
         },
         {
           "text": "미국 반도체 ETF(SOXX) +2.00% 이상 상승 유지",
@@ -163,9 +179,13 @@
           "thresholds": [
             1340
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-02",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-03",
+          "min": 1326.6,
+          "max": 1326.6,
+          "touchedThresholds": []
         },
         {
           "text": "광의 달러지수 105.00 상회",
@@ -265,8 +285,8 @@
           "baseValue": 7408.2,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -275,8 +295,8 @@
           "baseValue": 24757.92,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
         },
         "DJIA": {
           "id": "DJIA",
@@ -285,8 +305,8 @@
           "baseValue": 51052.53,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
         },
         "DGS10": {
           "id": "DGS10",
@@ -315,8 +335,8 @@
           "baseValue": 19.94,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
@@ -325,8 +345,8 @@
           "baseValue": 1327.5,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-02"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-03"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -335,8 +355,8 @@
           "baseValue": 86.34,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-01"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-02"
         }
       },
       "watchLevels": [
@@ -356,9 +376,13 @@
           "thresholds": [
             1320
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-02",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-03",
+          "min": 1326.6,
+          "max": 1326.6,
+          "touchedThresholds": []
         },
         {
           "text": "미국 반도체 ETF(SOXX) +2.00% 이상 상승 유지",
@@ -372,9 +396,13 @@
           "thresholds": [
             1340
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-02",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-03",
+          "min": 1326.6,
+          "max": 1326.6,
+          "touchedThresholds": []
         },
         {
           "text": "광의 달러지수 105.00 상회",
