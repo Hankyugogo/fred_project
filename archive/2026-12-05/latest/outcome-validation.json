@@ -4,10 +4,10 @@
   "briefingTitle": "[데일리 마감] 다우 방어 속 지수 약세… VIX 21.67",
   "sourceRunId": "20261204T230220133Z",
   "sourceGeneratedAt": "2026-12-04T23:01:37.568Z",
-  "validatedAt": "2026-12-05T22:31:31.185Z",
-  "validationRunId": "20261205T223131093Z",
+  "validatedAt": "2026-12-06T23:41:03.874Z",
+  "validationRunId": "20261206T234103752Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-05T22:31:17.100Z",
+    "macroHistoryGeneratedAt": "2026-12-06T23:40:49.921Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -114,20 +114,24 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-05",
           "baseValue": 1319,
+          "targetDate": "2026-12-07",
+          "actualValue": 1320,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-05"
+          "absoluteChange": 1,
+          "percentChange": 0.0758,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
           "label": "WTI 유가",
           "baseDate": "2026-12-04",
           "baseValue": 83.15,
+          "targetDate": "2026-12-06",
+          "actualValue": 83.06,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-04"
+          "absoluteChange": -0.09,
+          "percentChange": -0.1082,
+          "status": "complete"
         }
       },
       "watchLevels": [
@@ -147,9 +151,15 @@
           "thresholds": [
             1319
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1319
+          "baseValue": 1319,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": [
+            1319
+          ]
         },
         {
           "text": "VIX 20.0선",
@@ -177,9 +187,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1319
+          "baseValue": 1319,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 5,200포인트",
@@ -339,8 +353,8 @@
           "baseValue": 1319,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-05"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-07"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -349,8 +363,8 @@
           "baseValue": 83.15,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-04"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-06"
         }
       },
       "watchLevels": [
@@ -370,9 +384,15 @@
           "thresholds": [
             1319
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1319
+          "baseValue": 1319,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": [
+            1319
+          ]
         },
         {
           "text": "VIX 20.0선",
@@ -400,9 +420,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1319
+          "baseValue": 1319,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 5,200포인트",

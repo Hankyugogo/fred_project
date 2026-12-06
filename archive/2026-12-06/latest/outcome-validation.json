@@ -4,10 +4,10 @@
   "briefingTitle": "[마감] 다우 방어 속 지수 혼조… 10년물 5.08%",
   "sourceRunId": "20261205T223130892Z",
   "sourceGeneratedAt": "2026-12-05T22:30:54.040Z",
-  "validatedAt": "2026-12-05T22:31:31.191Z",
-  "validationRunId": "20261205T223131093Z",
+  "validatedAt": "2026-12-06T23:41:03.882Z",
+  "validationRunId": "20261206T234103752Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-05T22:31:17.100Z",
+    "macroHistoryGeneratedAt": "2026-12-06T23:40:49.921Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -114,20 +114,24 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-05",
           "baseValue": 1320,
+          "targetDate": "2026-12-07",
+          "actualValue": 1320,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-05"
+          "absoluteChange": 0,
+          "percentChange": 0,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
           "label": "WTI 유가",
           "baseDate": "2026-12-04",
           "baseValue": 83.15,
+          "targetDate": "2026-12-06",
+          "actualValue": 83.06,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-04"
+          "absoluteChange": -0.09,
+          "percentChange": -0.1082,
+          "status": "complete"
         }
       },
       "watchLevels": [
@@ -157,9 +161,15 @@
           "thresholds": [
             1320
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1320
+          "baseValue": 1320,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": [
+            1320
+          ]
         },
         {
           "text": "코스피지수 5,000선",
@@ -173,9 +183,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1320
+          "baseValue": 1320,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": []
         },
         {
           "text": "미 10년물 5.00%",
@@ -333,8 +347,8 @@
           "baseValue": 1320,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-05"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-07"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -343,8 +357,8 @@
           "baseValue": 83.15,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-04"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-06"
         }
       },
       "watchLevels": [
@@ -374,9 +388,15 @@
           "thresholds": [
             1320
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1320
+          "baseValue": 1320,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": [
+            1320
+          ]
         },
         {
           "text": "코스피지수 5,000선",
@@ -390,9 +410,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-05",
-          "baseValue": 1320
+          "baseValue": 1320,
+          "checkedThroughDate": "2026-12-07",
+          "min": 1320,
+          "max": 1320,
+          "touchedThresholds": []
         },
         {
           "text": "미 10년물 5.00%",
