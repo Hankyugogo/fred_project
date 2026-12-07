@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { applyPreferredTermsDeep, applyPreferredTermsToText, loadPreferredReplacements } from "./editorial-copy.mjs";
-import { formatReportCalendarLine } from "./lib/report-calendar.mjs";
+import { formatReportCalendarLine, isUsEquityIntraday } from "./lib/report-calendar.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -618,7 +618,11 @@ function buildAnalysis(snapshot) {
     ? "정책금리와 시장금리의 상대 위치는 확인되지 않았다."
     : `미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 ${formatPercentPoint(tenYearProfile.policyGap, 2)} 높아 장기 자금 조달 부담이 남아 있다.`;
 
-  const observedSummary = `${riskRegime.lead} S&P500지수는 ${formatPercent(sp?.percentChange, 2)}, 나스닥 종합지수는 ${formatPercent(nasdaq?.percentChange, 2)}, 다우존스30 산업평균지수는 ${formatPercent(dow?.percentChange, 2)}를 기록했다. ${equityProfile.leadershipDesc}`;
+  // 정규장 마감 전 발행본은 '마감했다'를 쓰지 않는다.
+  const regimeLead = isUsEquityIntraday(snapshot.reportCalendar)
+    ? riskRegime.lead.replace("흐름으로 마감했다", "흐름을 보이고 있다(미국 장중 값)")
+    : riskRegime.lead;
+  const observedSummary = `${regimeLead} S&P500지수는 ${formatPercent(sp?.percentChange, 2)}, 나스닥 종합지수는 ${formatPercent(nasdaq?.percentChange, 2)}, 다우존스30 산업평균지수는 ${formatPercent(dow?.percentChange, 2)}를 기록했다. ${equityProfile.leadershipDesc}`;
   const ratesSummary = `미 국채 10년물 금리는 ${formatValue(tenYear)}, 2년물 금리는 ${formatValue(twoYear)}, 장단기 금리차는 ${formatPercentPoint(curve?.latestValue, 2)}를 기록하며 ${curveProfile.label} 구간을 유지했다.`;
   const crossAssetSummary = `변동성지수(VIX)는 ${formatValue(vix)}로 ${vixProfile.label} 흐름을 보였다. ${fxProfile.summary} ${oilProfile.summary}`;
   const interpretationSummary = `${riskRegime.desc} ${tenYearProfile.desc} ${policyGapLine}`;

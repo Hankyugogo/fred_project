@@ -8,7 +8,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { applyPreferredTermsDeep, applyPreferredTermsToText, loadPreferredReplacements } from "./editorial-copy.mjs";
-import { formatReportCalendarLine } from "./lib/report-calendar.mjs";
+import { findIntradayCloseWording, formatReportCalendarLine, isUsEquityIntraday } from "./lib/report-calendar.mjs";
 
 import { callGeminiJson } from "./lib/gemini-client.mjs";
 
@@ -568,9 +568,19 @@ function buildTrackRecordContext(validations, reportDate) {
   };
 }
 
-function buildPrompt(market, news, korea, draft, freshness, trackRecord) {
+function buildPrompt(market, news, korea, draft, freshness, trackRecord, calendar = null) {
   const sections = [];
-  sections.push("아래 입력만으로 오늘자 미국 시장 마감 브리핑을 조선비즈 마감시황 톤의 한국어로 작성한다.");
+  const intraday = isUsEquityIntraday(calendar);
+  sections.push(intraday
+    ? "아래 입력만으로 오늘자 미국 시장 장중 브리핑을 조선비즈 시황 톤의 한국어로 작성한다."
+    : "아래 입력만으로 오늘자 미국 시장 마감 브리핑을 조선비즈 마감시황 톤의 한국어로 작성한다.");
+  if (intraday) {
+    sections.push("");
+    sections.push("【장중 생성 — 최우선 규칙】");
+    sections.push(`이 브리핑은 미국 정규장 마감 전(미 동부 ${calendar.usEquitySession?.generatedAtEastern || "장중"})에 만든다. S&P500·나스닥·다우·VIX 수치는 ${calendar.latestUsEquityDate || "당일"} 미국 장중 값이며 종가가 아니다.`);
+    sections.push("- 미국 주식·VIX를 말하는 문장과 title·headline에 '마감', '종가', '거래를 마쳤다', '장을 마쳤다'를 쓰지 않는다. 아래 출력 요구사항의 '지수 마감'은 '장중 지수 흐름'으로 읽는다.");
+    sections.push("- title은 '[데일리 장중]'으로 시작하고, overnightLead 첫 문장과 topThreeLines 첫 줄에 '미국 장중 값'이라고 밝힌다. 서술은 '장중 ~를 기록하고 있다'처럼 쓴다.");
+  }
   sections.push("");
   sections.push("【시장 데이터 (FRED 기반 + 보충 시세)】");
   sections.push("```json");
@@ -811,6 +821,11 @@ function buildBlockedNarrativeTerms(market) {
   return Array.from(terms).filter(Boolean);
 }
 
+function validateIntradayWording(payload, snapshot) {
+  if (!isUsEquityIntraday(snapshot?.reportCalendar)) return [];
+  return findIntradayCloseWording(collectPayloadTextNodes(payload));
+}
+
 function validateStaleNarrativeUse(payload, market) {
   const terms = buildBlockedNarrativeTerms(market);
   if (terms.length === 0) return [];
@@ -954,7 +969,7 @@ function assembleStructuredBody(payload) {
 
 function buildFinalMarkdown(reportDate, payload, snapshot, news) {
   const lines = [];
-  lines.push(`# ${payload.title || "데일리 마감 브리핑"}`);
+  lines.push(`# ${payload.title || (isUsEquityIntraday(snapshot.reportCalendar) ? "데일리 장중 브리핑" : "데일리 마감 브리핑")}`);
   lines.push("");
   lines.push(`*${reportDate} KST · 미국 증시 데일리 매크로 브리핑*`);
   if (snapshot.reportCalendar) {
@@ -1081,7 +1096,7 @@ async function main() {
 
   console.log(`Gemini 본문 리라이트 시작 (${reportDate}, 모델: ${REWRITE_MODEL})...`);
   const { json: rawJson } = await callGeminiJson({
-    prompt: buildPrompt(market, news, korea, draft, freshness, trackRecord),
+    prompt: buildPrompt(market, news, korea, draft, freshness, trackRecord, snapshot.reportCalendar),
     systemInstruction: buildSystemInstruction(style),
     model: REWRITE_MODEL,
     temperature: 0.4,
@@ -1124,7 +1139,12 @@ async function main() {
     console.warn(`⚠️ 오래된 보조 지표 서술 ${staleNarrativeIssues.length}건 검출:`);
     staleNarrativeIssues.slice(0, 8).forEach((issue) => console.warn(`   · ${issue.field}: ${issue.message}`));
   }
-  const blockingIssues = [...numericIssues, ...sensitiveIssues, ...staleNarrativeIssues];
+  const intradayIssues = validateIntradayWording(json, snapshot);
+  if (intradayIssues.length > 0) {
+    console.warn(`⚠️ 미국 장중 발행본의 '마감·종가' 표현 ${intradayIssues.length}건 검출:`);
+    intradayIssues.slice(0, 8).forEach((issue) => console.warn(`   · ${issue.field}: ${issue.message}`));
+  }
+  const blockingIssues = [...numericIssues, ...sensitiveIssues, ...staleNarrativeIssues, ...intradayIssues];
   if ((process.env.STRICT_REWRITE_VALIDATION === "1" || process.env.STRICT_REWRITE_VALIDATION === "true") && blockingIssues.length > 0) {
     throw new Error(`리라이트 검증 실패: ${blockingIssues.length}건`);
   }

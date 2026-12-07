@@ -26,6 +26,7 @@
     "archive:report": "node --env-file-if-exists=.env scripts/archive-report-data.mjs",
     "verify:outcomes": "node --env-file-if-exists=.env scripts/verify-outcomes.mjs",
     "verify:outcomes:all": "node --env-file-if-exists=.env scripts/verify-outcomes.mjs --all",
+    "test": "node --test tests/*.test.mjs",
     "check:copy": "node --env-file-if-exists=.env scripts/check-editorial-copy.mjs",
     "seed:demo-archive": "node --env-file-if-exists=.env scripts/seed-demo-archive.mjs",
     "serve": "python3 -m http.server 8080",

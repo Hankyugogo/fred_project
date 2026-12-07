@@ -59,6 +59,8 @@ npm run admin
 
 리포트의 `reportDate`는 한국시간(KST) 발행일입니다. 미국 주식 기준일은 별도로 `reportCalendar.usEquityReferenceDate`에 저장하며, HTML 마스트헤드와 Markdown 본문 상단에 함께 표시합니다. 예를 들어 6월 5일 한국 오전에 만든 리포트는 미국 6월 5일 정규장 마감 전이므로 미국 주식 기준일이 6월 4일로 표시될 수 있습니다.
 
+`reportCalendar.usEquityStatus`는 `prior-session`(리포트 일자보다 앞선 거래일 종가), `same-date`, `unknown`, `intraday` 네 값입니다. `intraday`는 생성 시각이 미국 정규장 마감(미 동부 16:00, 조기 폐장일 13:00)에 10분을 더한 시각보다 앞이고 미국 주식 관측일이 그날인 경우로, 미국 주식·VIX가 종가가 아닌 장중 값입니다. 이때 `usEquityIntraday`가 `true`이고 본문·시세표에 "미국 장중 값"이 표시되며 "마감·종가" 표현을 쓰지 않습니다. 판정 근거는 `reportCalendar.usEquitySession`에 남습니다. 단위 시험은 `npm test`입니다.
+
 `report.html`은 최신본이라 매번 덮어씁니다. `reports/YYYY-MM-DD.html`과 `posts/YYYY-MM-DD.md`는 날짜별 파일이지만 같은 날짜를 다시 생성하면 최신 내용으로 바뀝니다. 이전 실행본은 `archive/YYYY-MM-DD/runs/RUN_ID/`에 남고, 재렌더링용 최신 원본은 `archive/YYYY-MM-DD/latest/`에 저장됩니다. 사후 검증은 `archive/YYYY-MM-DD/validations/VALIDATION_RUN_ID.json`에 누적되고, 해당 일자의 최신 검증본은 `archive/YYYY-MM-DD/latest/outcome-validation.json`에 저장됩니다.
 
 과거 날짜를 다시 HTML로 렌더링하려면 해당 날짜 아카이브가 있어야 합니다.

@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { formatReportCalendarLine } from "./lib/report-calendar.mjs";
+import { formatReportCalendarLine, isUsEquityIntraday } from "./lib/report-calendar.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -211,9 +211,12 @@ function buildFields(snapshot, briefing, newsDigest) {
     : "미국 기술주 약세가 이어지는지와 환율 안정 여부를 함께 봐야 한다.";
 
   const title = fallbackTitle(snapshot, sp, nasdaq, ten, vix);
-  const overnightLead = `미국 증시는 S&P500지수 ${pct(sp.percentChange)}, 나스닥 종합지수 ${pct(nasdaq.percentChange)}, 다우존스30 산업평균지수 ${pct(dow.percentChange)}로 마감했다. 미 국채 10년물 금리는 ${fmt(ten.latestValue, 2)}%를 기록해 ${equityMoveText}다. ${vixLeadSentence} 다만 달러/원과 원자재 일부 시계열은 기준일이 늦어 핵심 판단에서 해석 범위를 제한한다.`;
+  // 정규장 마감 전에 만든 발행본은 '마감'이라고 쓰지 않는다.
+  const intraday = isUsEquityIntraday(snapshot?.reportCalendar);
+  const equityVerb = intraday ? "를 기록하고 있다(미국 장중 값)" : "로 마감했다";
+  const overnightLead = `미국 증시는 S&P500지수 ${pct(sp.percentChange)}, 나스닥 종합지수 ${pct(nasdaq.percentChange)}, 다우존스30 산업평균지수 ${pct(dow.percentChange)}${equityVerb}. 미 국채 10년물 금리는 ${fmt(ten.latestValue, 2)}%를 기록해 ${equityMoveText}다. ${vixLeadSentence} 다만 달러/원과 원자재 일부 시계열은 기준일이 늦어 핵심 판단에서 해석 범위를 제한한다.`;
   const topThreeLines = [
-    `미국 3대 지수는 S&P500지수 ${pct(sp.percentChange)}, 나스닥 종합지수 ${pct(nasdaq.percentChange)}, 다우존스30 산업평균지수 ${pct(dow.percentChange)}로 마감했다.`,
+    `미국 3대 지수는 S&P500지수 ${pct(sp.percentChange)}, 나스닥 종합지수 ${pct(nasdaq.percentChange)}, 다우존스30 산업평균지수 ${pct(dow.percentChange)}${equityVerb}.`,
     `미 국채 10년물 금리는 ${fmt(ten.latestValue, 2)}%, 2년물 금리는 ${fmt(two.latestValue, 2)}%이며 10년-2년 금리차는 ${fmt(spread.latestValue, 2)}%p를 기록했다.`,
     `한국시장 보조 시세는 코스피 ${fmt(kospi.latestValue, 2)}, 코스닥 ${fmt(kosdaq.latestValue, 2)}다. 달러/원 FRED 기준일은 ${krw.observationDate || "-"}로 지연 상태다.`
   ];

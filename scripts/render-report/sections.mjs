@@ -9,7 +9,16 @@ import {
   historyById, pctChangeOver, absChangeOver, PERIODS, formatPeriodChange,
   buildLineChart, closes
 } from "./utils.mjs";
-import { formatReportCalendarLine } from "../lib/report-calendar.mjs";
+import { formatReportCalendarLine, isUsEquityIntraday } from "../lib/report-calendar.mjs";
+
+// 미국 정규장 마감 전에 만든 발행본은 미국 주식·VIX가 장중 값이다. 그때는 '마감·종가'라고 쓰지 않는다.
+const INTRADAY_IDS = new Set(["SP500", "NASDAQCOM", "DJIA", "VIXCLS"]);
+
+function intradayBanner(snapshot) {
+  const calendar = snapshot?.reportCalendar || null;
+  if (!isUsEquityIntraday(calendar)) return "";
+  return `<p class="lede" style="border-left:3px solid var(--warn, #b45309);padding-left:12px;margin:0 0 14px"><b>미국 장중 값</b> · ${escapeHtml(calendar.note || "미국 주식·변동성 지표는 장중 값이며 종가가 아니다.")}</p>`;
+}
 
 /* ─────────────────────── TAPE (top ticker bar) ─────────────────────── */
 
@@ -103,7 +112,7 @@ export function renderMasthead(snapshot, briefing) {
       <div class="meta">
         <span><b>${escapeHtml(issueNum)}</b></span>
         <span>${escapeHtml(dateLabel)} <b>${escapeHtml(dowKrShort)}/${escapeHtml(dowE)}</b></span>
-        <span>US EQUITY <b>${escapeHtml(calendar?.usEquityReferenceDate || "—")}</b></span>
+        <span>US EQUITY <b>${escapeHtml(calendar?.usEquityReferenceDate || "—")}${isUsEquityIntraday(calendar) ? " 장중" : ""}</b></span>
         <span>KOREA <b>${escapeHtml(calendar?.koreaMarketReferenceDate || "—")}</b></span>
         <span>KOREA STANDARD TIME</span>
       </div>
@@ -202,9 +211,10 @@ export function renderIndexMatrix(snapshot, briefing, macroHistory) {
       <div class="num"><span class="bar"></span>§ 01</div>
       <div>
         <h2>오늘의 시장 지표</h2>
-        <p class="lede">미국 주식·금리·변동성·환율 네 축의 종가, 그리고 전일·1주·1개월·1년 대비 변동을 함께 본다. 금리는 베이시스포인트(bp), 그 외에는 퍼센트(%)로 표기한다.</p>
+        <p class="lede">미국 주식·금리·변동성·환율 네 축의 ${isUsEquityIntraday(snapshot?.reportCalendar) ? "값(미국 주식·변동성은 장중 값)" : "종가"}, 그리고 전일·1주·1개월·1년 대비 변동을 함께 본다. 금리는 베이시스포인트(bp), 그 외에는 퍼센트(%)로 표기한다.</p>
       </div>
     </div>
+    ${intradayBanner(snapshot)}
     <div class="matrix">${cells}</div>
     ${lede}
   </div></section>`;
@@ -227,7 +237,7 @@ function readVerdicts(snapshot) {
     title: "주식",
     label: !sp ? "—" : (eqUp && eqStrong) ? "상승 흐름" : (!eqUp && eqStrong) ? "조정 흐름" : "박스권",
     text: sp
-      ? `S&P500지수가 ${signed(sp.percentChange, 2)}%로 ${formatValue(sp)}에 마감했다. ${eqUp ? "위험자산 선호가 우위인 환경이다." : "차익실현 압력이 우위인 환경이다."}`
+      ? `S&P500지수가 ${signed(sp.percentChange, 2)}%로 ${formatValue(sp)}${isUsEquityIntraday(snapshot?.reportCalendar) ? "에서 거래되고 있다(미국 장중 값)" : "에 마감했다"}. ${eqUp ? "위험자산 선호가 우위인 환경이다." : "차익실현 압력이 우위인 환경이다."}`
       : "데이터 없음",
     evidence: sp ? `S&P 500 ${formatValue(sp)} · ${signed(sp.percentChange, 2)}%` : "—",
     tone: !sp ? "" : eqUp ? "" : "warn"
@@ -303,6 +313,7 @@ export function renderVerdicts(snapshot) {
 
 function renderDataTable(snapshot, macroHistory, caption) {
   const flat = flattenMetrics(snapshot);
+  const intraday = isUsEquityIntraday(snapshot?.reportCalendar);
   const rows = flat.map((it) => {
     const chg = formatChange(it);
     const dir = changeTone(it);
@@ -319,12 +330,12 @@ function renderDataTable(snapshot, macroHistory, caption) {
       <td class="num">${escapeHtml(formatValue(it))}</td>
       <td class="num ${dir}">${escapeHtml(chg)}</td>
       ${periods}
-      <td class="obs">${escapeHtml(it.observationDate || "")}</td>
+      <td class="obs">${escapeHtml(it.observationDate || "")}${intraday && INTRADAY_IDS.has(it.id) ? " 장중" : ""}</td>
     </tr>`;
   }).join("");
   return `<table class="data-table">
     <caption>${escapeHtml(caption)}</caption>
-    <thead><tr><th>지표</th><th>분류</th><th class="num">종가</th><th class="num">전일</th><th class="num">1주</th><th class="num">1개월</th><th class="num">1년</th><th>관측일</th></tr></thead>
+    <thead><tr><th>지표</th><th>분류</th><th class="num">${intraday ? "값(미국 주식·VIX는 장중)" : "종가"}</th><th class="num">전일</th><th class="num">1주</th><th class="num">1개월</th><th class="num">1년</th><th>관측일</th></tr></thead>
     <tbody>${rows}</tbody>
   </table>`;
 }
@@ -337,9 +348,10 @@ export function renderDataAndCurve(snapshot, macroHistory) {
       <div class="num"><span class="bar"></span>§ 03</div>
       <div>
         <h2>전체 지표 데이터 · 스프레드 vs 나스닥</h2>
-        <p class="lede">표는 오늘 마감된 모든 지표의 종가와 1주·1개월·1년 변동을 보여줍니다. 하단 차트는 <b>10년–2년 금리 스프레드</b>가 5년 동안 움직인 흐름을 <b>나스닥 지수</b>와 같은 그래프에 겹쳐, 둘 사이의 상관관계와 시점별 갈림길을 한눈에 보여줍니다.</p>
+        <p class="lede">${isUsEquityIntraday(snapshot?.reportCalendar) ? "표는 모든 지표의 최근 값과 1주·1개월·1년 변동을 보여줍니다. 미국 주식·VIX는 미국 장중 값이며 종가가 아닙니다." : "표는 오늘 마감된 모든 지표의 종가와 1주·1개월·1년 변동을 보여줍니다."} 하단 차트는 <b>10년–2년 금리 스프레드</b>가 5년 동안 움직인 흐름을 <b>나스닥 지수</b>와 같은 그래프에 겹쳐, 둘 사이의 상관관계와 시점별 갈림길을 한눈에 보여줍니다.</p>
       </div>
     </div>
+    ${intradayBanner(snapshot)}
     ${tbl}
     ${spreadVsNasdaq}
   </div></section>`;
@@ -993,7 +1005,7 @@ export function renderFreshness(snapshot) {
       <span><span class="chip delayed" style="margin-right:6px">지연</span>${summary.delayedCount ?? 0}건</span>
       <span><span class="chip stale" style="margin-right:6px">오래됨</span>${summary.staleCount ?? 0}건</span>
       <span style="margin-left:auto">기준일 ${escapeHtml(summary.reportDate || "")}</span>
-      ${calendar?.usEquityReferenceDate ? `<span>미국 주식 ${escapeHtml(calendar.usEquityReferenceDate)}</span>` : ""}
+      ${calendar?.usEquityReferenceDate ? `<span>미국 주식 ${escapeHtml(calendar.usEquityReferenceDate)}${isUsEquityIntraday(calendar) ? " 장중" : ""}</span>` : ""}
     </div>`;
 
   return `<section class="section"><div class="shell">
@@ -1099,7 +1111,7 @@ export function renderColophon(snapshot, briefing) {
     <div class="row">
       <span>발행: ${escapeHtml(formatDateTimeKST(snapshot.generatedAt))} KST</span>
       <span>리포트 일자: ${escapeHtml(briefing?.date || snapshot.reportDate || "—")}</span>
-      ${calendar?.usEquityReferenceDate ? `<span>미국 주식 기준일: ${escapeHtml(calendar.usEquityReferenceDate)}</span>` : ""}
+      ${calendar?.usEquityReferenceDate ? `<span>미국 주식 기준일: ${escapeHtml(calendar.usEquityReferenceDate)}${isUsEquityIntraday(calendar) ? " (미국 장중 값)" : ""}</span>` : ""}
       ${calendar?.koreaMarketReferenceDate ? `<span>한국 시장 기준일: ${escapeHtml(calendar.koreaMarketReferenceDate)}</span>` : ""}
       <span>모드: ${escapeHtml(snapshot.mode || "fred")}</span>
     </div>
