@@ -2,24 +2,89 @@ name: Daily Economy Report
 
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "오늘 리포트가 이미 있어도 다시 만든다"
+        type: boolean
+        default: false
   schedule:
-    # Primary: 06:07 KST. Backup: 09:07 KST. GitHub Actions uses UTC.
-    # Scheduled runs can be delayed or dropped under GitHub Actions load, so keep
-    # a same-day backup and skip it when the primary has already published.
-    - cron: "7 21 * * *"
-    - cron: "7 0 * * *"
+    # GitHub Actions cron은 UTC다. 이 저장소의 예약 실행은 정시에 돌지 않는다.
+    # 2026-11 기준 06:07 KST 예약이 09:00~13:00 KST에, 12월 초에는 5~19시간 뒤에 시작했다.
+    # 그래서 한 시각에 기대지 않고 23:17~07:47 KST에 30분 간격으로 걸어 두고,
+    # guard 작업이 "06:30 KST 이후이고 오늘 리포트가 아직 없을 때"만 생성하게 한다.
+    # 나머지 예약 실행은 guard에서 10초쯤 쓰고 끝난다.
+    # 06:30 KST = 21:30 UTC: 미국 정규장 마감(겨울 21:00 UTC, 여름 20:00 UTC) 뒤 30~90분.
+    - cron: "17,47 14-22 * * *"
+    # 아침 창을 놓친 날의 예비: 09:17, 11:17, 13:17 KST
+    - cron: "17 0,2,4 * * *"
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+# 예약 실행과 수동 실행이 겹치면 뒤에 온 실행은 앞 실행이 끝날 때까지 기다린 뒤 guard부터 돈다.
 concurrency:
   group: daily-economy-report
   cancel-in-progress: false
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+      report_date: ${{ steps.check.outputs.report_date }}
+    steps:
+      - name: Decide whether to generate today's report
+        id: check
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          report_date="$(TZ=Asia/Seoul date +%F)"
+          now_hm="$(TZ=Asia/Seoul date +%H%M)"
+          echo "report_date=${report_date}" >> "$GITHUB_OUTPUT"
+          decide() {
+            echo "skip=$1" >> "$GITHUB_OUTPUT"
+            echo "$2" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          }
+
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && "$FORCE" == "true" ]]; then
+            decide false "force=true: ${report_date} 리포트를 다시 만든다."
+          fi
+
+          # 늦게 시작한 예약 실행이 미국 장중(00:00~06:30 KST)에 다음 날짜 리포트를 만들지 않게 한다.
+          # 2026-12-02·12-03 리포트가 00:56·01:42 KST에 장중 값으로 만들어진 일이 있었다.
+          if [[ "$EVENT_NAME" == "schedule" ]] && (( 10#$now_hm < 630 || 10#$now_hm >= 2200 )); then
+            decide true "예약 실행 ${now_hm} KST: 생성 시간대(06:30~22:00 KST) 밖이라 건너뛴다."
+          fi
+
+          exists() {
+            local code
+            code="$(curl -sS -o /dev/null -w '%{http_code}' \
+              -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/$1?ref=report-data")"
+            case "$code" in
+              200) return 0 ;;
+              404) return 1 ;;
+              *) echo "report-data 확인 실패: $1 HTTP ${code}" >&2; exit 1 ;;
+            esac
+          }
+
+          if exists "reports/${report_date}.html" && exists "archive/${report_date}/latest/manifest.json"; then
+            decide true "${report_date} 리포트와 archive manifest가 이미 있어 건너뛴다 (${EVENT_NAME})."
+          fi
+          decide false "${report_date} 리포트가 없어 생성한다 (${EVENT_NAME}, ${now_hm} KST)."
+
   build-report:
+    needs: guard
+    if: ${{ needs.guard.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -46,27 +111,12 @@ jobs:
         shell: bash
         run: rsync -a --exclude .git _generated/ ./
 
-      - name: Check whether today's report already exists
-        id: report_guard
-        shell: bash
-        run: |
-          report_date="$(TZ=Asia/Seoul date +%F)"
-          echo "report_date=${report_date}" >> "$GITHUB_OUTPUT"
-          if [[ "${{ github.event_name }}" == "schedule" && -f "reports/${report_date}.html" && -f "archive/${report_date}/latest/manifest.json" ]]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "Report ${report_date} and archive manifest already exist; skipping scheduled duplicate."
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Set up Node
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
       - name: Generate report
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         run: npm run publish:full-rich
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
@@ -74,20 +124,17 @@ jobs:
           STRICT_REWRITE_VALIDATION: "1"
 
       - name: Validate generated report
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         run: |
           npm run check:quality
           npm run check:copy
 
       - name: Build notification payload
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         id: payload
         run: node scripts/notify-build-payload.mjs
         env:
           PAGES_BASE_URL: ${{ env.PAGES_BASE_URL }}
 
       - name: Commit generated report to report-data branch
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         run: |
           rsync -a --delete --exclude .git data posts reports archive report.html _generated/
           cd _generated
@@ -98,7 +145,6 @@ jobs:
           git push origin report-data
 
       - name: Build Pages artifact
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         run: |
           mkdir -p public
           cp index.html settings.html app.js settings.js styles.css favicon.svg report.html public/
@@ -106,22 +152,19 @@ jobs:
           if [ -d archive ]; then cp -R archive public/; fi
 
       - name: Configure GitHub Pages
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
       - name: Deploy to GitHub Pages
-        if: ${{ steps.report_guard.outputs.skip != 'true' }}
         id: deployment
         uses: actions/deploy-pages@v4
 
       - name: Send email notification
-        if: ${{ steps.report_guard.outputs.skip != 'true' && env.EMAIL_USERNAME != '' && env.EMAIL_APP_PASSWORD != '' && env.EMAIL_TO != '' }}
+        if: ${{ env.EMAIL_USERNAME != '' && env.EMAIL_APP_PASSWORD != '' && env.EMAIL_TO != '' }}
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
@@ -140,7 +183,7 @@ jobs:
           attachments: report.html
 
       - name: Send Telegram notification
-        if: ${{ steps.report_guard.outputs.skip != 'true' && env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHAT_ID != '' }}
+        if: ${{ env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHAT_ID != '' }}
         env:
           SUMMARY_MD: ${{ steps.payload.outputs.summary_md }}
           REPORT_DATE: ${{ steps.payload.outputs.report_date }}

@@ -120,7 +120,7 @@ FRED 시리즈:
 
 동작 순서:
 
-1. 매일 06:07 KST에 1차 실행, 09:07 KST에 예비 실행
+1. 예약 실행을 23:17~07:47 KST에 30분 간격, 09:17·11:17·13:17 KST에 예비로 걸어 둔다. GitHub가 예약을 몇 시간씩 늦게 돌리기 때문이다. `guard` 작업이 06:30 KST 이후이고 오늘 리포트가 없을 때만 생성으로 넘기고, 나머지 실행은 건너뛴다. 수동 실행(`workflow_dispatch`)도 오늘 리포트가 있으면 건너뛰며, 다시 만들려면 `gh workflow run daily-report.yml -f force=true`를 쓴다
 2. `report-data` 브랜치에서 이전 생성물 상태를 복원
 3. `npm run publish:full-rich`로 수집·생성·렌더링·아카이브·사후 검증 실행
 4. `data`, `posts`, `reports`, `archive`, `report.html` 생성물을 `report-data` 브랜치에 커밋·푸시

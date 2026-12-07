@@ -4,7 +4,7 @@ status: maintenance
 area: personal-economy
 project_id: fred-market-briefing
 created: 2026-05-14
-updated: 2026-12-01
+updated: 2026-12-07
 original_path: /Users/parkhankyu/박한규/personal-work/economy/fred-market-briefing
 current_path: /Users/parkhankyu/Knowledge-OS/01_Areas/personal-economy/projects/fred-market-briefing
 remote: https://github.com/Hankyugogo/fred_project
@@ -87,6 +87,14 @@ This project belongs to the `personal-economy` Area. It was moved into Knowledge
 - 2026-11-10: 로컬 launchd `com.parkhankyu.fred-dispatch`(06:10)를 껐다. 실행 요청은 06 `scripts/261006_daily-dashboard_r1.sh`가 07:50 첫 실행 때 뒤에서 부르고 최대 20분 기다린다. 근거는 [[01_Areas/개인경제/projects/06-2606-개인자산/docs/261110_시장파이프라인-통합안_r1|시장 파이프라인 통합안 r1]]. plist는 `~/Library/LaunchAgents/disabled/`에 있다.
 - 2026-12-01: 11-23~12-01 중 7일 06 계기판 로그에 `fred-dispatch code 2`가 남았다. 07:50 첫 실행 때 `gh workflow run`이 `error connecting to api.github.com`으로 한 번 실패하면 바로 끝났기 때문이다(그날 리포트는 09시대 매시 실행이 다시 요청해 게시됐다). `automation/261106_fred-dispatch_r1.sh`가 대기 시간(06은 20분) 안에서 1분마다 실행 요청을 다시 하고, 늦게 요청이 들어가면 요청 뒤 최소 6분을 기다리도록 고쳤다. 종료 코드 2는 대기 시간 내내 요청이 실패했을 때만 나온다. 다음 확인: 12-02 07:50 실행에서 `logs/fred-dispatch.log`에 `dispatch ... (요청 N회 실패 뒤)` 또는 `dispatch`와 `ready`가 남는지 본다.
 
+- 2026-12-07: 리포트 생성을 GitHub 예약 실행 중심으로 바꿨다(사용자 승인). 예약 트리거(06:07·09:07 KST)는 전부터 있었지만 GitHub가 늦게 돌렸다. 예약 실행 300건의 시작 시각을 보면 06:07 KST 예약이 7월에는 07시대, 9월 08시대, 10월 08~10시, 11월 09~13시에 시작했고 12-01~12-07에는 5~19시간 뒤에 시작했다. 늦게 시작한 실행이 자정을 넘겨 12-02(00:56 KST)·12-03(01:42 KST) 리포트를 미국 장중 값으로, 12-04 리포트를 마감 2분 전(05:58 KST)에 만든 일도 있었다.
+  - 예약 시각: `17,47 14-22 * * *`(23:17~07:47 KST, 30분 간격 18회)와 `17 0,2,4 * * *`(09:17·11:17·13:17 KST 예비). 한 시각에 기대지 않고 여러 번 걸어, 어느 실행이든 06:30 KST 이후 처음 시작한 것이 리포트를 만든다.
+  - `guard` 작업: 예약 실행은 06:30~22:00 KST이고 오늘(KST) 리포트가 report-data에 없을 때만 생성한다. 수동 실행도 오늘 리포트가 있으면 건너뛴다(전에는 수동 실행이 항상 다시 만들었다). 다시 만들 때는 `gh workflow run daily-report.yml -f force=true`. guard는 Pages 환경 없이 따로 돌아 건너뛰는 실행은 10초쯤 쓴다. concurrency 그룹 `daily-economy-report`가 겹친 실행을 줄 세우므로 뒤 실행은 앞 실행이 게시한 뒤 guard에서 걸러진다.
+  - 06:30 KST(21:30 UTC) 근거: 미국 정규장 마감이 겨울 21:00 UTC, 여름 20:00 UTC다. 마감 뒤 실행한 12-05 리포트(23:01 UTC 생성)와 11-28 리포트(22:50 UTC 생성)는 직전 거래일 종가를 담았다. FRED의 SP500·VIXCLS는 하루 늦어 `fetch:market-supplements`가 네이버 금융 세계지수 값으로 바꿔 넣으므로 FRED 갱신을 기다릴 필요가 없다. DGS2·DGS10은 어느 시각에 돌려도 1~2거래일 늦다. 생성은 3~5분 걸려, 06:30~07:50 KST에 시작하는 예약 실행이 하나라도 제때 돌면 08시 전에 게시된다. 마감 30분 뒤 실행에서 종가가 들어오는지는 아직 본 적이 없어 12-08 리포트의 `usEquityReferenceDate`로 확인한다.
+  - 주말·미국 휴장일도 지금처럼 매일 만든다.
+  - `automation/261106_fred-dispatch_r1.sh`는 예비로 남겼다. 오늘 리포트가 있으면 요청 없이 0으로 끝나고, 없을 때만 요청한다. 종료 코드 0·1·2는 그대로다.
+  - 60일 무활동 시 예약 중지: `main`은 2026-07-12부터 12-07까지 148일 동안 원격 커밋이 없었는데 예약 실행은 계속 돌았다. report-data로 올라가는 매일 게시 커밋이 저장소 활동으로 잡힌다고 본다. 리포트 생성이 60일 넘게 끊기면 예약이 꺼질 수 있고, 그때는 `gh workflow enable daily-report.yml -R Hankyugogo/fred_project`로 다시 켠다.
+  - 남은 위험: GitHub가 모든 예약 실행을 08시 뒤로 미루는 날은 예비 스크립트(06 아침 실행)에 기댄다. 12-08부터 한 주 동안 `gh run list -R Hankyugogo/fred_project --workflow daily-report.yml --event schedule --limit 30`으로 예약 실행 시작 시각과 생성 시각을 보고, 08시 전 게시가 안 되는 날이 잦으면 GitHub 밖에서 실행을 요청하는 방법(외부 예약 서비스가 workflow_dispatch API 호출)을 사용자와 정한다.
 - Use `settings.html` for watchlist add/edit/delete instead of direct vibe-coding changes.
 - Use `npm run admin` when settings must be saved back to `config/watchlist-stocks.json` and followed by watchlist regeneration.
 - Keep `npm run check:copy` green by running public outputs through `scripts/editorial-copy.mjs` before publication.
