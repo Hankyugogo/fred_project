@@ -94,6 +94,7 @@ This project belongs to the `personal-economy` Area. It was moved into Knowledge
   - 주말·미국 휴장일도 지금처럼 매일 만든다.
   - `automation/261106_fred-dispatch_r1.sh`는 예비로 남겼다. 오늘 리포트가 있으면 요청 없이 0으로 끝나고, 없을 때만 요청한다. 종료 코드 0·1·2는 그대로다.
   - 60일 무활동 시 예약 중지: `main`은 2026-07-12부터 12-07까지 148일 동안 원격 커밋이 없었는데 예약 실행은 계속 돌았다. report-data로 올라가는 매일 게시 커밋이 저장소 활동으로 잡힌다고 본다. 리포트 생성이 60일 넘게 끊기면 예약이 꺼질 수 있고, 그때는 `gh workflow enable daily-report.yml -R Hankyugogo/fred_project`로 다시 켠다.
+  - 12-07 시험: 커밋 `7d3fdf0`을 origin main에 올린 뒤 수동 실행 47766941964(15:50 KST)가 guard 2초 만에 "2026-12-07 리포트와 archive manifest가 이미 있어 건너뛴다"로 끝났고 build-report는 skipped, report-data는 `9282b9e` 그대로였다. 새 예약의 첫 실행은 12-07 23:17 KST(시간대 밖이라 건너뛰는 것이 정상)이고, 첫 생성 후보는 12-08 06:47 KST 예약이다.
   - 남은 위험: GitHub가 모든 예약 실행을 08시 뒤로 미루는 날은 예비 스크립트(06 아침 실행)에 기댄다. 12-08부터 한 주 동안 `gh run list -R Hankyugogo/fred_project --workflow daily-report.yml --event schedule --limit 30`으로 예약 실행 시작 시각과 생성 시각을 보고, 08시 전 게시가 안 되는 날이 잦으면 GitHub 밖에서 실행을 요청하는 방법(외부 예약 서비스가 workflow_dispatch API 호출)을 사용자와 정한다.
 - Use `settings.html` for watchlist add/edit/delete instead of direct vibe-coding changes.
 - Use `npm run admin` when settings must be saved back to `config/watchlist-stocks.json` and followed by watchlist regeneration.
