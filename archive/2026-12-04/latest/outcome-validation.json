@@ -4,16 +4,16 @@
   "briefingTitle": "[데일리 마감] 나스닥 0.32% 상승… 장기금리 5.06% 부담 지속",
   "sourceRunId": "20261203T205858616Z",
   "sourceGeneratedAt": "2026-12-03T20:58:13.633Z",
-  "validatedAt": "2026-12-07T23:23:10.786Z",
-  "validationRunId": "20261207T232310699Z",
+  "validatedAt": "2026-12-08T23:31:01.202Z",
+  "validationRunId": "20261208T233101137Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-07T23:22:52.826Z",
+    "macroHistoryGeneratedAt": "2026-12-08T23:30:40.318Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
   "overall": {
-    "status": "partial",
-    "score": 33.3,
+    "status": "complete",
+    "score": 16.7,
     "classification": "miss"
   },
   "horizons": [
@@ -54,11 +54,11 @@
           "label": "S&P 500",
           "baseDate": "2026-12-03",
           "baseValue": 7404.36,
-          "targetDate": "2026-12-07",
-          "actualValue": 7222.54,
+          "targetDate": "2026-12-04",
+          "actualValue": 7297.07,
           "horizonSessions": 1,
-          "absoluteChange": -181.82,
-          "percentChange": -2.4556,
+          "absoluteChange": -107.29,
+          "percentChange": -1.449,
           "status": "complete"
         },
         "NASDAQCOM": {
@@ -126,11 +126,11 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-04",
           "baseValue": 1321,
-          "targetDate": "2026-12-08",
-          "actualValue": 1313,
+          "targetDate": "2026-12-09",
+          "actualValue": 1320,
           "horizonSessions": 1,
-          "absoluteChange": -8,
-          "percentChange": -0.6056,
+          "absoluteChange": -1,
+          "percentChange": -0.0757,
           "status": "complete"
         },
         "DCOILWTICO": {
@@ -138,11 +138,11 @@
           "label": "WTI 유가",
           "baseDate": "2026-12-03",
           "baseValue": 84.23,
-          "targetDate": "2026-12-07",
-          "actualValue": 81.24,
+          "targetDate": "2026-12-08",
+          "actualValue": 82.16,
           "horizonSessions": 1,
-          "absoluteChange": -2.99,
-          "percentChange": -3.5498,
+          "absoluteChange": -2.07,
+          "percentChange": -2.4576,
           "status": "complete"
         }
       },
@@ -170,9 +170,9 @@
           "status": "touched",
           "baseDate": "2026-12-04",
           "baseValue": 1321,
-          "checkedThroughDate": "2026-12-08",
-          "min": 1313,
-          "max": 1313,
+          "checkedThroughDate": "2026-12-09",
+          "min": 1320,
+          "max": 1320,
           "touchedThresholds": [
             1320
           ]
@@ -202,9 +202,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-04",
           "baseValue": 1321,
-          "checkedThroughDate": "2026-12-08",
-          "min": 1313,
-          "max": 1313,
+          "checkedThroughDate": "2026-12-09",
+          "min": 1320,
+          "max": 1320,
           "touchedThresholds": []
         },
         {
@@ -286,12 +286,12 @@
     },
     {
       "horizonSessions": 5,
-      "status": "pending",
-      "score": null,
-      "classification": "pending",
+      "status": "complete",
+      "score": 0,
+      "classification": "miss",
       "hitCount": 0,
       "partialCount": 0,
-      "missCount": 0,
+      "missCount": 1,
       "checks": [
         {
           "id": "equity-follow-through",
@@ -304,8 +304,8 @@
           "id": "rate-follow-through",
           "label": "금리 방향성",
           "expected": "up",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "mixed",
+          "result": "miss"
         },
         {
           "id": "volatility-follow-through",
@@ -323,8 +323,8 @@
           "baseValue": 7404.36,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-07"
+          "availableFutureSessions": 3,
+          "latestHistoryDate": "2026-12-08"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -333,8 +333,8 @@
           "baseValue": 24768.14,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 2,
-          "latestHistoryDate": "2026-12-07"
+          "availableFutureSessions": 3,
+          "latestHistoryDate": "2026-12-08"
         },
         "DJIA": {
           "id": "DJIA",
@@ -343,28 +343,32 @@
           "baseValue": 51149.38,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 2,
-          "latestHistoryDate": "2026-12-07"
+          "availableFutureSessions": 3,
+          "latestHistoryDate": "2026-12-08"
         },
         "DGS10": {
           "id": "DGS10",
           "label": "미 국채 10년물",
           "baseDate": "2026-12-01",
           "baseValue": 5.06,
+          "targetDate": "2026-12-08",
+          "actualValue": 5.01,
           "horizonSessions": 5,
-          "status": "pending",
-          "availableFutureSessions": 4,
-          "latestHistoryDate": "2026-12-07"
+          "absoluteChange": -0.05,
+          "percentChange": -0.9881,
+          "status": "complete"
         },
         "DGS2": {
           "id": "DGS2",
           "label": "미 국채 2년물",
           "baseDate": "2026-12-01",
           "baseValue": 4.84,
+          "targetDate": "2026-12-08",
+          "actualValue": 4.83,
           "horizonSessions": 5,
-          "status": "pending",
-          "availableFutureSessions": 4,
-          "latestHistoryDate": "2026-12-07"
+          "absoluteChange": -0.01,
+          "percentChange": -0.2066,
+          "status": "complete"
         },
         "VIXCLS": {
           "id": "VIXCLS",
@@ -373,8 +377,8 @@
           "baseValue": 18.61,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 2,
-          "latestHistoryDate": "2026-12-07"
+          "availableFutureSessions": 3,
+          "latestHistoryDate": "2026-12-08"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
@@ -384,7 +388,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-08"
+          "latestHistoryDate": "2026-12-09"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -394,7 +398,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-07"
+          "latestHistoryDate": "2026-12-08"
         }
       },
       "watchLevels": [
@@ -407,7 +411,7 @@
           "status": "not_touched",
           "baseDate": "2026-12-01",
           "baseValue": 5.06,
-          "checkedThroughDate": "2026-12-07",
+          "checkedThroughDate": "2026-12-08",
           "min": 5.01,
           "max": 5.08,
           "touchedThresholds": []
@@ -421,9 +425,9 @@
           "status": "touched",
           "baseDate": "2026-12-04",
           "baseValue": 1321,
-          "checkedThroughDate": "2026-12-08",
-          "min": 1313,
-          "max": 1313,
+          "checkedThroughDate": "2026-12-09",
+          "min": 1320,
+          "max": 1320,
           "touchedThresholds": [
             1320
           ]
@@ -437,7 +441,7 @@
           "status": "touched",
           "baseDate": "2026-12-03",
           "baseValue": 24768.14,
-          "checkedThroughDate": "2026-12-07",
+          "checkedThroughDate": "2026-12-08",
           "min": 23826.04,
           "max": 24186.78,
           "touchedThresholds": [
@@ -453,9 +457,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-04",
           "baseValue": 1321,
-          "checkedThroughDate": "2026-12-08",
-          "min": 1313,
-          "max": 1313,
+          "checkedThroughDate": "2026-12-09",
+          "min": 1320,
+          "max": 1320,
           "touchedThresholds": []
         },
         {
@@ -467,7 +471,7 @@
           "status": "touched",
           "baseDate": "2026-12-03",
           "baseValue": 18.61,
-          "checkedThroughDate": "2026-12-07",
+          "checkedThroughDate": "2026-12-08",
           "min": 21.67,
           "max": 23.26,
           "touchedThresholds": [
@@ -489,7 +493,7 @@
           "status": "not_touched",
           "baseDate": "2026-12-01",
           "baseValue": 5.06,
-          "checkedThroughDate": "2026-12-07",
+          "checkedThroughDate": "2026-12-08",
           "min": 5.01,
           "max": 5.08,
           "touchedThresholds": []
@@ -522,7 +526,7 @@
           "status": "not_touched",
           "baseDate": "2026-12-01",
           "baseValue": 5.06,
-          "checkedThroughDate": "2026-12-07",
+          "checkedThroughDate": "2026-12-08",
           "min": 5.01,
           "max": 5.08,
           "touchedThresholds": []
