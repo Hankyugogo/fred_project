@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "reportDate": "2026-12-10",
+  "briefingTitle": "미 증시 혼조 마감 속 4.92% 장기금리 부담",
+  "sourceRunId": "20261210T004754174Z",
+  "sourceGeneratedAt": "2026-12-10T00:47:18.035Z",
+  "validatedAt": "2026-12-10T00:47:54.536Z",
+  "validationRunId": "20261210T004754437Z",
+  "basis": {
+    "macroHistoryGeneratedAt": "2026-12-10T00:47:40.269Z",
+    "macroHistoryRange": "~14mo",
+    "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
+  },
+  "overall": {
+    "status": "pending",
+    "score": null,
+    "classification": "pending"
+  },
+  "horizons": [
+    {
+      "horizonSessions": 1,
+      "status": "pending",
+      "score": null,
+      "classification": "pending",
+      "hitCount": 0,
+      "partialCount": 0,
+      "missCount": 0,
+      "checks": [
+        {
+          "id": "equity-follow-through",
+          "label": "주식 방향성",
+          "expected": "mixed",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "rate-follow-through",
+          "label": "금리 방향성",
+          "expected": "down",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "volatility-follow-through",
+          "label": "변동성 방향성",
+          "expected": "down",
+          "actual": "pending",
+          "result": "pending"
+        }
+      ],
+      "observations": {
+        "SP500": {
+          "id": "SP500",
+          "label": "S&P 500",
+          "baseDate": "2026-12-09",
+          "baseValue": 7258.07,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "NASDAQCOM": {
+          "id": "NASDAQCOM",
+          "label": "나스닥종합지수",
+          "baseDate": "2026-12-09",
+          "baseValue": 24063.38,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DJIA": {
+          "id": "DJIA",
+          "label": "다우지수",
+          "baseDate": "2026-12-09",
+          "baseValue": 50735.17,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DGS10": {
+          "id": "DGS10",
+          "label": "미 국채 10년물",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DGS2": {
+          "id": "DGS2",
+          "label": "미 국채 2년물",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.78,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "VIXCLS": {
+          "id": "VIXCLS",
+          "label": "VIX",
+          "baseDate": "2026-12-09",
+          "baseValue": 20.73,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DEXKOUS": {
+          "id": "DEXKOUS",
+          "label": "달러/원 환율",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-10"
+        },
+        "DCOILWTICO": {
+          "id": "DCOILWTICO",
+          "label": "WTI 유가",
+          "baseDate": "2026-12-09",
+          "baseValue": 82.22,
+          "horizonSessions": 1,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        }
+      },
+      "watchLevels": [
+        {
+          "text": "미 국채 10년물 5.00%",
+          "id": "DGS10",
+          "thresholds": [
+            5
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "달러/원 1,300원선",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1300
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9
+        },
+        {
+          "text": "변동성지수(VIX) 20선",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "달러/원 1,350원",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1350
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9
+        },
+        {
+          "text": "미 국채 2년물 4.80%",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피지수 5,300선",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 10년물 4.50%",
+          "id": "DGS10",
+          "thresholds": [
+            4.5
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "장단기 금리차 0.14%p",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피 외국인 누적 순매수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "연준 기준금리 경로",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 국채 10년물 4.00%",
+          "id": "DGS10",
+          "thresholds": [
+            4
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "광의 달러지수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "장기금리가 추가 상승하여 5.00%를 위협할 경우 성장주 밸류에이션 압박이 심화될 수 있다.",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        }
+      ]
+    },
+    {
+      "horizonSessions": 5,
+      "status": "pending",
+      "score": null,
+      "classification": "pending",
+      "hitCount": 0,
+      "partialCount": 0,
+      "missCount": 0,
+      "checks": [
+        {
+          "id": "equity-follow-through",
+          "label": "주식 방향성",
+          "expected": "mixed",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "rate-follow-through",
+          "label": "금리 방향성",
+          "expected": "down",
+          "actual": "pending",
+          "result": "pending"
+        },
+        {
+          "id": "volatility-follow-through",
+          "label": "변동성 방향성",
+          "expected": "down",
+          "actual": "pending",
+          "result": "pending"
+        }
+      ],
+      "observations": {
+        "SP500": {
+          "id": "SP500",
+          "label": "S&P 500",
+          "baseDate": "2026-12-09",
+          "baseValue": 7258.07,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "NASDAQCOM": {
+          "id": "NASDAQCOM",
+          "label": "나스닥종합지수",
+          "baseDate": "2026-12-09",
+          "baseValue": 24063.38,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DJIA": {
+          "id": "DJIA",
+          "label": "다우지수",
+          "baseDate": "2026-12-09",
+          "baseValue": 50735.17,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DGS10": {
+          "id": "DGS10",
+          "label": "미 국채 10년물",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DGS2": {
+          "id": "DGS2",
+          "label": "미 국채 2년물",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.78,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "VIXCLS": {
+          "id": "VIXCLS",
+          "label": "VIX",
+          "baseDate": "2026-12-09",
+          "baseValue": 20.73,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        },
+        "DEXKOUS": {
+          "id": "DEXKOUS",
+          "label": "달러/원 환율",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-10"
+        },
+        "DCOILWTICO": {
+          "id": "DCOILWTICO",
+          "label": "WTI 유가",
+          "baseDate": "2026-12-09",
+          "baseValue": 82.22,
+          "horizonSessions": 5,
+          "status": "pending",
+          "availableFutureSessions": 0,
+          "latestHistoryDate": "2026-12-09"
+        }
+      },
+      "watchLevels": [
+        {
+          "text": "미 국채 10년물 5.00%",
+          "id": "DGS10",
+          "thresholds": [
+            5
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "달러/원 1,300원선",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1300
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9
+        },
+        {
+          "text": "변동성지수(VIX) 20선",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "달러/원 1,350원",
+          "id": "DEXKOUS",
+          "thresholds": [
+            1350
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-10",
+          "baseValue": 1316.9
+        },
+        {
+          "text": "미 국채 2년물 4.80%",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피지수 5,300선",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 10년물 4.50%",
+          "id": "DGS10",
+          "thresholds": [
+            4.5
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "장단기 금리차 0.14%p",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "코스피 외국인 누적 순매수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "연준 기준금리 경로",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "미 국채 10년물 4.00%",
+          "id": "DGS10",
+          "thresholds": [
+            4
+          ],
+          "status": "pending",
+          "baseDate": "2026-12-09",
+          "baseValue": 4.92
+        },
+        {
+          "text": "광의 달러지수",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        },
+        {
+          "text": "장기금리가 추가 상승하여 5.00%를 위협할 경우 성장주 밸류에이션 압박이 심화될 수 있다.",
+          "id": null,
+          "thresholds": [],
+          "status": "unparsed"
+        }
+      ]
+    }
+  ]
+}
