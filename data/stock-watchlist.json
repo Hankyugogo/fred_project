@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:06:54.424Z",
+  "generatedAt": "2026-12-12T23:01:24.996Z",
   "title": "관심 종목 매크로·마이크로 분석",
   "description": "관심 목록은 코스피지수, 코스피 인버스 레버리지 ETF, NVIDIA, SK하이닉스, 삼성전자로 구성한다.",
   "source": {
@@ -7,12 +7,12 @@
     "briefingsPath": "data/briefings.json",
     "priceHistoryPath": "data/watchlist-prices.json",
     "configPath": "config/watchlist-stocks.json",
-    "snapshotGeneratedAt": "2026-12-11T22:06:34.689Z",
-    "latestBriefingDate": "2026-12-12",
-    "priceHistoryGeneratedAt": "2026-12-11T22:06:54.245Z"
+    "snapshotGeneratedAt": "2026-12-12T23:01:02.605Z",
+    "latestBriefingDate": "2026-12-13",
+    "priceHistoryGeneratedAt": "2026-12-12T23:01:24.806Z"
   },
   "macroBackdrop": {
-    "reportDate": "2026-12-12",
+    "reportDate": "2026-12-13",
     "title": "나스닥 상대 강세, 10년물 4.88% · VIX 23.25",
     "summary": "주가지수는 올랐지만 경계감도 함께 남았다. S&P500지수는 +0.28%, 나스닥 종합지수는 +1.09%, 다우존스30 산업평균지수는 -0.31%를 기록했다. 나스닥이 +1.09%를 기록하며 대형 성장주가 상대적으로 강했다. 주가가 상승했음에도 변동성이 높아 기술적 반등의 지속성을 추가로 확인해야 하는 국면이다. 미 국채 10년물 금리는 4.88%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.74%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
     "signals": [
@@ -39,8 +39,8 @@
       },
       {
         "label": "달러/원",
-        "value": "1327원",
-        "change": "-0.41%",
+        "value": "1327.5원",
+        "change": "-0.38%",
         "tone": "up",
         "note": "외국인 매매와 환율 민감 업종의 핵심 변수다."
       }
@@ -118,7 +118,7 @@
       },
       "price": 5064.32,
       "changePercent": -5.36,
-      "macroScore": 58,
+      "macroScore": 57,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
@@ -133,7 +133,7 @@
         "asOf": "2026-12-11",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=KOSPI",
-        "historyLength": 245,
+        "historyLength": 244,
         "score": 37,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -1457,14 +1457,14 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -0.4,
+            "expectedReturnPct": -0.49,
             "upProbabilityPct": 48,
             "rangeLowPct": -3.43,
             "rangeHighPct": 3.43
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -2.95,
+            "expectedReturnPct": -3.11,
             "upProbabilityPct": 47,
             "rangeLowPct": -8.28,
             "rangeHighPct": 8.28
@@ -1573,7 +1573,7 @@
         "asOf": "2026-12-11",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=252670",
-        "historyLength": 245,
+        "historyLength": 244,
         "score": 69,
         "tone": "상방 우위",
         "toneClass": "positive",
@@ -2992,57 +2992,50 @@
         "수출 규제와 공급망 제약은 매출 가시성을 흔들 수 있다."
       ],
       "quote": {
-        "price": 125.57,
-        "changePercent": -5.46,
+        "price": 127.53,
+        "changePercent": 1.56,
         "currency": "USD",
         "source": "watchlist-prices"
       },
-      "price": 125.57,
-      "changePercent": -5.46,
+      "price": 127.53,
+      "changePercent": 1.56,
       "macroScore": 66,
       "macroTone": "우호",
       "macroToneClass": "positive",
       "sectorSignal": null,
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-11",
         "source": "nasdaq-historical",
         "sourceUrl": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
         "historyLength": 251,
-        "score": 0,
+        "score": 1,
         "tone": "하방 경계",
         "toneClass": "negative",
-        "summary": "하방 경계 신호다. 20거래일 수익률 -27.72%, RSI 41.5, 60일 추세 -41.29% 기준으로 판단했다.",
+        "summary": "하방 경계 신호다. 20거래일 수익률 -23.26%, RSI 51, 60일 추세 -41.86% 기준으로 판단했다.",
         "indicators": {
-          "close": 125.57,
-          "return1d": -5.46,
-          "return5d": -16.6,
-          "return20d": -27.72,
-          "return60d": -41.29,
-          "ma20": 147.6385,
-          "ma60": 193.3775,
-          "ma120": 202.0736,
-          "rsi14": 41.5,
-          "macd": -15.1851,
-          "macdSignal": -14.7733,
-          "macdHistogram": -0.4118,
+          "close": 127.53,
+          "return1d": 1.56,
+          "return5d": -8.13,
+          "return20d": -23.26,
+          "return60d": -41.86,
+          "ma20": 145.7055,
+          "ma60": 191.8473,
+          "ma120": 201.4693,
+          "rsi14": 51,
+          "macd": -15.1686,
+          "macdSignal": -14.8524,
+          "macdHistogram": -0.3162,
           "dailyVolatility20d": 8.4,
-          "annualVolatility20d": 133.4,
-          "slope60d": -41.29,
-          "drawdown120d": -47.51,
-          "support20d": 124.5,
+          "annualVolatility20d": 133.27,
+          "slope60d": -41.86,
+          "drawdown120d": -46.69,
+          "support20d": 123.88,
           "resistance20d": 171.5,
-          "volumeRatio20d": 0.74
+          "volumeRatio20d": 0.8
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-26",
-              "close": 171.24,
-              "ma20": 179.9165,
-              "ma60": 184.3023,
-              "volume": 186152200
-            },
             {
               "date": "2026-03-27",
               "close": 167.52,
@@ -4295,6 +4288,13 @@
               "ma20": 147.6385,
               "ma60": 193.3775,
               "volume": 269217200
+            },
+            {
+              "date": "2026-12-11",
+              "close": 127.53,
+              "ma20": 145.7055,
+              "ma60": 191.8473,
+              "volume": 273731700
             }
           ]
         }
@@ -4332,17 +4332,17 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -5.6,
+            "expectedReturnPct": -4.48,
             "upProbabilityPct": 38,
-            "rangeLowPct": -11.24,
-            "rangeHighPct": 11.24
+            "rangeLowPct": -9.75,
+            "rangeHighPct": 9.75
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -25.05,
+            "expectedReturnPct": -20.59,
             "upProbabilityPct": 34,
-            "rangeLowPct": -31.72,
-            "rangeHighPct": 31.72
+            "rangeLowPct": -27.26,
+            "rangeHighPct": 27.26
           }
         ]
       },
@@ -4438,7 +4438,7 @@
       },
       "price": 1194000,
       "changePercent": -4.71,
-      "macroScore": 58,
+      "macroScore": 57,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
@@ -4453,7 +4453,7 @@
         "asOf": "2026-12-11",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=000660",
-        "historyLength": 245,
+        "historyLength": 244,
         "score": 36,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -4469,7 +4469,7 @@
           "ma120": 1645241.6667,
           "rsi14": 56.5,
           "macd": -15252.4711,
-          "macdSignal": -31270.6139,
+          "macdSignal": -31270.614,
           "macdHistogram": 16018.1429,
           "dailyVolatility20d": 5.37,
           "annualVolatility20d": 85.18,
@@ -5769,7 +5769,7 @@
         ]
       },
       "forecast": {
-        "score": 46,
+        "score": 45,
         "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -5777,15 +5777,15 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -0.12,
-            "upProbabilityPct": 48,
+            "expectedReturnPct": -0.21,
+            "upProbabilityPct": 47,
             "rangeLowPct": -3.05,
             "rangeHighPct": 3.05
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -1.83,
-            "upProbabilityPct": 47,
+            "expectedReturnPct": -1.99,
+            "upProbabilityPct": 46,
             "rangeLowPct": -7.16,
             "rangeHighPct": 7.16
           }
@@ -5883,7 +5883,7 @@
       },
       "price": 179500,
       "changePercent": -3.86,
-      "macroScore": 58,
+      "macroScore": 57,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
@@ -5898,7 +5898,7 @@
         "asOf": "2026-12-11",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=005930",
-        "historyLength": 245,
+        "historyLength": 244,
         "score": 25,
         "tone": "하방 경계",
         "toneClass": "negative",
@@ -7214,7 +7214,7 @@
         ]
       },
       "forecast": {
-        "score": 40,
+        "score": 39,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -7222,15 +7222,15 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -2.86,
-            "upProbabilityPct": 44,
+            "expectedReturnPct": -2.94,
+            "upProbabilityPct": 43,
             "rangeLowPct": -6.7,
             "rangeHighPct": 6.7
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -12.78,
-            "upProbabilityPct": 42,
+            "expectedReturnPct": -12.94,
+            "upProbabilityPct": 41,
             "rangeLowPct": -18.11,
             "rangeHighPct": 18.11
           }
