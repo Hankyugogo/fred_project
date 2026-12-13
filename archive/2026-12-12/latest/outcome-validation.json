@@ -4,10 +4,10 @@
   "briefingTitle": "[데일리 마감] 나스닥 1.09% 강세… 장기금리 4.88%",
   "sourceRunId": "20261211T220712540Z",
   "sourceGeneratedAt": "2026-12-11T22:06:34.689Z",
-  "validatedAt": "2026-12-12T23:01:48.334Z",
-  "validationRunId": "20261212T230148241Z",
+  "validatedAt": "2026-12-13T22:54:14.284Z",
+  "validationRunId": "20261213T225414209Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-12T23:01:32.891Z",
+    "macroHistoryGeneratedAt": "2026-12-13T22:54:02.343Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -114,10 +114,12 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-12",
           "baseValue": 1327,
+          "targetDate": "2026-12-14",
+          "actualValue": 1327.5,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-12"
+          "absoluteChange": 0.5,
+          "percentChange": 0.0377,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -147,9 +149,15 @@
           "thresholds": [
             1327
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327
+          "baseValue": 1327,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": [
+            1327
+          ]
         },
         {
           "text": "VIX 23.25",
@@ -177,9 +185,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327
+          "baseValue": 1327,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -332,8 +344,8 @@
           "baseValue": 1327,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-12"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-14"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -363,9 +375,15 @@
           "thresholds": [
             1327
           ],
-          "status": "pending",
+          "status": "touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327
+          "baseValue": 1327,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": [
+            1327
+          ]
         },
         {
           "text": "VIX 23.25",
@@ -393,9 +411,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327
+          "baseValue": 1327,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",

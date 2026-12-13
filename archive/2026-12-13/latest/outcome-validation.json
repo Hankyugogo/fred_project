@@ -4,10 +4,10 @@
   "briefingTitle": "[데일리 마감] 나스닥 1.09% 강세… 장기금리 4.88% 경계",
   "sourceRunId": "20261212T230147971Z",
   "sourceGeneratedAt": "2026-12-12T23:01:02.605Z",
-  "validatedAt": "2026-12-12T23:01:48.338Z",
-  "validationRunId": "20261212T230148241Z",
+  "validatedAt": "2026-12-13T22:54:14.288Z",
+  "validationRunId": "20261213T225414209Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-12T23:01:32.891Z",
+    "macroHistoryGeneratedAt": "2026-12-13T22:54:02.343Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -114,10 +114,12 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-12",
           "baseValue": 1327.5,
+          "targetDate": "2026-12-14",
+          "actualValue": 1327.5,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-12"
+          "absoluteChange": 0,
+          "percentChange": 0,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -147,9 +149,13 @@
           "thresholds": [
             1330
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -167,9 +173,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "미 국채 2년물 4.70%",
@@ -335,8 +345,8 @@
           "baseValue": 1327.5,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-12"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-14"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -366,9 +376,13 @@
           "thresholds": [
             1330
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -386,9 +400,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-12",
-          "baseValue": 1327.5
+          "baseValue": 1327.5,
+          "checkedThroughDate": "2026-12-14",
+          "min": 1327.5,
+          "max": 1327.5,
+          "touchedThresholds": []
         },
         {
           "text": "미 국채 2년물 4.70%",

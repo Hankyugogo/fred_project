@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T23:01:02.605Z",
-  "reportDate": "2026-12-13",
+  "generatedAt": "2026-12-13T22:53:37.169Z",
+  "reportDate": "2026-12-14",
   "mode": "fred-api+market-supplements",
   "source": {
     "name": "FRED",
@@ -10,16 +10,16 @@
   "headline": "나스닥 상대 강세, 10년물 4.88% · VIX 23.25",
   "subheadline": "FRED+시장시세 기반 브리핑 · 자료 상태 양호 · 정상 발행",
   "reportCalendar": {
-    "reportDate": "2026-12-13",
+    "reportDate": "2026-12-14",
     "reportTimeZone": "Asia/Seoul",
-    "generatedAt": "2026-12-12T23:01:02.605Z",
+    "generatedAt": "2026-12-13T22:53:37.169Z",
     "usEquityReferenceDate": "2026-12-11",
     "latestUsEquityDate": "2026-12-11",
     "usEquityStatus": "prior-session",
     "usEquityIntraday": false,
     "usEquitySession": {
-      "generatedAtEastern": "2026-12-12 18:01",
-      "sessionDate": "2026-12-12",
+      "generatedAtEastern": "2026-12-13 17:53",
+      "sessionDate": "2026-12-13",
       "sessionOpen": false,
       "earlyClose": false,
       "regularClose": null,
@@ -29,7 +29,7 @@
     "koreaMarketReferenceDate": "2026-12-11",
     "rateReferenceDate": "2026-12-11",
     "volatilityReferenceDate": "2026-12-11",
-    "fxReferenceDate": "2026-12-12",
+    "fxReferenceDate": "2026-12-14",
     "commodityReferenceDate": "2026-12-11",
     "observations": {
       "usEquities": {
@@ -49,16 +49,16 @@
         "VIXCLS": "2026-12-11"
       },
       "fx": {
-        "DEXKOUS": "2026-12-12",
+        "DEXKOUS": "2026-12-14",
         "DTWEXBGS": "2026-12-04",
-        "DEXJPUS": "2026-12-12"
+        "DEXJPUS": "2026-12-14"
       },
       "commodities": {
         "DCOILWTICO": "2026-12-11",
         "DCOILBRENTEU": "2026-12-11"
       }
     },
-    "note": "한국시간 2026-12-13 발행본의 미국 주식 기준일은 2026-12-11다. 주말·휴장 또는 공급자 갱신 지연 때는 개별 지표 관측일을 함께 확인해야 한다."
+    "note": "한국시간 2026-12-14 발행본의 미국 주식 기준일은 2026-12-11다. 같은 달력일의 미국 정규장 종가는 한국시간 다음 새벽 이후에 확정된다."
   },
   "highlights": [
     "오늘의 요약: 나스닥 상대 강세. 금리 하향 안정, 투자심리 개선 확인 조합이다.",
@@ -82,7 +82,7 @@
       "해석 유의: 주요 지표 기준일은 보고서 작성에 무리가 없는 상태다."
     ],
     "dataQuality": {
-      "reportDate": "2026-12-13",
+      "reportDate": "2026-12-14",
       "score": 100,
       "confidence": "high",
       "confidenceLabel": "자료 상태 양호",
@@ -180,7 +180,7 @@
     "qualityLine": "주요 지표의 기준일은 보고서 작성에 무리가 없는 수준이다."
   },
   "freshnessSummary": {
-    "reportDate": "2026-12-13",
+    "reportDate": "2026-12-14",
     "status": "healthy",
     "freshCount": 14,
     "delayedCount": 0,
@@ -188,7 +188,7 @@
     "items": []
   },
   "marketSupplementMeta": {
-    "generatedAt": "2026-12-12T23:01:02.605Z",
+    "generatedAt": "2026-12-13T22:53:37.169Z",
     "available": 12,
     "applied": 7,
     "replacements": [
@@ -224,7 +224,7 @@
         "label": "달러/원 환율",
         "policy": "replace",
         "fromDate": "2026-12-04",
-        "toDate": "2026-12-12",
+        "toDate": "2026-12-14",
         "source": "Naver Finance exchange API",
         "sourceSymbol": "FX_USDKRW"
       },
@@ -233,7 +233,7 @@
         "label": "달러/엔 환율",
         "policy": "replace",
         "fromDate": "2026-12-04",
-        "toDate": "2026-12-12",
+        "toDate": "2026-12-14",
         "source": "Naver Finance exchange API",
         "sourceSymbol": "FX_USDKRW/FX_JPYKRW"
       },
@@ -288,9 +288,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -310,9 +310,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -332,9 +332,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         }
       ]
@@ -356,14 +356,14 @@
           "percentChange": -5.36,
           "observationDate": "2026-12-11",
           "previousObservationDate": "2026-12-10",
-          "sourceUrl": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI",
+          "sourceUrl": "https://finance.yahoo.com/quote/%5EKS11",
           "mode": "yahoo-finance",
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -383,9 +383,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -394,11 +394,11 @@
           "group": "korea",
           "format": "krw",
           "decimals": 2,
-          "latestValue": 822.59,
+          "latestValue": 822.69,
           "previousValue": 824.72,
-          "absoluteChange": -2.13,
-          "percentChange": -0.26,
-          "observationDate": "2026-12-12",
+          "absoluteChange": -2.03,
+          "percentChange": -0.25,
+          "observationDate": "2026-12-14",
           "previousObservationDate": null,
           "sourceUrl": null,
           "mode": "market-supplement",
@@ -412,7 +412,7 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "referenceDate": "2026-12-14"
           }
         }
       ]
@@ -439,16 +439,16 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "U.S. Treasury Daily Treasury Rates XML",
             "sourceSymbol": "BC_2YEAR",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-12-12T23:00:56.228Z"
+            "fetchedAt": "2026-12-13T22:52:02.653Z"
           },
           "fredReference": {
             "latestValue": 4.78,
@@ -475,16 +475,16 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "U.S. Treasury Daily Treasury Rates XML",
             "sourceSymbol": "BC_10YEAR",
             "replacementPolicy": "replace",
             "note": "미 재무부 Daily Treasury Rates를 우선 사용하고 실패 시 ^TNX 대용 시세를 쓴다.",
-            "fetchedAt": "2026-12-12T23:00:56.228Z"
+            "fetchedAt": "2026-12-13T22:52:02.653Z"
           },
           "fredReference": {
             "latestValue": 4.93,
@@ -511,9 +511,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 1,
-            "label": "허용 범위 1영업일",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 2,
+            "label": "허용 범위 2영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -534,9 +534,9 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           }
         }
       ]
@@ -563,16 +563,16 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "Naver Finance world index API",
             "sourceSymbol": ".VIX",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-12-12T23:00:55.853Z"
+            "fetchedAt": "2026-12-13T22:52:02.514Z"
           },
           "fredReference": {
             "latestValue": 26.23,
@@ -599,7 +599,7 @@
           "previousValue": 1332.5,
           "absoluteChange": -5,
           "percentChange": -0.38,
-          "observationDate": "2026-12-12",
+          "observationDate": "2026-12-14",
           "previousObservationDate": null,
           "sourceUrl": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW",
           "mode": "market-supplement",
@@ -608,14 +608,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "Naver Finance exchange API",
             "sourceSymbol": "FX_USDKRW",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-12-12T23:00:56.510Z"
+            "fetchedAt": "2026-12-13T22:52:13.439Z"
           },
           "fredReference": {
             "latestValue": 1317.46,
@@ -642,9 +642,9 @@
           "freshWithinBusinessDays": 8,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 5,
-            "label": "허용 범위 5영업일",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 6,
+            "label": "허용 범위 6영업일",
+            "referenceDate": "2026-12-14"
           }
         },
         {
@@ -653,11 +653,11 @@
           "group": "fx",
           "format": "index",
           "decimals": 2,
-          "latestValue": 161.38,
+          "latestValue": 161.36,
           "previousValue": 161.57,
-          "absoluteChange": -0.19,
-          "percentChange": -0.1148,
-          "observationDate": "2026-12-12",
+          "absoluteChange": -0.21,
+          "percentChange": -0.127,
+          "observationDate": "2026-12-14",
           "previousObservationDate": null,
           "sourceUrl": "https://m.stock.naver.com/marketindex/exchange/FX_USDKRW%2FFX_JPYKRW",
           "mode": "market-supplement",
@@ -666,14 +666,14 @@
             "status": "fresh",
             "businessDaysOld": 0,
             "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "Naver Finance exchange API",
             "sourceSymbol": "FX_USDKRW/FX_JPYKRW",
             "replacementPolicy": "replace",
             "note": null,
-            "fetchedAt": "2026-12-12T23:00:57.264Z"
+            "fetchedAt": "2026-12-13T22:52:24.556Z"
           },
           "fredReference": {
             "latestValue": 160.55,
@@ -707,16 +707,16 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "Naver Finance market index API",
             "sourceSymbol": "CLcv1",
             "replacementPolicy": "proxy",
             "note": "FRED WTI 현물 지연 시 NYMEX WTI 근월물 종가를 최신 시장 대용치로 쓴다.",
-            "fetchedAt": "2026-12-12T23:00:57.548Z"
+            "fetchedAt": "2026-12-13T22:52:35.522Z"
           },
           "fredReference": {
             "latestValue": 84.21,
@@ -743,16 +743,16 @@
           "freshWithinBusinessDays": 2,
           "freshness": {
             "status": "fresh",
-            "businessDaysOld": 0,
-            "label": "당일 기준",
-            "referenceDate": "2026-12-13"
+            "businessDaysOld": 1,
+            "label": "허용 범위 1영업일",
+            "referenceDate": "2026-12-14"
           },
           "marketSupplement": {
             "source": "Naver Finance market index API",
             "sourceSymbol": "LCOcv1",
             "replacementPolicy": "proxy",
             "note": "FRED Brent 현물 지연 시 ICE Brent 근월물 종가를 최신 시장 대용치로 쓴다.",
-            "fetchedAt": "2026-12-12T23:00:57.712Z"
+            "fetchedAt": "2026-12-13T22:52:35.714Z"
           },
           "fredReference": {
             "latestValue": 101.36,
@@ -766,8 +766,8 @@
     }
   ],
   "contextEnrichment": {
-    "generatedAt": "2026-12-12T23:01:05.897Z",
-    "today": "2026-12-13",
+    "generatedAt": "2026-12-13T22:53:37.877Z",
+    "today": "2026-12-14",
     "model": "gemini-2.5-flash",
     "errors": [
       {
