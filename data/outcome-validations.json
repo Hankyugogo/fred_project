@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T11:29:51.046Z",
-  "validationRunId": "20261215T112950934Z",
+  "generatedAt": "2026-12-15T23:21:06.200Z",
+  "validationRunId": "20261215T232106051Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-15T11:28:40.179Z",
+    "macroHistoryGeneratedAt": "2026-12-15T23:20:30.332Z",
     "horizons": [
       1,
       5
@@ -5901,11 +5901,11 @@
       "reportDate": "2026-12-09",
       "briefingTitle": "뉴욕증시 동반 상승… 나스닥 0.84% 강세 속 국채금리 5% 안착",
       "sourceRunId": "20261208T233100897Z",
-      "validatedAt": "2026-12-15T11:29:51.009Z",
+      "validatedAt": "2026-12-15T23:21:06.125Z",
       "overall": {
-        "status": "partial",
-        "score": 50,
-        "classification": "mixed"
+        "status": "complete",
+        "score": 33.4,
+        "classification": "miss"
       },
       "horizons": [
         {
@@ -5919,12 +5919,12 @@
         },
         {
           "horizonSessions": 5,
-          "status": "pending",
-          "score": null,
-          "classification": "pending",
+          "status": "complete",
+          "score": 16.7,
+          "classification": "miss",
           "hitCount": 0,
-          "partialCount": 0,
-          "missCount": 0
+          "partialCount": 1,
+          "missCount": 2
         }
       ],
       "archivePath": "archive/2026-12-09/latest/outcome-validation.json"
@@ -5933,7 +5933,7 @@
       "reportDate": "2026-12-10",
       "briefingTitle": "미 증시 혼조 마감 속 4.92% 장기금리 부담",
       "sourceRunId": "20261210T004754174Z",
-      "validatedAt": "2026-12-15T11:29:51.014Z",
+      "validatedAt": "2026-12-15T23:21:06.150Z",
       "overall": {
         "status": "partial",
         "score": 16.7,
@@ -5965,7 +5965,7 @@
       "reportDate": "2026-12-11",
       "briefingTitle": "미 증시 동반 약세, 금리와 변동성 부담 점검",
       "sourceRunId": "20261210T232336592Z",
-      "validatedAt": "2026-12-15T11:29:51.020Z",
+      "validatedAt": "2026-12-15T23:21:06.157Z",
       "overall": {
         "status": "partial",
         "score": 0,
@@ -5997,7 +5997,7 @@
       "reportDate": "2026-12-12",
       "briefingTitle": "[데일리 마감] 나스닥 1.09% 강세… 장기금리 4.88%",
       "sourceRunId": "20261211T220712540Z",
-      "validatedAt": "2026-12-15T11:29:51.026Z",
+      "validatedAt": "2026-12-15T23:21:06.166Z",
       "overall": {
         "status": "partial",
         "score": 33.3,
@@ -6029,7 +6029,7 @@
       "reportDate": "2026-12-13",
       "briefingTitle": "[데일리 마감] 나스닥 1.09% 강세… 장기금리 4.88% 경계",
       "sourceRunId": "20261212T230147971Z",
-      "validatedAt": "2026-12-15T11:29:51.030Z",
+      "validatedAt": "2026-12-15T23:21:06.173Z",
       "overall": {
         "status": "partial",
         "score": 33.3,
@@ -6061,7 +6061,7 @@
       "reportDate": "2026-12-14",
       "briefingTitle": "[데일리 마감] 나스닥 1.09% 강세… 장기금리 4.88% 경계",
       "sourceRunId": "20261213T225414024Z",
-      "validatedAt": "2026-12-15T11:29:51.036Z",
+      "validatedAt": "2026-12-15T23:21:06.180Z",
       "overall": {
         "status": "partial",
         "score": 33.3,
@@ -6093,7 +6093,39 @@
       "reportDate": "2026-12-15",
       "briefingTitle": "미 증시 동반 약세, 금리와 변동성 부담 점검",
       "sourceRunId": "20261215T112950693Z",
-      "validatedAt": "2026-12-15T11:29:51.042Z",
+      "validatedAt": "2026-12-15T23:21:06.187Z",
+      "overall": {
+        "status": "partial",
+        "score": 75,
+        "classification": "confirmed"
+      },
+      "horizons": [
+        {
+          "horizonSessions": 1,
+          "status": "complete",
+          "score": 75,
+          "classification": "confirmed",
+          "hitCount": 1,
+          "partialCount": 1,
+          "missCount": 0
+        },
+        {
+          "horizonSessions": 5,
+          "status": "pending",
+          "score": null,
+          "classification": "pending",
+          "hitCount": 0,
+          "partialCount": 0,
+          "missCount": 0
+        }
+      ],
+      "archivePath": "archive/2026-12-15/latest/outcome-validation.json"
+    },
+    {
+      "reportDate": "2026-12-16",
+      "briefingTitle": "[데일리 마감] 뉴욕증시 동반 약세… 미 국채 10년물 4.84% 기록",
+      "sourceRunId": "20261215T232105807Z",
+      "validatedAt": "2026-12-15T23:21:06.194Z",
       "overall": {
         "status": "pending",
         "score": null,
@@ -6119,7 +6151,7 @@
           "missCount": 0
         }
       ],
-      "archivePath": "archive/2026-12-15/latest/outcome-validation.json"
+      "archivePath": "archive/2026-12-16/latest/outcome-validation.json"
     }
   ]
 }

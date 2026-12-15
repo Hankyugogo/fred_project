@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:28:36.557Z",
+  "generatedAt": "2026-12-15T23:20:23.540Z",
   "title": "관심 종목 매크로·마이크로 분석",
   "description": "관심 목록은 코스피지수, 코스피 인버스 레버리지 ETF, NVIDIA, SK하이닉스, 삼성전자로 구성한다.",
   "source": {
@@ -7,40 +7,40 @@
     "briefingsPath": "data/briefings.json",
     "priceHistoryPath": "data/watchlist-prices.json",
     "configPath": "config/watchlist-stocks.json",
-    "snapshotGeneratedAt": "2026-12-15T11:28:16.690Z",
-    "latestBriefingDate": "2026-12-15",
-    "priceHistoryGeneratedAt": "2026-12-15T11:28:36.362Z"
+    "snapshotGeneratedAt": "2026-12-15T23:20:04.111Z",
+    "latestBriefingDate": "2026-12-16",
+    "priceHistoryGeneratedAt": "2026-12-15T23:20:23.298Z"
   },
   "macroBackdrop": {
-    "reportDate": "2026-12-15",
-    "title": "동반 약세, 10년물 4.86% · VIX 24.05",
-    "summary": "미국 증시는 약세를 나타내며 방어 심리가 강해졌다. S&P500지수는 -1.15%, 나스닥 종합지수는 -1.18%, 다우존스30 산업평균지수는 -1.01%를 기록했다. S&P500, 나스닥, 다우가 모두 밀리며 위험 회피 심리가 지수 전반에 반영됐다. 주가 약세에 변동성 확대가 더해지면서 방어적 자산 배분 흐름이 두드러졌다. 미 국채 10년물 금리는 4.86%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.72%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
+    "reportDate": "2026-12-16",
+    "title": "동반 약세, 10년물 4.84% · VIX 25.40",
+    "summary": "미국 증시는 약세를 나타내며 방어 심리가 강해졌다. S&P500지수는 -1.30%, 나스닥 종합지수는 -0.87%, 다우존스30 산업평균지수는 -1.62%를 기록했다. 나스닥이 -0.87%를 기록하며 대형 성장주가 상대적으로 강했다. 주가 약세에 변동성 확대가 더해지면서 방어적 자산 배분 흐름이 두드러졌다. 미 국채 10년물 금리는 4.84%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.70%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
     "signals": [
       {
         "label": "S&P 500",
-        "value": "6984.58",
-        "change": "-1.15%",
+        "value": "6893.46",
+        "change": "-1.3%",
         "tone": "down",
         "note": "미국 위험자산 선호의 기준 지표다."
       },
       {
         "label": "미 국채 10년물",
-        "value": "4.86%",
+        "value": "4.84%",
         "change": "-2bp",
         "tone": "up",
         "note": "성장주와 한국 증시 할인율을 좌우한다."
       },
       {
         "label": "VIX",
-        "value": "24.05",
-        "change": "-2.28%",
-        "tone": "up",
+        "value": "25.4",
+        "change": "+3.21%",
+        "tone": "down",
         "note": "변동성 확대 여부를 보여준다."
       },
       {
         "label": "달러/원",
-        "value": "1339.8원",
-        "change": "+1.08%",
+        "value": "1341원",
+        "change": "+1.17%",
         "tone": "down",
         "note": "외국인 매매와 환율 민감 업종의 핵심 변수다."
       }
@@ -118,7 +118,7 @@
       },
       "price": 5010.04,
       "changePercent": -2.36,
-      "macroScore": 40,
+      "macroScore": 34,
       "macroTone": "부담",
       "macroToneClass": "negative",
       "sectorSignal": {
@@ -1449,29 +1449,29 @@
         ]
       },
       "forecast": {
-        "score": 41,
-        "toneClass": "neutral",
+        "score": 38,
+        "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
         "summary": "기술 점수와 매크로 점수를 결합한 정량 점검 결과다. 코스피지수의 단기 방향성은 가격 추세와 시장 배경을 함께 확인해야 한다.",
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -0.62,
-            "upProbabilityPct": 45,
+            "expectedReturnPct": -1.12,
+            "upProbabilityPct": 43,
             "rangeLowPct": -2.28,
             "rangeHighPct": 2.28
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -0.83,
-            "upProbabilityPct": 43,
+            "expectedReturnPct": -1.83,
+            "upProbabilityPct": 40,
             "rangeLowPct": -4.84,
             "rangeHighPct": 4.84
           }
         ]
       },
-      "macroSummary": "동반 약세, 10년물 4.86% · VIX 24.05. 핵심 변수는 미국 증시 방향, 달러/원 환율, 반도체 대형주 매매 흐름, 국내 정책·실적 기대다. 미국 위험자산 선호가 유지되고 원화 약세가 진정될수록 지수 반응이 강해진다.",
+      "macroSummary": "동반 약세, 10년물 4.84% · VIX 25.40. 핵심 변수는 미국 증시 방향, 달러/원 환율, 반도체 대형주 매매 흐름, 국내 정책·실적 기대다. 미국 위험자산 선호가 유지되고 원화 약세가 진정될수록 지수 반응이 강해진다.",
       "riskFlags": [
         "120거래일 고점 대비 낙폭이 커 변동성 관리가 필요하다."
       ],
@@ -1558,7 +1558,7 @@
       },
       "price": 117,
       "changePercent": 4.46,
-      "macroScore": 63,
+      "macroScore": 58,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
@@ -2889,7 +2889,7 @@
         ]
       },
       "forecast": {
-        "score": 62,
+        "score": 60,
         "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -2897,21 +2897,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -1.06,
-            "upProbabilityPct": 57,
+            "expectedReturnPct": -1.48,
+            "upProbabilityPct": 56,
             "rangeLowPct": -4.86,
             "rangeHighPct": 4.86
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -6.42,
-            "upProbabilityPct": 60,
+            "expectedReturnPct": -7.26,
+            "upProbabilityPct": 58,
             "rangeLowPct": -12.59,
             "rangeHighPct": 12.59
           }
         ]
       },
-      "macroSummary": "동반 약세, 10년물 4.86% · VIX 24.05. 핵심 변수는 코스피 하락 압력과 장중 변동성이다. 일간 -2배 구조라 방향성이 맞아도 기간이 길어지면 복리 효과와 변동성 경로가 성과를 흔든다.",
+      "macroSummary": "동반 약세, 10년물 4.84% · VIX 25.40. 핵심 변수는 코스피 하락 압력과 장중 변동성이다. 일간 -2배 구조라 방향성이 맞아도 기간이 길어지면 복리 효과와 변동성 경로가 성과를 흔든다.",
       "riskFlags": [
         "레버리지 인버스 ETF는 하루 수익률 추종 상품이라 장기 보유 성과가 기초지수의 단순 -2배와 달라질 수 있다.",
         "레버리지·인버스 상품은 장기 보유 시 경로 의존성과 복리 효과를 반드시 확인해야 한다."
@@ -2999,7 +2999,7 @@
       },
       "price": 123.62,
       "changePercent": -3.07,
-      "macroScore": 50,
+      "macroScore": 45,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": null,
@@ -4324,7 +4324,7 @@
         ]
       },
       "forecast": {
-        "score": 25,
+        "score": 23,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -4332,21 +4332,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -6.02,
-            "upProbabilityPct": 35,
+            "expectedReturnPct": -6.44,
+            "upProbabilityPct": 34,
             "rangeLowPct": -10.03,
             "rangeHighPct": 10.03
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -24.09,
-            "upProbabilityPct": 30,
+            "expectedReturnPct": -24.92,
+            "upProbabilityPct": 28,
             "rangeLowPct": -28.09,
             "rangeHighPct": 28.09
           }
         ]
       },
-      "macroSummary": "동반 약세, 10년물 4.86% · VIX 24.05. 핵심 변수는 데이터센터 매출 성장, GPU 공급 여력, 클라우드 고객 투자 속도, 미국 금리와 기술주 위험선호다. AI 인프라 투자가 유지되면 프리미엄 밸류에이션을 방어하지만, 기대치가 높아 실적 가이던스와 마진 변화에 민감하다.",
+      "macroSummary": "동반 약세, 10년물 4.84% · VIX 25.40. 핵심 변수는 데이터센터 매출 성장, GPU 공급 여력, 클라우드 고객 투자 속도, 미국 금리와 기술주 위험선호다. AI 인프라 투자가 유지되면 프리미엄 밸류에이션을 방어하지만, 기대치가 높아 실적 가이던스와 마진 변화에 민감하다.",
       "riskFlags": [
         "AI 관련 기대가 높아 실적 발표 전후 변동성이 커질 수 있다.",
         "수출 규제와 공급망 제약은 매출 가시성을 흔들 수 있다.",
@@ -4438,7 +4438,7 @@
       },
       "price": 1150000,
       "changePercent": -3.12,
-      "macroScore": 40,
+      "macroScore": 34,
       "macroTone": "부담",
       "macroToneClass": "negative",
       "sectorSignal": {
@@ -5769,29 +5769,29 @@
         ]
       },
       "forecast": {
-        "score": 41,
-        "toneClass": "neutral",
+        "score": 38,
+        "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
         "summary": "기술 점수와 매크로 점수를 결합한 정량 점검 결과다. SK하이닉스의 단기 방향성은 가격 추세와 시장 배경을 함께 확인해야 한다.",
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": 0.3,
-            "upProbabilityPct": 45,
+            "expectedReturnPct": -0.2,
+            "upProbabilityPct": 43,
             "rangeLowPct": -3.52,
             "rangeHighPct": 3.52
           },
           {
             "label": "1개월",
-            "expectedReturnPct": 2.88,
-            "upProbabilityPct": 43,
+            "expectedReturnPct": 1.88,
+            "upProbabilityPct": 40,
             "rangeLowPct": -8.55,
             "rangeHighPct": 8.55
           }
         ]
       },
-      "macroSummary": "동반 약세, 10년물 4.86% · VIX 24.05. 핵심 변수는 HBM 출하와 단가, DRAM·NAND 가격 사이클, 원/달러 환율, NVIDIA와 글로벌 AI 반도체 투자 흐름이다. AI 서버 수요가 유지되면 이익 레버리지가 크지만, 메모리 가격 둔화와 CAPEX 부담에는 민감하다.",
+      "macroSummary": "동반 약세, 10년물 4.84% · VIX 25.40. 핵심 변수는 HBM 출하와 단가, DRAM·NAND 가격 사이클, 원/달러 환율, NVIDIA와 글로벌 AI 반도체 투자 흐름이다. AI 서버 수요가 유지되면 이익 레버리지가 크지만, 메모리 가격 둔화와 CAPEX 부담에는 민감하다.",
       "riskFlags": [
         "메모리 업황은 가격 사이클에 따라 이익 변동성이 크다.",
         "HBM 경쟁 심화와 CAPEX 확대는 밸류에이션 부담으로 이어질 수 있다.",
@@ -5883,7 +5883,7 @@
       },
       "price": 172000,
       "changePercent": -1.83,
-      "macroScore": 40,
+      "macroScore": 34,
       "macroTone": "부담",
       "macroToneClass": "negative",
       "sectorSignal": {
@@ -7214,7 +7214,7 @@
         ]
       },
       "forecast": {
-        "score": 34,
+        "score": 31,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -7222,21 +7222,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -3.18,
-            "upProbabilityPct": 40,
+            "expectedReturnPct": -3.68,
+            "upProbabilityPct": 39,
             "rangeLowPct": -5.13,
             "rangeHighPct": 5.13
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -11.05,
-            "upProbabilityPct": 37,
+            "expectedReturnPct": -12.05,
+            "upProbabilityPct": 35,
             "rangeLowPct": -13.38,
             "rangeHighPct": 13.38
           }
         ]
       },
-      "macroSummary": "동반 약세, 10년물 4.86% · VIX 24.05. 핵심 변수는 메모리 가격 회복, HBM 경쟁력 개선, 파운드리 적자 축소, 스마트폰·서버 수요, 외국인 매매 흐름이다. 코스피 대표주라 미국 기술주와 환율, 국내 매매 흐름이 함께 작용한다.",
+      "macroSummary": "동반 약세, 10년물 4.84% · VIX 25.40. 핵심 변수는 메모리 가격 회복, HBM 경쟁력 개선, 파운드리 적자 축소, 스마트폰·서버 수요, 외국인 매매 흐름이다. 코스피 대표주라 미국 기술주와 환율, 국내 매매 흐름이 함께 작용한다.",
       "riskFlags": [
         "HBM 경쟁력 회복이 지연되면 상대 성과가 둔화될 수 있다.",
         "파운드리 적자와 대규모 CAPEX는 이익률 회복 속도를 늦출 수 있다.",

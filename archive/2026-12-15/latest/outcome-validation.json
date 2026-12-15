@@ -4,41 +4,41 @@
   "briefingTitle": "미 증시 동반 약세, 금리와 변동성 부담 점검",
   "sourceRunId": "20261215T112950693Z",
   "sourceGeneratedAt": "2026-12-15T11:28:16.690Z",
-  "validatedAt": "2026-12-15T11:29:51.042Z",
-  "validationRunId": "20261215T112950934Z",
+  "validatedAt": "2026-12-15T23:21:06.187Z",
+  "validationRunId": "20261215T232106051Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-15T11:28:40.179Z",
+    "macroHistoryGeneratedAt": "2026-12-15T23:20:30.332Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
   "overall": {
-    "status": "pending",
-    "score": null,
-    "classification": "pending"
+    "status": "partial",
+    "score": 75,
+    "classification": "confirmed"
   },
   "horizons": [
     {
       "horizonSessions": 1,
-      "status": "pending",
-      "score": null,
-      "classification": "pending",
-      "hitCount": 0,
-      "partialCount": 0,
+      "status": "complete",
+      "score": 75,
+      "classification": "confirmed",
+      "hitCount": 1,
+      "partialCount": 1,
       "missCount": 0,
       "checks": [
         {
           "id": "equity-follow-through",
           "label": "주식 방향성",
           "expected": "down",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "down",
+          "result": "hit"
         },
         {
           "id": "rate-follow-through",
           "label": "금리 방향성",
           "expected": "mixed",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "down",
+          "result": "partial"
         },
         {
           "id": "volatility-follow-through",
@@ -54,50 +54,60 @@
           "label": "S&P 500",
           "baseDate": "2026-12-14",
           "baseValue": 6984.58,
+          "targetDate": "2026-12-15",
+          "actualValue": 6893.46,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "absoluteChange": -91.12,
+          "percentChange": -1.3046,
+          "status": "complete"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
           "label": "나스닥종합지수",
           "baseDate": "2026-12-14",
           "baseValue": 23308.75,
+          "targetDate": "2026-12-15",
+          "actualValue": 23106.43,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "absoluteChange": -202.32,
+          "percentChange": -0.868,
+          "status": "complete"
         },
         "DJIA": {
           "id": "DJIA",
           "label": "다우지수",
           "baseDate": "2026-12-14",
           "baseValue": 48499.55,
+          "targetDate": "2026-12-15",
+          "actualValue": 47713.51,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "absoluteChange": -786.04,
+          "percentChange": -1.6207,
+          "status": "complete"
         },
         "DGS10": {
           "id": "DGS10",
           "label": "미 국채 10년물",
           "baseDate": "2026-12-14",
           "baseValue": 4.86,
+          "targetDate": "2026-12-15",
+          "actualValue": 4.84,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "absoluteChange": -0.02,
+          "percentChange": -0.4115,
+          "status": "complete"
         },
         "DGS2": {
           "id": "DGS2",
           "label": "미 국채 2년물",
           "baseDate": "2026-12-14",
           "baseValue": 4.72,
+          "targetDate": "2026-12-15",
+          "actualValue": 4.67,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "absoluteChange": -0.05,
+          "percentChange": -1.0593,
+          "status": "complete"
         },
         "VIXCLS": {
           "id": "VIXCLS",
@@ -114,10 +124,12 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-15",
           "baseValue": 1339.8,
+          "targetDate": "2026-12-16",
+          "actualValue": 1341,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-15"
+          "absoluteChange": 1.2,
+          "percentChange": 0.0896,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -137,9 +149,13 @@
           "thresholds": [
             4.7
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -157,9 +173,13 @@
           "thresholds": [
             23309
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 23308.75
+          "baseValue": 23308.75,
+          "checkedThroughDate": "2026-12-15",
+          "min": 23106.43,
+          "max": 23106.43,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 기준일 지연 해소 후 1,480원",
@@ -167,9 +187,13 @@
           "thresholds": [
             1480
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-15",
-          "baseValue": 1339.8
+          "baseValue": 1339.8,
+          "checkedThroughDate": "2026-12-16",
+          "min": 1341,
+          "max": 1341,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 기준일 지연 해소 후 1,500원",
@@ -177,9 +201,13 @@
           "thresholds": [
             1500
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-15",
-          "baseValue": 1339.8
+          "baseValue": 1339.8,
+          "checkedThroughDate": "2026-12-16",
+          "min": 1341,
+          "max": 1341,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 외국인 순매수 전환",
@@ -194,9 +222,13 @@
             4.5,
             4.7
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "나스닥 상대강도",
@@ -217,9 +249,13 @@
             4,
             4.5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "연준 금리 인하 횟수",
@@ -284,8 +320,8 @@
           "baseValue": 6984.58,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-15"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -294,8 +330,8 @@
           "baseValue": 23308.75,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-15"
         },
         "DJIA": {
           "id": "DJIA",
@@ -304,8 +340,8 @@
           "baseValue": 48499.55,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-15"
         },
         "DGS10": {
           "id": "DGS10",
@@ -314,8 +350,8 @@
           "baseValue": 4.86,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-15"
         },
         "DGS2": {
           "id": "DGS2",
@@ -324,8 +360,8 @@
           "baseValue": 4.72,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-14"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-15"
         },
         "VIXCLS": {
           "id": "VIXCLS",
@@ -344,8 +380,8 @@
           "baseValue": 1339.8,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-15"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-16"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -365,9 +401,13 @@
           "thresholds": [
             4.7
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -385,9 +425,13 @@
           "thresholds": [
             23309
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 23308.75
+          "baseValue": 23308.75,
+          "checkedThroughDate": "2026-12-15",
+          "min": 23106.43,
+          "max": 23106.43,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 기준일 지연 해소 후 1,480원",
@@ -395,9 +439,13 @@
           "thresholds": [
             1480
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-15",
-          "baseValue": 1339.8
+          "baseValue": 1339.8,
+          "checkedThroughDate": "2026-12-16",
+          "min": 1341,
+          "max": 1341,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 기준일 지연 해소 후 1,500원",
@@ -405,9 +453,13 @@
           "thresholds": [
             1500
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-15",
-          "baseValue": 1339.8
+          "baseValue": 1339.8,
+          "checkedThroughDate": "2026-12-16",
+          "min": 1341,
+          "max": 1341,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 외국인 순매수 전환",
@@ -422,9 +474,13 @@
             4.5,
             4.7
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "나스닥 상대강도",
@@ -445,9 +501,13 @@
             4,
             4.5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-14",
-          "baseValue": 4.86
+          "baseValue": 4.86,
+          "checkedThroughDate": "2026-12-15",
+          "min": 4.84,
+          "max": 4.84,
+          "touchedThresholds": []
         },
         {
           "text": "연준 금리 인하 횟수",
