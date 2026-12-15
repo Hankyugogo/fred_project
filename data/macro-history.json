@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:54:02.343Z",
+  "generatedAt": "2026-12-15T11:28:40.179Z",
   "source": "FRED API + Yahoo Finance v8 chart API",
   "range": "~14mo",
   "interval": "1d",
@@ -11,18 +11,10 @@
       "yahooSymbol": "^GSPC",
       "label": "S&P 500",
       "kind": "index",
-      "historyLength": 293,
-      "latestDate": "2026-12-11",
-      "latestClose": 7066.17,
+      "historyLength": 292,
+      "latestDate": "2026-12-14",
+      "latestClose": 6984.58,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 6644.31
-        },
-        {
-          "date": "2025-10-15",
-          "close": 6671.06
-        },
         {
           "date": "2025-10-16",
           "close": 6629.07
@@ -1186,10 +1178,20 @@
         {
           "date": "2026-12-11",
           "close": 7066.17
+        },
+        {
+          "date": "2026-12-14",
+          "close": 6984.58
         }
       ],
-      "source": "FRED API",
-      "error": null
+      "source": "FRED API + market supplement",
+      "error": null,
+      "marketSupplement": {
+        "source": "Naver Finance world index API",
+        "sourceSymbol": ".INX",
+        "replacementPolicy": "replace",
+        "fetchedAt": "2026-12-15T11:28:08.148Z"
+      }
     },
     {
       "id": "NASDAQCOM",
@@ -1197,18 +1199,10 @@
       "yahooSymbol": "^IXIC",
       "label": "나스닥종합",
       "kind": "index",
-      "historyLength": 293,
-      "latestDate": "2026-12-11",
-      "latestClose": 23587.96,
+      "historyLength": 292,
+      "latestDate": "2026-12-14",
+      "latestClose": 23308.75,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 22521.7
-        },
-        {
-          "date": "2025-10-15",
-          "close": 22670.08
-        },
         {
           "date": "2025-10-16",
           "close": 22562.54
@@ -2372,6 +2366,10 @@
         {
           "date": "2026-12-11",
           "close": 23587.96
+        },
+        {
+          "date": "2026-12-14",
+          "close": 23308.75
         }
       ],
       "source": "FRED API",
@@ -2383,18 +2381,10 @@
       "yahooSymbol": "^DJI",
       "label": "다우지수",
       "kind": "index",
-      "historyLength": 293,
-      "latestDate": "2026-12-11",
-      "latestClose": 48993.88,
+      "historyLength": 292,
+      "latestDate": "2026-12-14",
+      "latestClose": 48499.55,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 46270.46
-        },
-        {
-          "date": "2025-10-15",
-          "close": 46253.31
-        },
         {
           "date": "2025-10-16",
           "close": 45952.24
@@ -3558,6 +3548,10 @@
         {
           "date": "2026-12-11",
           "close": 48993.88
+        },
+        {
+          "date": "2026-12-14",
+          "close": 48499.55
         }
       ],
       "source": "FRED API",
@@ -8616,7 +8610,7 @@
       ],
       "error": "Yahoo: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
       "fallbackUsed": true,
-      "fetchedAt": "2026-12-13T22:53:57.996Z"
+      "fetchedAt": "2026-12-15T11:28:37.637Z"
     },
     {
       "id": "VIXCLS",
@@ -8624,18 +8618,10 @@
       "yahooSymbol": "^VIX",
       "label": "VIX",
       "kind": "index",
-      "historyLength": 301,
-      "latestDate": "2026-12-11",
-      "latestClose": 23.25,
+      "historyLength": 300,
+      "latestDate": "2026-12-15",
+      "latestClose": 24.05,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 20.81
-        },
-        {
-          "date": "2025-10-15",
-          "close": 20.64
-        },
         {
           "date": "2025-10-16",
           "close": 25.31
@@ -9831,6 +9817,10 @@
         {
           "date": "2026-12-11",
           "close": 23.25
+        },
+        {
+          "date": "2026-12-15",
+          "close": 24.05
         }
       ],
       "source": "FRED API + market supplement",
@@ -9839,7 +9829,7 @@
         "source": "Naver Finance world index API",
         "sourceSymbol": ".VIX",
         "replacementPolicy": "replace",
-        "fetchedAt": "2026-12-13T22:52:02.514Z"
+        "fetchedAt": "2026-12-15T11:28:08.897Z"
       }
     },
     {
@@ -9848,18 +9838,10 @@
       "yahooSymbol": "^TNX",
       "label": "미 국채 10년물",
       "kind": "rate",
-      "historyLength": 291,
-      "latestDate": "2026-12-11",
-      "latestClose": 4.88,
+      "historyLength": 290,
+      "latestDate": "2026-12-14",
+      "latestClose": 4.86,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 4.03
-        },
-        {
-          "date": "2025-10-15",
-          "close": 4.05
-        },
         {
           "date": "2025-10-16",
           "close": 3.99
@@ -11015,6 +10997,10 @@
         {
           "date": "2026-12-11",
           "close": 4.88
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4.86
         }
       ],
       "source": "FRED API + market supplement",
@@ -11023,7 +11009,7 @@
         "source": "U.S. Treasury Daily Treasury Rates XML",
         "sourceSymbol": "BC_10YEAR",
         "replacementPolicy": "replace",
-        "fetchedAt": "2026-12-13T22:52:02.653Z"
+        "fetchedAt": "2026-12-15T11:28:09.141Z"
       }
     },
     {
@@ -11032,18 +11018,10 @@
       "yahooSymbol": "^IRX",
       "label": "미 국채 단기 (^IRX, 13W T-Bill)",
       "kind": "rate",
-      "historyLength": 291,
-      "latestDate": "2026-12-11",
-      "latestClose": 4.74,
+      "historyLength": 290,
+      "latestDate": "2026-12-14",
+      "latestClose": 4.72,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 3.48
-        },
-        {
-          "date": "2025-10-15",
-          "close": 3.5
-        },
         {
           "date": "2025-10-16",
           "close": 3.41
@@ -12199,6 +12177,10 @@
         {
           "date": "2026-12-11",
           "close": 4.74
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4.72
         }
       ],
       "source": "FRED API + market supplement",
@@ -12207,7 +12189,7 @@
         "source": "U.S. Treasury Daily Treasury Rates XML",
         "sourceSymbol": "BC_2YEAR",
         "replacementPolicy": "replace",
-        "fetchedAt": "2026-12-13T22:52:02.653Z"
+        "fetchedAt": "2026-12-15T11:28:09.141Z"
       }
     },
     {
@@ -12216,18 +12198,10 @@
       "yahooSymbol": "KRW=X",
       "label": "USD/KRW",
       "kind": "fx",
-      "historyLength": 287,
-      "latestDate": "2026-12-14",
-      "latestClose": 1327.5,
+      "historyLength": 290,
+      "latestDate": "2026-12-15",
+      "latestClose": 1339.8,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 1429.91
-        },
-        {
-          "date": "2025-10-15",
-          "close": 1423.12
-        },
         {
           "date": "2025-10-16",
           "close": 1416.07
@@ -13365,8 +13339,28 @@
           "close": 1317.46
         },
         {
-          "date": "2026-12-14",
-          "close": 1327.5
+          "date": "2026-12-07",
+          "close": 1313.32
+        },
+        {
+          "date": "2026-12-08",
+          "close": 1318.9
+        },
+        {
+          "date": "2026-12-09",
+          "close": 1318.73
+        },
+        {
+          "date": "2026-12-10",
+          "close": 1330.71
+        },
+        {
+          "date": "2026-12-11",
+          "close": 1325.28
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1339.8
         }
       ],
       "source": "FRED API + market supplement",
@@ -13375,7 +13369,7 @@
         "source": "Naver Finance exchange API",
         "sourceSymbol": "FX_USDKRW",
         "replacementPolicy": "replace",
-        "fetchedAt": "2026-12-13T22:52:13.439Z"
+        "fetchedAt": "2026-12-15T11:28:09.427Z"
       }
     },
     {
@@ -13384,18 +13378,10 @@
       "yahooSymbol": "DX-Y.NYB",
       "label": "달러지수 (DXY)",
       "kind": "fx",
-      "historyLength": 286,
-      "latestDate": "2026-12-04",
-      "latestClose": 124.5892,
+      "historyLength": 289,
+      "latestDate": "2026-12-11",
+      "latestClose": 125.1602,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 121.1822
-        },
-        {
-          "date": "2025-10-15",
-          "close": 120.8642
-        },
         {
           "date": "2025-10-16",
           "close": 120.6698
@@ -14531,6 +14517,26 @@
         {
           "date": "2026-12-04",
           "close": 124.5892
+        },
+        {
+          "date": "2026-12-07",
+          "close": 124.5827
+        },
+        {
+          "date": "2026-12-08",
+          "close": 124.7366
+        },
+        {
+          "date": "2026-12-09",
+          "close": 124.5577
+        },
+        {
+          "date": "2026-12-10",
+          "close": 125.2032
+        },
+        {
+          "date": "2026-12-11",
+          "close": 125.1602
         }
       ],
       "source": "FRED API",
@@ -14542,18 +14548,10 @@
       "yahooSymbol": "JPY=X",
       "label": "USD/JPY",
       "kind": "fx",
-      "historyLength": 287,
-      "latestDate": "2026-12-14",
-      "latestClose": 161.36,
+      "historyLength": 290,
+      "latestDate": "2026-12-15",
+      "latestClose": 161.91,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 151.77
-        },
-        {
-          "date": "2025-10-15",
-          "close": 151.21
-        },
         {
           "date": "2025-10-16",
           "close": 150.75
@@ -15691,8 +15689,28 @@
           "close": 160.55
         },
         {
-          "date": "2026-12-14",
-          "close": 161.36
+          "date": "2026-12-07",
+          "close": 160.36
+        },
+        {
+          "date": "2026-12-08",
+          "close": 160.67
+        },
+        {
+          "date": "2026-12-09",
+          "close": 161.12
+        },
+        {
+          "date": "2026-12-10",
+          "close": 161.46
+        },
+        {
+          "date": "2026-12-11",
+          "close": 161.33
+        },
+        {
+          "date": "2026-12-15",
+          "close": 161.91
         }
       ],
       "source": "FRED API + market supplement",
@@ -15701,7 +15719,7 @@
         "source": "Naver Finance exchange API",
         "sourceSymbol": "FX_USDKRW/FX_JPYKRW",
         "replacementPolicy": "replace",
-        "fetchedAt": "2026-12-13T22:52:24.556Z"
+        "fetchedAt": "2026-12-15T11:28:10.193Z"
       }
     },
     {
@@ -15710,18 +15728,10 @@
       "yahooSymbol": "CL=F",
       "label": "WTI 유가",
       "kind": "commodity",
-      "historyLength": 290,
-      "latestDate": "2026-12-11",
-      "latestClose": 77.2,
+      "historyLength": 288,
+      "latestDate": "2026-12-15",
+      "latestClose": 76.94,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 59.52
-        },
-        {
-          "date": "2025-10-15",
-          "close": 59.08
-        },
         {
           "date": "2025-10-16",
           "close": 58.29
@@ -16871,8 +16881,8 @@
           "close": 84.21
         },
         {
-          "date": "2026-12-11",
-          "close": 77.2
+          "date": "2026-12-15",
+          "close": 76.94
         }
       ],
       "source": "FRED API + market supplement",
@@ -16881,7 +16891,7 @@
         "source": "Naver Finance market index API",
         "sourceSymbol": "CLcv1",
         "replacementPolicy": "proxy",
-        "fetchedAt": "2026-12-13T22:52:35.522Z"
+        "fetchedAt": "2026-12-15T11:28:10.482Z"
       }
     },
     {
@@ -16890,18 +16900,10 @@
       "yahooSymbol": "BZ=F",
       "label": "브렌트유",
       "kind": "commodity",
-      "historyLength": 294,
-      "latestDate": "2026-12-11",
-      "latestClose": 84.77,
+      "historyLength": 292,
+      "latestDate": "2026-12-15",
+      "latestClose": 83.88,
       "history": [
-        {
-          "date": "2025-10-14",
-          "close": 63
-        },
-        {
-          "date": "2025-10-15",
-          "close": 62.33
-        },
         {
           "date": "2025-10-16",
           "close": 61.08
@@ -18067,8 +18069,8 @@
           "close": 101.36
         },
         {
-          "date": "2026-12-11",
-          "close": 84.77
+          "date": "2026-12-15",
+          "close": 83.88
         }
       ],
       "source": "FRED API + market supplement",
@@ -18077,7 +18079,7 @@
         "source": "Naver Finance market index API",
         "sourceSymbol": "LCOcv1",
         "replacementPolicy": "proxy",
-        "fetchedAt": "2026-12-13T22:52:35.714Z"
+        "fetchedAt": "2026-12-15T11:28:10.650Z"
       }
     },
     {
@@ -18086,9 +18088,9 @@
       "yahooSymbol": "GC=F",
       "label": "금 (Gold Spot)",
       "kind": "commodity",
-      "historyLength": 350,
-      "latestDate": "2026-12-11",
-      "latestClose": 3753.1,
+      "historyLength": 351,
+      "latestDate": "2026-12-15",
+      "latestClose": 3722.3,
       "history": [
         {
           "date": "2025-08-13",
@@ -19489,18 +19491,22 @@
         {
           "date": "2026-12-11",
           "close": 3753.1
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3722.3
         }
       ],
-      "source": "Yahoo Finance v8 chart API + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement",
+      "source": "Yahoo Finance v8 chart API + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement",
       "error": "Yahoo: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
       "marketSupplement": {
         "source": "Naver Finance market index API",
         "sourceSymbol": "GCcv1",
         "replacementPolicy": "proxy",
-        "fetchedAt": "2026-12-11T22:06:09.814Z"
+        "fetchedAt": "2026-12-15T11:28:10.939Z"
       },
       "fallbackUsed": true,
-      "fetchedAt": "2026-12-13T22:54:02.206Z"
+      "fetchedAt": "2026-12-15T11:28:39.783Z"
     },
     {
       "id": "COPPER",
@@ -19508,9 +19514,9 @@
       "yahooSymbol": "HG=F",
       "label": "구리",
       "kind": "commodity",
-      "historyLength": 1417,
-      "latestDate": "2026-12-11",
-      "latestClose": 5.55,
+      "historyLength": 1418,
+      "latestDate": "2026-12-15",
+      "latestClose": 5.3,
       "history": [
         {
           "date": "2021-07-08",
@@ -25179,17 +25185,21 @@
         {
           "date": "2026-12-11",
           "close": 5.55
+        },
+        {
+          "date": "2026-12-15",
+          "close": 5.3
         }
       ],
       "error": "Yahoo: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
       "fallbackUsed": true,
-      "fetchedAt": "2026-12-13T22:54:02.277Z",
-      "source": "cached history + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement",
+      "fetchedAt": "2026-12-15T11:28:39.964Z",
+      "source": "cached history + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement + market supplement",
       "marketSupplement": {
         "source": "Naver Finance market index API",
         "sourceSymbol": "HGcv1",
         "replacementPolicy": "proxy",
-        "fetchedAt": "2026-12-11T22:06:20.305Z"
+        "fetchedAt": "2026-12-15T11:28:11.231Z"
       }
     },
     {
@@ -26670,7 +26680,7 @@
       "source": "Yahoo Finance v8 chart API",
       "error": "Yahoo: Unexpected token 'T', \"Too Many Requests\" is not valid JSON",
       "fallbackUsed": true,
-      "fetchedAt": "2026-12-13T22:54:02.343Z"
+      "fetchedAt": "2026-12-15T11:28:40.179Z"
     }
   ]
 }
