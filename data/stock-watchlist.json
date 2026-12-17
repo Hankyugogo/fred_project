@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:14:18.365Z",
+  "generatedAt": "2026-12-17T22:50:22.439Z",
   "title": "관심 종목 매크로·마이크로 분석",
   "description": "관심 목록은 코스피지수, 코스피 인버스 레버리지 ETF, NVIDIA, SK하이닉스, 삼성전자로 구성한다.",
   "source": {
@@ -7,41 +7,41 @@
     "briefingsPath": "data/briefings.json",
     "priceHistoryPath": "data/watchlist-prices.json",
     "configPath": "config/watchlist-stocks.json",
-    "snapshotGeneratedAt": "2026-12-16T22:13:58.819Z",
-    "latestBriefingDate": "2026-12-17",
-    "priceHistoryGeneratedAt": "2026-12-16T22:14:18.174Z"
+    "snapshotGeneratedAt": "2026-12-17T22:50:02.463Z",
+    "latestBriefingDate": "2026-12-18",
+    "priceHistoryGeneratedAt": "2026-12-17T22:50:22.237Z"
   },
   "macroBackdrop": {
-    "reportDate": "2026-12-17",
-    "title": "동반 강세, 10년물 4.90% · VIX 23.77",
-    "summary": "주가지수는 올랐지만 경계감도 함께 남았다. S&P500지수는 +1.17%, 나스닥 종합지수는 +1.48%, 다우존스30 산업평균지수는 +0.43%를 기록했다. 나스닥종합지수가 +1.48%로 가장 강했고, 다우지수는 +0.43%에 그쳤다. 주가가 상승했음에도 변동성이 높아 기술적 반등의 지속성을 추가로 확인해야 하는 국면이다. 미 국채 10년물 금리는 4.90%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.76%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
+    "reportDate": "2026-12-18",
+    "title": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38",
+    "summary": "주가지수는 올랐지만 경계감도 함께 남았다. S&P500지수는 +3.19%, 나스닥 종합지수는 +4.14%, 다우존스30 산업평균지수는 +2.21%를 기록했다. 나스닥이 +4.14%를 기록하며 대형 성장주가 상대적으로 강했다. 주가가 상승했음에도 변동성이 높아 기술적 반등의 지속성을 추가로 확인해야 하는 국면이다. 미 국채 10년물 금리는 4.99%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.85%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
     "signals": [
       {
         "label": "S&P 500",
-        "value": "6974.08",
-        "change": "+1.17%",
+        "value": "7196.6",
+        "change": "+3.19%",
         "tone": "up",
         "note": "미국 위험자산 선호의 기준 지표다."
       },
       {
         "label": "미 국채 10년물",
-        "value": "4.9%",
-        "change": "+6bp",
+        "value": "4.99%",
+        "change": "+9bp",
         "tone": "down",
         "note": "성장주와 한국 증시 할인율을 좌우한다."
       },
       {
         "label": "VIX",
-        "value": "23.77",
-        "change": "-6.42%",
+        "value": "20.38",
+        "change": "-14.26%",
         "tone": "up",
         "note": "변동성 확대 여부를 보여준다."
       },
       {
         "label": "달러/원",
-        "value": "1356.5원",
-        "change": "+1.16%",
-        "tone": "down",
+        "value": "1341.8원",
+        "change": "-1.08%",
+        "tone": "up",
         "note": "외국인 매매와 환율 민감 업종의 핵심 변수다."
       }
     ]
@@ -111,63 +111,56 @@
         "삼성전자·SK하이닉스 매매 흐름"
       ],
       "quote": {
-        "price": 5039.69,
-        "changePercent": 0.59,
+        "price": 5153.66,
+        "changePercent": 2.26,
         "currency": "pt",
         "source": "watchlist-prices"
       },
-      "price": 5039.69,
-      "changePercent": 0.59,
-      "macroScore": 48,
-      "macroTone": "중립",
-      "macroToneClass": "neutral",
+      "price": 5153.66,
+      "changePercent": 2.26,
+      "macroScore": 73,
+      "macroTone": "우호",
+      "macroToneClass": "positive",
       "sectorSignal": {
         "ticker": "KOSPI",
         "label": "KOSPI",
-        "close": 5039.69,
-        "percentChange": 0.59,
-        "observationDate": "2026-12-16"
+        "close": 5153.66,
+        "percentChange": 2.26,
+        "observationDate": "2026-12-17"
       },
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=KOSPI",
         "historyLength": 245,
         "score": 40,
         "tone": "중립",
         "toneClass": "neutral",
-        "summary": "중립 신호다. 20거래일 수익률 -0.55%, RSI 58.8, 60일 추세 -24.95% 기준으로 판단했다.",
+        "summary": "중립 신호다. 20거래일 수익률 0.31%, RSI 56.7, 60일 추세 -25.25% 기준으로 판단했다.",
         "indicators": {
-          "close": 5039.69,
-          "return1d": 0.59,
-          "return5d": -4.2,
-          "return20d": -0.55,
-          "return60d": -24.95,
-          "ma20": 5103.543,
-          "ma60": 5677.242,
-          "ma120": 6319.5566,
-          "rsi14": 58.8,
-          "macd": -79.4389,
-          "macdSignal": -93.626,
-          "macdHistogram": 14.1872,
-          "dailyVolatility20d": 3.6,
-          "annualVolatility20d": 57.09,
-          "slope60d": -24.95,
-          "drawdown120d": -43.57,
+          "close": 5153.66,
+          "return1d": 2.26,
+          "return5d": -3.69,
+          "return20d": 0.31,
+          "return60d": -25.25,
+          "ma20": 5104.3315,
+          "ma60": 5648.2325,
+          "ma120": 6291.9119,
+          "rsi14": 56.7,
+          "macd": -73.1731,
+          "macdSignal": -89.5355,
+          "macdHistogram": 16.3623,
+          "dailyVolatility20d": 3.62,
+          "annualVolatility20d": 57.43,
+          "slope60d": -25.25,
+          "drawdown120d": -42.29,
           "support20d": 4586.8,
           "resistance20d": 5682.55,
-          "volumeRatio20d": 1.13
+          "volumeRatio20d": 0.94
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-26",
-              "close": 5460.46,
-              "ma20": 5639.632,
-              "ma60": 5210.8517,
-              "volume": 925093
-            },
             {
               "date": "2026-03-27",
               "close": 5438.87,
@@ -1420,6 +1413,13 @@
               "ma20": 5103.543,
               "ma60": 5677.242,
               "volume": 252765
+            },
+            {
+              "date": "2026-12-17",
+              "close": 5153.66,
+              "ma20": 5104.3315,
+              "ma60": 5648.2325,
+              "volume": 211023
             }
           ]
         }
@@ -1449,7 +1449,7 @@
         ]
       },
       "forecast": {
-        "score": 44,
+        "score": 55,
         "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -1457,27 +1457,27 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -0.3,
-            "upProbabilityPct": 46,
-            "rangeLowPct": -2.18,
-            "rangeHighPct": 2.18
+            "expectedReturnPct": 1.99,
+            "upProbabilityPct": 53,
+            "rangeLowPct": -2.1,
+            "rangeHighPct": 2.1
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -0.88,
-            "upProbabilityPct": 45,
-            "rangeLowPct": -4.55,
-            "rangeHighPct": 4.55
+            "expectedReturnPct": 4.14,
+            "upProbabilityPct": 54,
+            "rangeLowPct": -4.31,
+            "rangeHighPct": 4.31
           }
         ]
       },
-      "macroSummary": "동반 강세, 10년물 4.90% · VIX 23.77. 핵심 변수는 미국 증시 방향, 달러/원 환율, 반도체 대형주 매매 흐름, 국내 정책·실적 기대다. 미국 위험자산 선호가 유지되고 원화 약세가 진정될수록 지수 반응이 강해진다.",
+      "macroSummary": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38. 핵심 변수는 미국 증시 방향, 달러/원 환율, 반도체 대형주 매매 흐름, 국내 정책·실적 기대다. 미국 위험자산 선호가 유지되고 원화 약세가 진정될수록 지수 반응이 강해진다.",
       "riskFlags": [
         "120거래일 고점 대비 낙폭이 커 변동성 관리가 필요하다."
       ],
       "scenario": {
         "base": "코스피지수는 현재 매크로 배경과 가격 추세를 함께 확인하는 구간이다.",
-        "upside": "금리·환율·변동성 부담이 완화되면 반등 여지가 생긴다.",
+        "upside": "우호적인 매크로 신호가 이어지고 가격이 단기 저항선을 넘으면 탄력이 강화된다.",
         "downside": "거래량 둔화와 매크로 지표 악화가 겹치면 방어적 해석이 필요하다."
       },
       "disclaimer": "본 페이지는 자동 수집 데이터와 사용자가 정의한 종목 메모를 결합한 정보 제공 자료이며 투자자문이 아니다."
@@ -1551,63 +1551,56 @@
         "레버리지 인버스 ETF는 하루 수익률 추종 상품이라 장기 보유 성과가 기초지수의 단순 -2배와 달라질 수 있다."
       ],
       "quote": {
-        "price": 115,
-        "changePercent": -1.71,
+        "price": 110,
+        "changePercent": -4.35,
         "currency": "KRW",
         "source": "watchlist-prices"
       },
-      "price": 115,
-      "changePercent": -1.71,
-      "macroScore": 42,
+      "price": 110,
+      "changePercent": -4.35,
+      "macroScore": 51,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": {
         "ticker": "KOSPI",
         "label": "KOSPI",
-        "close": 5039.69,
-        "percentChange": 0.59,
-        "observationDate": "2026-12-16"
+        "close": 5153.66,
+        "percentChange": 2.26,
+        "observationDate": "2026-12-17"
       },
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=252670",
         "historyLength": 245,
         "score": 62,
         "tone": "중립",
         "toneClass": "neutral",
-        "summary": "중립 신호다. 20거래일 수익률 -5.74%, RSI 36.8, 60일 추세 49.35% 기준으로 판단했다.",
+        "summary": "중립 신호다. 20거래일 수익률 -7.56%, RSI 40.5, 60일 추세 52.78% 기준으로 판단했다.",
         "indicators": {
-          "close": 115,
-          "return1d": -1.71,
-          "return5d": 8.49,
-          "return20d": -5.74,
-          "return60d": 49.35,
-          "ma20": 115.5,
-          "ma60": 102.5167,
-          "ma120": 94.25,
-          "rsi14": 36.8,
-          "macd": 0.1878,
-          "macdSignal": 0.3856,
-          "macdHistogram": -0.1979,
-          "dailyVolatility20d": 7.64,
-          "annualVolatility20d": 121.33,
-          "slope60d": 49.35,
-          "drawdown120d": -19.58,
+          "close": 110,
+          "return1d": -4.35,
+          "return5d": 6.8,
+          "return20d": -7.56,
+          "return60d": 52.78,
+          "ma20": 115.05,
+          "ma60": 103.15,
+          "ma120": 94.575,
+          "rsi14": 40.5,
+          "macd": 0.0293,
+          "macdSignal": 0.3144,
+          "macdHistogram": -0.2851,
+          "dailyVolatility20d": 7.68,
+          "annualVolatility20d": 121.98,
+          "slope60d": 52.78,
+          "drawdown120d": -23.08,
           "support20d": 89,
           "resistance20d": 148,
           "volumeRatio20d": 0.27
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-26",
-              "close": 276,
-              "ma20": 271.25,
-              "ma60": 376.9167,
-              "volume": 3611931510
-            },
             {
               "date": "2026-03-27",
               "close": 278,
@@ -2859,6 +2852,13 @@
               "close": 115,
               "ma20": 115.5,
               "ma60": 102.5167,
+              "volume": 8230815499
+            },
+            {
+              "date": "2026-12-17",
+              "close": 110,
+              "ma20": 115.05,
+              "ma60": 103.15,
               "volume": 2147483647
             }
           ]
@@ -2889,7 +2889,7 @@
         ]
       },
       "forecast": {
-        "score": 53,
+        "score": 57,
         "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -2897,21 +2897,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -2.1,
-            "upProbabilityPct": 52,
-            "rangeLowPct": -3.91,
-            "rangeHighPct": 3.91
+            "expectedReturnPct": -1.81,
+            "upProbabilityPct": 54,
+            "rangeLowPct": -4.52,
+            "rangeHighPct": 4.52
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -7.07,
-            "upProbabilityPct": 52,
-            "rangeLowPct": -9.74,
-            "rangeHighPct": 9.74
+            "expectedReturnPct": -7.39,
+            "upProbabilityPct": 56,
+            "rangeLowPct": -11.56,
+            "rangeHighPct": 11.56
           }
         ]
       },
-      "macroSummary": "동반 강세, 10년물 4.90% · VIX 23.77. 핵심 변수는 코스피 하락 압력과 장중 변동성이다. 일간 -2배 구조라 방향성이 맞아도 기간이 길어지면 복리 효과와 변동성 경로가 성과를 흔든다.",
+      "macroSummary": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38. 핵심 변수는 코스피 하락 압력과 장중 변동성이다. 일간 -2배 구조라 방향성이 맞아도 기간이 길어지면 복리 효과와 변동성 경로가 성과를 흔든다.",
       "riskFlags": [
         "레버리지 인버스 ETF는 하루 수익률 추종 상품이라 장기 보유 성과가 기초지수의 단순 -2배와 달라질 수 있다.",
         "레버리지·인버스 상품은 장기 보유 시 경로 의존성과 복리 효과를 반드시 확인해야 한다."
@@ -2992,57 +2992,50 @@
         "수출 규제와 공급망 제약은 매출 가시성을 흔들 수 있다."
       ],
       "quote": {
-        "price": 119.22,
-        "changePercent": -3.56,
+        "price": 123.28,
+        "changePercent": 3.41,
         "currency": "USD",
         "source": "watchlist-prices"
       },
-      "price": 119.22,
-      "changePercent": -3.56,
-      "macroScore": 53,
+      "price": 123.28,
+      "changePercent": 3.41,
+      "macroScore": 63,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": null,
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-15",
+        "asOf": "2026-12-16",
         "source": "nasdaq-historical",
         "sourceUrl": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
         "historyLength": 251,
-        "score": 4,
+        "score": 7,
         "tone": "하방 경계",
         "toneClass": "negative",
-        "summary": "하방 경계 신호다. 20거래일 수익률 -23.65%, RSI 20.2, 60일 추세 -47.57% 기준으로 판단했다.",
+        "summary": "하방 경계 신호다. 20거래일 수익률 -20.7%, RSI 27.8, 60일 추세 -46.14% 기준으로 판단했다.",
         "indicators": {
-          "close": 119.22,
-          "return1d": -3.56,
-          "return5d": -8.19,
-          "return20d": -23.65,
-          "return60d": -47.57,
-          "ma20": 141.898,
-          "ma60": 188.4005,
-          "ma120": 200.2035,
-          "rsi14": 20.2,
-          "macd": -15.5702,
-          "macdSignal": -15.0667,
-          "macdHistogram": -0.5035,
-          "dailyVolatility20d": 8.4,
-          "annualVolatility20d": 133.27,
-          "slope60d": -47.57,
-          "drawdown120d": -50.17,
-          "support20d": 119.11,
+          "close": 123.28,
+          "return1d": 3.41,
+          "return5d": -7.18,
+          "return20d": -20.7,
+          "return60d": -46.14,
+          "ma20": 140.289,
+          "ma60": 186.6407,
+          "ma120": 199.6264,
+          "rsi14": 27.8,
+          "macd": -15.2847,
+          "macdSignal": -15.1103,
+          "macdHistogram": -0.1744,
+          "dailyVolatility20d": 8.45,
+          "annualVolatility20d": 134.14,
+          "slope60d": -46.14,
+          "drawdown120d": -48.47,
+          "support20d": 118.25,
           "resistance20d": 171.5,
-          "volumeRatio20d": 0.91
+          "volumeRatio20d": 0.95
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-31",
-              "close": 174.4,
-              "ma20": 178.285,
-              "ma60": 183.3723,
-              "volume": 226181300
-            },
             {
               "date": "2026-04-01",
               "close": 175.75,
@@ -4295,6 +4288,13 @@
               "ma20": 141.898,
               "ma60": 188.4005,
               "volume": 304348400
+            },
+            {
+              "date": "2026-12-16",
+              "close": 123.28,
+              "ma20": 140.289,
+              "ma60": 186.6407,
+              "volume": 313009200
             }
           ]
         }
@@ -4324,7 +4324,7 @@
         ]
       },
       "forecast": {
-        "score": 26,
+        "score": 32,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -4332,21 +4332,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -5.66,
-            "upProbabilityPct": 36,
-            "rangeLowPct": -9.88,
-            "rangeHighPct": 9.88
+            "expectedReturnPct": -4.09,
+            "upProbabilityPct": 39,
+            "rangeLowPct": -8.9,
+            "rangeHighPct": 8.9
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -23.15,
-            "upProbabilityPct": 31,
-            "rangeLowPct": -27.65,
-            "rangeHighPct": 27.65
+            "expectedReturnPct": -18.53,
+            "upProbabilityPct": 36,
+            "rangeLowPct": -24.7,
+            "rangeHighPct": 24.7
           }
         ]
       },
-      "macroSummary": "동반 강세, 10년물 4.90% · VIX 23.77. 핵심 변수는 데이터센터 매출 성장, GPU 공급 여력, 클라우드 고객 투자 속도, 미국 금리와 기술주 위험선호다. AI 인프라 투자가 유지되면 프리미엄 밸류에이션을 방어하지만, 기대치가 높아 실적 가이던스와 마진 변화에 민감하다.",
+      "macroSummary": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38. 핵심 변수는 데이터센터 매출 성장, GPU 공급 여력, 클라우드 고객 투자 속도, 미국 금리와 기술주 위험선호다. AI 인프라 투자가 유지되면 프리미엄 밸류에이션을 방어하지만, 기대치가 높아 실적 가이던스와 마진 변화에 민감하다.",
       "riskFlags": [
         "AI 관련 기대가 높아 실적 발표 전후 변동성이 커질 수 있다.",
         "수출 규제와 공급망 제약은 매출 가시성을 흔들 수 있다.",
@@ -4431,63 +4431,56 @@
         "HBM 경쟁 심화와 CAPEX 확대는 밸류에이션 부담으로 이어질 수 있다."
       ],
       "quote": {
-        "price": 1179000,
-        "changePercent": 2.52,
+        "price": 1245000,
+        "changePercent": 5.6,
         "currency": "KRW",
         "source": "watchlist-prices"
       },
-      "price": 1179000,
-      "changePercent": 2.52,
-      "macroScore": 48,
-      "macroTone": "중립",
-      "macroToneClass": "neutral",
+      "price": 1245000,
+      "changePercent": 5.6,
+      "macroScore": 73,
+      "macroTone": "우호",
+      "macroToneClass": "positive",
       "sectorSignal": {
         "ticker": "KOSPI",
         "label": "KOSPI",
-        "close": 5039.69,
-        "percentChange": 0.59,
-        "observationDate": "2026-12-16"
+        "close": 5153.66,
+        "percentChange": 2.26,
+        "observationDate": "2026-12-17"
       },
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=000660",
         "historyLength": 245,
-        "score": 39,
+        "score": 42,
         "tone": "중립",
         "toneClass": "neutral",
-        "summary": "중립 신호다. 20거래일 수익률 1.29%, RSI 59.7, 60일 추세 -33.24% 기준으로 판단했다.",
+        "summary": "중립 신호다. 20거래일 수익률 4.62%, RSI 60.3, 60일 추세 -32.67% 기준으로 판단했다.",
         "indicators": {
-          "close": 1179000,
-          "return1d": 2.52,
-          "return5d": -4.3,
-          "return20d": 1.29,
-          "return60d": -33.24,
-          "ma20": 1188350,
-          "ma60": 1365783.3333,
-          "ma120": 1605891.6667,
-          "rsi14": 59.7,
-          "macd": -22084.6433,
-          "macdSignal": -26032.4173,
-          "macdHistogram": 3947.7739,
-          "dailyVolatility20d": 4.84,
-          "annualVolatility20d": 76.8,
-          "slope60d": -33.24,
-          "drawdown120d": -59.58,
+          "close": 1245000,
+          "return1d": 5.6,
+          "return5d": -0.64,
+          "return20d": 4.62,
+          "return60d": -32.67,
+          "ma20": 1191100,
+          "ma60": 1355716.6667,
+          "ma120": 1594766.6667,
+          "rsi14": 60.3,
+          "macd": -17154.2943,
+          "macdSignal": -24256.7928,
+          "macdHistogram": 7102.4986,
+          "dailyVolatility20d": 4.96,
+          "annualVolatility20d": 78.79,
+          "slope60d": -32.67,
+          "drawdown120d": -57.32,
           "support20d": 1003000,
           "resistance20d": 1431000,
-          "volumeRatio20d": 0.91
+          "volumeRatio20d": 0.68
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-26",
-              "close": 933000,
-              "ma20": 962450,
-              "ma60": 854066.6667,
-              "volume": 4660620
-            },
             {
               "date": "2026-03-27",
               "close": 922000,
@@ -5739,7 +5732,14 @@
               "close": 1179000,
               "ma20": 1188350,
               "ma60": 1365783.3333,
-              "volume": 3357370
+              "volume": 3627056
+            },
+            {
+              "date": "2026-12-17",
+              "close": 1245000,
+              "ma20": 1191100,
+              "ma60": 1355716.6667,
+              "volume": 2481166
             }
           ]
         }
@@ -5769,7 +5769,7 @@
         ]
       },
       "forecast": {
-        "score": 43,
+        "score": 56,
         "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -5777,21 +5777,21 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": 0.16,
-            "upProbabilityPct": 46,
-            "rangeLowPct": -2.43,
-            "rangeHighPct": 2.43
+            "expectedReturnPct": 3.07,
+            "upProbabilityPct": 54,
+            "rangeLowPct": -3.54,
+            "rangeHighPct": 3.54
           },
           {
             "label": "1개월",
-            "expectedReturnPct": 0.96,
-            "upProbabilityPct": 44,
-            "rangeLowPct": -5.29,
-            "rangeHighPct": 5.29
+            "expectedReturnPct": 8.45,
+            "upProbabilityPct": 55,
+            "rangeLowPct": -8.62,
+            "rangeHighPct": 8.62
           }
         ]
       },
-      "macroSummary": "동반 강세, 10년물 4.90% · VIX 23.77. 핵심 변수는 HBM 출하와 단가, DRAM·NAND 가격 사이클, 원/달러 환율, NVIDIA와 글로벌 AI 반도체 투자 흐름이다. AI 서버 수요가 유지되면 이익 레버리지가 크지만, 메모리 가격 둔화와 CAPEX 부담에는 민감하다.",
+      "macroSummary": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38. 핵심 변수는 HBM 출하와 단가, DRAM·NAND 가격 사이클, 원/달러 환율, NVIDIA와 글로벌 AI 반도체 투자 흐름이다. AI 서버 수요가 유지되면 이익 레버리지가 크지만, 메모리 가격 둔화와 CAPEX 부담에는 민감하다.",
       "riskFlags": [
         "메모리 업황은 가격 사이클에 따라 이익 변동성이 크다.",
         "HBM 경쟁 심화와 CAPEX 확대는 밸류에이션 부담으로 이어질 수 있다.",
@@ -5799,7 +5799,7 @@
       ],
       "scenario": {
         "base": "SK하이닉스는 현재 매크로 배경과 가격 추세를 함께 확인하는 구간이다.",
-        "upside": "금리·환율·변동성 부담이 완화되면 반등 여지가 생긴다.",
+        "upside": "우호적인 매크로 신호가 이어지고 가격이 단기 저항선을 넘으면 탄력이 강화된다.",
         "downside": "거래량 둔화와 매크로 지표 악화가 겹치면 방어적 해석이 필요하다."
       },
       "disclaimer": "본 페이지는 자동 수집 데이터와 사용자가 정의한 종목 메모를 결합한 정보 제공 자료이며 투자자문이 아니다."
@@ -5876,63 +5876,56 @@
         "파운드리 적자와 대규모 CAPEX는 이익률 회복 속도를 늦출 수 있다."
       ],
       "quote": {
-        "price": 174800,
-        "changePercent": 1.63,
+        "price": 180800,
+        "changePercent": 3.43,
         "currency": "KRW",
         "source": "watchlist-prices"
       },
-      "price": 174800,
-      "changePercent": 1.63,
-      "macroScore": 48,
-      "macroTone": "중립",
-      "macroToneClass": "neutral",
+      "price": 180800,
+      "changePercent": 3.43,
+      "macroScore": 73,
+      "macroTone": "우호",
+      "macroToneClass": "positive",
       "sectorSignal": {
         "ticker": "KOSPI",
         "label": "KOSPI",
-        "close": 5039.69,
-        "percentChange": 0.59,
-        "observationDate": "2026-12-16"
+        "close": 5153.66,
+        "percentChange": 2.26,
+        "observationDate": "2026-12-17"
       },
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-16",
+        "asOf": "2026-12-17",
         "source": "Naver Finance siseJson",
         "sourceUrl": "https://finance.naver.com/item/main.naver?code=005930",
         "historyLength": 245,
-        "score": 27,
+        "score": 30,
         "tone": "하방 경계",
         "toneClass": "negative",
-        "summary": "하방 경계 신호다. 20거래일 수익률 -11%, RSI 52.2, 60일 추세 -31.72% 기준으로 판단했다.",
+        "summary": "하방 경계 신호다. 20거래일 수익률 -8.41%, RSI 50.9, 60일 추세 -30.46% 기준으로 판단했다.",
         "indicators": {
-          "close": 174800,
-          "return1d": 1.63,
-          "return5d": -4.17,
-          "return20d": -11,
-          "return60d": -31.72,
-          "ma20": 183570,
-          "ma60": 216006.6667,
-          "ma120": 241265.8333,
-          "rsi14": 52.2,
-          "macd": -7895.0913,
-          "macdSignal": -7976.8519,
-          "macdHistogram": 81.7606,
-          "dailyVolatility20d": 3.88,
-          "annualVolatility20d": 61.57,
-          "slope60d": -31.72,
-          "drawdown120d": -51.24,
+          "close": 180800,
+          "return1d": 3.43,
+          "return5d": -3.16,
+          "return20d": -8.41,
+          "return60d": -30.46,
+          "ma20": 182740,
+          "ma60": 214686.6667,
+          "ma120": 239935,
+          "rsi14": 50.9,
+          "macd": -7379.1229,
+          "macdSignal": -7857.3062,
+          "macdHistogram": 478.1833,
+          "dailyVolatility20d": 3.97,
+          "annualVolatility20d": 62.99,
+          "slope60d": -30.46,
+          "drawdown120d": -49.57,
           "support20d": 166000,
           "resistance20d": 210500,
-          "volumeRatio20d": 0.91
+          "volumeRatio20d": 0.99
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-03-26",
-              "close": 180100,
-              "ma20": 192025,
-              "ma60": 167111.6667,
-              "volume": 32074131
-            },
             {
               "date": "2026-03-27",
               "close": 179700,
@@ -7184,7 +7177,14 @@
               "close": 174800,
               "ma20": 183570,
               "ma60": 216006.6667,
-              "volume": 15916943
+              "volume": 16392468
+            },
+            {
+              "date": "2026-12-17",
+              "close": 180800,
+              "ma20": 182740,
+              "ma60": 214686.6667,
+              "volume": 17538816
             }
           ]
         }
@@ -7214,29 +7214,29 @@
         ]
       },
       "forecast": {
-        "score": 36,
-        "toneClass": "negative",
+        "score": 49,
+        "toneClass": "neutral",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
         "summary": "기술 점수와 매크로 점수를 결합한 정량 점검 결과다. 삼성전자의 단기 방향성은 가격 추세와 시장 배경을 함께 확인해야 한다.",
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -2.92,
-            "upProbabilityPct": 42,
-            "rangeLowPct": -5.67,
-            "rangeHighPct": 5.67
+            "expectedReturnPct": -0.19,
+            "upProbabilityPct": 49,
+            "rangeLowPct": -4.8,
+            "rangeHighPct": 4.8
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -11.33,
-            "upProbabilityPct": 39,
-            "rangeLowPct": -15,
-            "rangeHighPct": 15
+            "expectedReturnPct": -4.58,
+            "upProbabilityPct": 49,
+            "rangeLowPct": -12.41,
+            "rangeHighPct": 12.41
           }
         ]
       },
-      "macroSummary": "동반 강세, 10년물 4.90% · VIX 23.77. 핵심 변수는 메모리 가격 회복, HBM 경쟁력 개선, 파운드리 적자 축소, 스마트폰·서버 수요, 외국인 매매 흐름이다. 코스피 대표주라 미국 기술주와 환율, 국내 매매 흐름이 함께 작용한다.",
+      "macroSummary": "나스닥 주도 강세, 10년물 4.99% · VIX 20.38. 핵심 변수는 메모리 가격 회복, HBM 경쟁력 개선, 파운드리 적자 축소, 스마트폰·서버 수요, 외국인 매매 흐름이다. 코스피 대표주라 미국 기술주와 환율, 국내 매매 흐름이 함께 작용한다.",
       "riskFlags": [
         "HBM 경쟁력 회복이 지연되면 상대 성과가 둔화될 수 있다.",
         "파운드리 적자와 대규모 CAPEX는 이익률 회복 속도를 늦출 수 있다.",
@@ -7244,7 +7244,7 @@
       ],
       "scenario": {
         "base": "삼성전자는 현재 매크로 배경과 가격 추세를 함께 확인하는 구간이다.",
-        "upside": "금리·환율·변동성 부담이 완화되면 반등 여지가 생긴다.",
+        "upside": "우호적인 매크로 신호가 이어지고 가격이 단기 저항선을 넘으면 탄력이 강화된다.",
         "downside": "거래량 둔화와 매크로 지표 악화가 겹치면 방어적 해석이 필요하다."
       },
       "disclaimer": "본 페이지는 자동 수집 데이터와 사용자가 정의한 종목 메모를 결합한 정보 제공 자료이며 투자자문이 아니다."
