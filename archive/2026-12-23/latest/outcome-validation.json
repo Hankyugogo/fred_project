@@ -4,48 +4,48 @@
   "briefingTitle": "[데일리 마감] 다우 0.04% 내림세 그쳐… 장기금리 5% 상회 부담",
   "sourceRunId": "20261222T223240226Z",
   "sourceGeneratedAt": "2026-12-22T22:32:00.255Z",
-  "validatedAt": "2026-12-22T22:32:40.611Z",
-  "validationRunId": "20261222T223240471Z",
+  "validatedAt": "2026-12-23T22:34:16.578Z",
+  "validationRunId": "20261223T223416494Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-22T22:32:24.616Z",
+    "macroHistoryGeneratedAt": "2026-12-23T22:34:01.760Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
   "overall": {
-    "status": "pending",
-    "score": null,
-    "classification": "pending"
+    "status": "partial",
+    "score": 66.7,
+    "classification": "mixed"
   },
   "horizons": [
     {
       "horizonSessions": 1,
-      "status": "pending",
-      "score": null,
-      "classification": "pending",
-      "hitCount": 0,
-      "partialCount": 0,
+      "status": "complete",
+      "score": 66.7,
+      "classification": "mixed",
+      "hitCount": 1,
+      "partialCount": 2,
       "missCount": 0,
       "checks": [
         {
           "id": "equity-follow-through",
           "label": "주식 방향성",
           "expected": "mixed",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "up",
+          "result": "partial"
         },
         {
           "id": "rate-follow-through",
           "label": "금리 방향성",
           "expected": "mixed",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "mixed",
+          "result": "hit"
         },
         {
           "id": "volatility-follow-through",
           "label": "변동성 방향성",
           "expected": "mixed",
-          "actual": "pending",
-          "result": "pending"
+          "actual": "down",
+          "result": "partial"
         }
       ],
       "observations": {
@@ -54,80 +54,96 @@
           "label": "S&P 500",
           "baseDate": "2026-12-22",
           "baseValue": 7318.07,
+          "targetDate": "2026-12-23",
+          "actualValue": 7378.44,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": 60.37,
+          "percentChange": 0.8249,
+          "status": "complete"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
           "label": "나스닥종합지수",
           "baseDate": "2026-12-22",
           "baseValue": 24745.98,
+          "targetDate": "2026-12-23",
+          "actualValue": 25028.96,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": 282.98,
+          "percentChange": 1.1435,
+          "status": "complete"
         },
         "DJIA": {
           "id": "DJIA",
           "label": "다우지수",
           "baseDate": "2026-12-22",
           "baseValue": 49781.23,
+          "targetDate": "2026-12-23",
+          "actualValue": 50106.46,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": 325.23,
+          "percentChange": 0.6533,
+          "status": "complete"
         },
         "DGS10": {
           "id": "DGS10",
           "label": "미 국채 10년물",
           "baseDate": "2026-12-22",
           "baseValue": 5.02,
+          "targetDate": "2026-12-23",
+          "actualValue": 5.03,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": 0.01,
+          "percentChange": 0.1992,
+          "status": "complete"
         },
         "DGS2": {
           "id": "DGS2",
           "label": "미 국채 2년물",
           "baseDate": "2026-12-22",
           "baseValue": 4.85,
+          "targetDate": "2026-12-23",
+          "actualValue": 4.86,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": 0.01,
+          "percentChange": 0.2062,
+          "status": "complete"
         },
         "VIXCLS": {
           "id": "VIXCLS",
           "label": "VIX",
           "baseDate": "2026-12-22",
           "baseValue": 17.35,
+          "targetDate": "2026-12-23",
+          "actualValue": 15.68,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": -1.67,
+          "percentChange": -9.6254,
+          "status": "complete"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
           "label": "달러/원 환율",
           "baseDate": "2026-12-23",
           "baseValue": 1338.5,
+          "targetDate": "2026-12-24",
+          "actualValue": 1338.5,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-23"
+          "absoluteChange": 0,
+          "percentChange": 0,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
           "label": "WTI 유가",
           "baseDate": "2026-12-22",
           "baseValue": 84.52,
+          "targetDate": "2026-12-23",
+          "actualValue": 81.18,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "absoluteChange": -3.34,
+          "percentChange": -3.9517,
+          "status": "complete"
         }
       },
       "watchLevels": [
@@ -137,9 +153,13 @@
           "thresholds": [
             5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 1,340원",
@@ -147,9 +167,13 @@
           "thresholds": [
             1340
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-23",
-          "baseValue": 1338.5
+          "baseValue": 1338.5,
+          "checkedThroughDate": "2026-12-24",
+          "min": 1338.5,
+          "max": 1338.5,
+          "touchedThresholds": []
         },
         {
           "text": "SOXX 지수 방향성",
@@ -169,9 +193,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-23",
-          "baseValue": 1338.5
+          "baseValue": 1338.5,
+          "checkedThroughDate": "2026-12-24",
+          "min": 1338.5,
+          "max": 1338.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -179,9 +207,13 @@
           "thresholds": [
             20
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 17.35
+          "baseValue": 17.35,
+          "checkedThroughDate": "2026-12-23",
+          "min": 15.68,
+          "max": 15.68,
+          "touchedThresholds": []
         },
         {
           "text": "미 국채 10년물 4.50%",
@@ -189,9 +221,13 @@
           "thresholds": [
             4.5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "장단기 금리차 0.15%p",
@@ -218,9 +254,13 @@
             4.5,
             5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "설비투자(CAPEX) 증가율",
@@ -269,8 +309,8 @@
           "baseValue": 7318.07,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -279,8 +319,8 @@
           "baseValue": 24745.98,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "DJIA": {
           "id": "DJIA",
@@ -289,8 +329,8 @@
           "baseValue": 49781.23,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "DGS10": {
           "id": "DGS10",
@@ -299,8 +339,8 @@
           "baseValue": 5.02,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "DGS2": {
           "id": "DGS2",
@@ -309,8 +349,8 @@
           "baseValue": 4.85,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "VIXCLS": {
           "id": "VIXCLS",
@@ -319,8 +359,8 @@
           "baseValue": 17.35,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
@@ -329,8 +369,8 @@
           "baseValue": 1338.5,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-23"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-24"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -339,8 +379,8 @@
           "baseValue": 84.52,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-22"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-23"
         }
       },
       "watchLevels": [
@@ -350,9 +390,13 @@
           "thresholds": [
             5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "달러/원 1,340원",
@@ -360,9 +404,13 @@
           "thresholds": [
             1340
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-23",
-          "baseValue": 1338.5
+          "baseValue": 1338.5,
+          "checkedThroughDate": "2026-12-24",
+          "min": 1338.5,
+          "max": 1338.5,
+          "touchedThresholds": []
         },
         {
           "text": "SOXX 지수 방향성",
@@ -382,9 +430,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-23",
-          "baseValue": 1338.5
+          "baseValue": 1338.5,
+          "checkedThroughDate": "2026-12-24",
+          "min": 1338.5,
+          "max": 1338.5,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 20선",
@@ -392,9 +444,13 @@
           "thresholds": [
             20
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 17.35
+          "baseValue": 17.35,
+          "checkedThroughDate": "2026-12-23",
+          "min": 15.68,
+          "max": 15.68,
+          "touchedThresholds": []
         },
         {
           "text": "미 국채 10년물 4.50%",
@@ -402,9 +458,13 @@
           "thresholds": [
             4.5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "장단기 금리차 0.15%p",
@@ -431,9 +491,13 @@
             4.5,
             5
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-22",
-          "baseValue": 5.02
+          "baseValue": 5.02,
+          "checkedThroughDate": "2026-12-23",
+          "min": 5.03,
+          "max": 5.03,
+          "touchedThresholds": []
         },
         {
           "text": "설비투자(CAPEX) 증가율",
