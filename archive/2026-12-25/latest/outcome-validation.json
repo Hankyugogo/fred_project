@@ -4,10 +4,10 @@
   "briefingTitle": "[데일리 마감] 미 증시 동반 강세… 장기금리 5.04% 부담 속 지수 방어",
   "sourceRunId": "20261224T223419047Z",
   "sourceGeneratedAt": "2026-12-24T22:33:41.443Z",
-  "validatedAt": "2026-12-24T22:34:19.329Z",
-  "validationRunId": "20261224T223419243Z",
+  "validatedAt": "2026-12-25T22:15:54.306Z",
+  "validationRunId": "20261225T221554220Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-24T22:34:04.786Z",
+    "macroHistoryGeneratedAt": "2026-12-25T22:15:37.337Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -114,10 +114,12 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-25",
           "baseValue": 1334,
+          "targetDate": "2026-12-26",
+          "actualValue": 1340,
           "horizonSessions": 1,
-          "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-25"
+          "absoluteChange": 6,
+          "percentChange": 0.4498,
+          "status": "complete"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -147,9 +149,13 @@
           "thresholds": [
             1330
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-25",
-          "baseValue": 1334
+          "baseValue": 1334,
+          "checkedThroughDate": "2026-12-26",
+          "min": 1340,
+          "max": 1340,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 15.00선",
@@ -177,9 +183,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-25",
-          "baseValue": 1334
+          "baseValue": 1334,
+          "checkedThroughDate": "2026-12-26",
+          "min": 1340,
+          "max": 1340,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 외국인 순매수 강도",
@@ -328,8 +338,8 @@
           "baseValue": 1334,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 0,
-          "latestHistoryDate": "2026-12-25"
+          "availableFutureSessions": 1,
+          "latestHistoryDate": "2026-12-26"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -359,9 +369,13 @@
           "thresholds": [
             1330
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-25",
-          "baseValue": 1334
+          "baseValue": 1334,
+          "checkedThroughDate": "2026-12-26",
+          "min": 1340,
+          "max": 1340,
+          "touchedThresholds": []
         },
         {
           "text": "VIX 15.00선",
@@ -389,9 +403,13 @@
           "thresholds": [
             1350
           ],
-          "status": "pending",
+          "status": "not_touched",
           "baseDate": "2026-12-25",
-          "baseValue": 1334
+          "baseValue": 1334,
+          "checkedThroughDate": "2026-12-26",
+          "min": 1340,
+          "max": 1340,
+          "touchedThresholds": []
         },
         {
           "text": "코스피 외국인 순매수 강도",
