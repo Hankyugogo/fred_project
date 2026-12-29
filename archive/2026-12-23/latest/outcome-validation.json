@@ -4,10 +4,10 @@
   "briefingTitle": "[데일리 마감] 다우 0.04% 내림세 그쳐… 장기금리 5% 상회 부담",
   "sourceRunId": "20261222T223240226Z",
   "sourceGeneratedAt": "2026-12-22T22:32:00.255Z",
-  "validatedAt": "2026-12-28T22:32:36.067Z",
-  "validationRunId": "20261228T223235942Z",
+  "validatedAt": "2026-12-29T22:20:07.112Z",
+  "validationRunId": "20261229T222007035Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-28T22:32:18.153Z",
+    "macroHistoryGeneratedAt": "2026-12-29T22:19:16.097Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -138,11 +138,11 @@
           "label": "WTI 유가",
           "baseDate": "2026-12-22",
           "baseValue": 84.52,
-          "targetDate": "2026-12-28",
-          "actualValue": 80.12,
+          "targetDate": "2026-12-29",
+          "actualValue": 78.75,
           "horizonSessions": 1,
-          "absoluteChange": -4.4,
-          "percentChange": -5.2059,
+          "absoluteChange": -5.77,
+          "percentChange": -6.8268,
           "status": "complete"
         }
       },
@@ -309,8 +309,8 @@
           "baseValue": 7318.07,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -319,8 +319,8 @@
           "baseValue": 24745.98,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "DJIA": {
           "id": "DJIA",
@@ -329,8 +329,8 @@
           "baseValue": 49781.23,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "DGS10": {
           "id": "DGS10",
@@ -339,8 +339,8 @@
           "baseValue": 5.02,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "DGS2": {
           "id": "DGS2",
@@ -349,8 +349,8 @@
           "baseValue": 4.85,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "VIXCLS": {
           "id": "VIXCLS",
@@ -359,8 +359,8 @@
           "baseValue": 17.35,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 3,
-          "latestHistoryDate": "2026-12-28"
+          "availableFutureSessions": 4,
+          "latestHistoryDate": "2026-12-29"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
@@ -370,7 +370,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 2,
-          "latestHistoryDate": "2026-12-29"
+          "latestHistoryDate": "2026-12-30"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -380,7 +380,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-28"
+          "latestHistoryDate": "2026-12-29"
         }
       },
       "watchLevels": [
@@ -393,9 +393,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-22",
           "baseValue": 5.02,
-          "checkedThroughDate": "2026-12-28",
+          "checkedThroughDate": "2026-12-29",
           "min": 5.03,
-          "max": 5.04,
+          "max": 5.07,
           "touchedThresholds": []
         },
         {
@@ -404,15 +404,13 @@
           "thresholds": [
             1340
           ],
-          "status": "touched",
+          "status": "not_touched",
           "baseDate": "2026-12-23",
           "baseValue": 1338.5,
-          "checkedThroughDate": "2026-12-29",
-          "min": 1333.06,
-          "max": 1340,
-          "touchedThresholds": [
-            1340
-          ]
+          "checkedThroughDate": "2026-12-30",
+          "min": 1333,
+          "max": 1333.06,
+          "touchedThresholds": []
         },
         {
           "text": "SOXX 지수 방향성",
@@ -435,9 +433,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-23",
           "baseValue": 1338.5,
-          "checkedThroughDate": "2026-12-29",
-          "min": 1333.06,
-          "max": 1340,
+          "checkedThroughDate": "2026-12-30",
+          "min": 1333,
+          "max": 1333.06,
           "touchedThresholds": []
         },
         {
@@ -449,7 +447,7 @@
           "status": "not_touched",
           "baseDate": "2026-12-22",
           "baseValue": 17.35,
-          "checkedThroughDate": "2026-12-28",
+          "checkedThroughDate": "2026-12-29",
           "min": 14.82,
           "max": 15.68,
           "touchedThresholds": []
@@ -463,9 +461,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-22",
           "baseValue": 5.02,
-          "checkedThroughDate": "2026-12-28",
+          "checkedThroughDate": "2026-12-29",
           "min": 5.03,
-          "max": 5.04,
+          "max": 5.07,
           "touchedThresholds": []
         },
         {
@@ -496,9 +494,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-22",
           "baseValue": 5.02,
-          "checkedThroughDate": "2026-12-28",
+          "checkedThroughDate": "2026-12-29",
           "min": 5.03,
-          "max": 5.04,
+          "max": 5.07,
           "touchedThresholds": []
         },
         {
