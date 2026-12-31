@@ -1,0 +1,122 @@
+{
+  "reportDate": "2027-01-01",
+  "runId": "20261231T223248020Z",
+  "archivedAt": "2026-12-31T22:32:48.020Z",
+  "generatedAt": "2026-12-31T22:32:11.418Z",
+  "latestPath": "archive/2027-01-01/latest",
+  "runPath": "archive/2027-01-01/runs/20261231T223248020Z",
+  "reportCalendar": {
+    "reportDate": "2027-01-01",
+    "reportTimeZone": "Asia/Seoul",
+    "generatedAt": "2026-12-31T22:32:11.418Z",
+    "usEquityReferenceDate": "2026-12-31",
+    "latestUsEquityDate": "2026-12-31",
+    "usEquityStatus": "prior-session",
+    "usEquityIntraday": false,
+    "usEquitySession": {
+      "generatedAtEastern": "2026-12-31 17:32",
+      "sessionDate": "2026-12-31",
+      "sessionOpen": true,
+      "earlyClose": false,
+      "regularClose": "16:00",
+      "intraday": false
+    },
+    "hasSplitUsEquityDates": false,
+    "koreaMarketReferenceDate": "2026-12-30",
+    "rateReferenceDate": "2026-12-30",
+    "volatilityReferenceDate": "2026-12-31",
+    "fxReferenceDate": "2027-01-01",
+    "commodityReferenceDate": "2026-12-31",
+    "observations": {
+      "usEquities": {
+        "SP500": "2026-12-31",
+        "NASDAQCOM": "2026-12-31",
+        "DJIA": "2026-12-31"
+      },
+      "koreaMarkets": {
+        "KOSPI": "2026-12-30",
+        "KOSDAQ": "2026-12-30"
+      },
+      "rates": {
+        "DGS2": "2026-12-30",
+        "DGS10": "2026-12-30"
+      },
+      "volatility": {
+        "VIXCLS": "2026-12-31"
+      },
+      "fx": {
+        "DEXKOUS": "2027-01-01",
+        "DTWEXBGS": "2026-12-24",
+        "DEXJPUS": "2027-01-01"
+      },
+      "commodities": {
+        "DCOILWTICO": "2026-12-31",
+        "DCOILBRENTEU": "2026-12-31"
+      }
+    },
+    "note": "한국시간 2027-01-01 발행본의 미국 주식 기준일은 2026-12-31다. 같은 달력일의 미국 정규장 종가는 한국시간 다음 새벽 이후에 확정된다."
+  },
+  "files": [
+    {
+      "source": "data/market-snapshot.json",
+      "archivedAs": "market-snapshot.json",
+      "bytes": 30234
+    },
+    {
+      "source": "data/briefings.json",
+      "archivedAs": "briefings.json",
+      "bytes": 10709209
+    },
+    {
+      "source": "data/news-digest.json",
+      "archivedAs": "news-digest.json",
+      "bytes": 73299
+    },
+    {
+      "source": "data/yahoo-snapshot.json",
+      "archivedAs": "yahoo-snapshot.json",
+      "bytes": 1127
+    },
+    {
+      "source": "data/stooq-snapshot.json",
+      "archivedAs": "stooq-snapshot.json",
+      "bytes": 1475
+    },
+    {
+      "source": "data/market-supplements.json",
+      "archivedAs": "market-supplements.json",
+      "bytes": 7995
+    },
+    {
+      "source": "data/watchlist-prices.json",
+      "archivedAs": "watchlist-prices.json",
+      "bytes": 229404
+    },
+    {
+      "source": "data/stock-watchlist.json",
+      "archivedAs": "stock-watchlist.json",
+      "bytes": 212071
+    },
+    {
+      "source": "data/macro-history.json",
+      "archivedAs": "macro-history.json",
+      "bytes": 538364
+    },
+    {
+      "source": "generated",
+      "archivedAs": "briefing.json",
+      "bytes": 37683
+    },
+    {
+      "source": "posts/2027-01-01.md",
+      "archivedAs": "briefing.md",
+      "bytes": 16993
+    },
+    {
+      "source": "reports/2027-01-01.html",
+      "archivedAs": "report.html",
+      "bytes": 247754
+    }
+  ],
+  "note": "latest is overwritten by the newest run for this report date; runs/* keeps each generated copy."
+}

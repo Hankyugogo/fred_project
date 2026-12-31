@@ -4,10 +4,10 @@
   "briefingTitle": "미 증시 동반 약세, 금리와 변동성 부담 점검",
   "sourceRunId": "20261229T222006742Z",
   "sourceGeneratedAt": "2026-12-29T22:18:53.790Z",
-  "validatedAt": "2026-12-30T22:28:02.528Z",
-  "validationRunId": "20261230T222802415Z",
+  "validatedAt": "2026-12-31T22:32:48.410Z",
+  "validationRunId": "20261231T223248271Z",
   "basis": {
-    "macroHistoryGeneratedAt": "2026-12-30T22:27:32.061Z",
+    "macroHistoryGeneratedAt": "2026-12-31T22:32:33.743Z",
     "macroHistoryRange": "~14mo",
     "note": "Directional follow-through check. This evaluates whether later market data aligned with the report's stated risk framing; it is not a trading P/L backtest."
   },
@@ -126,11 +126,11 @@
           "label": "달러/원 환율",
           "baseDate": "2026-12-30",
           "baseValue": 1333,
-          "targetDate": "2026-12-31",
-          "actualValue": 1336.5,
+          "targetDate": "2027-01-01",
+          "actualValue": 1333,
           "horizonSessions": 1,
-          "absoluteChange": 3.5,
-          "percentChange": 0.2626,
+          "absoluteChange": 0,
+          "percentChange": 0,
           "status": "complete"
         },
         "DCOILWTICO": {
@@ -138,11 +138,11 @@
           "label": "WTI 유가",
           "baseDate": "2026-12-29",
           "baseValue": 78.75,
-          "targetDate": "2026-12-30",
-          "actualValue": 77.45,
+          "targetDate": "2026-12-31",
+          "actualValue": 80.64,
           "horizonSessions": 1,
-          "absoluteChange": -1.3,
-          "percentChange": -1.6508,
+          "absoluteChange": 1.89,
+          "percentChange": 2.4,
           "status": "complete"
         }
       },
@@ -200,9 +200,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-30",
           "baseValue": 1333,
-          "checkedThroughDate": "2026-12-31",
-          "min": 1336.5,
-          "max": 1336.5,
+          "checkedThroughDate": "2027-01-01",
+          "min": 1333,
+          "max": 1333,
           "touchedThresholds": []
         },
         {
@@ -214,9 +214,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-30",
           "baseValue": 1333,
-          "checkedThroughDate": "2026-12-31",
-          "min": 1336.5,
-          "max": 1336.5,
+          "checkedThroughDate": "2027-01-01",
+          "min": 1333,
+          "max": 1333,
           "touchedThresholds": []
         },
         {
@@ -334,8 +334,8 @@
           "baseValue": 7393.4,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-30"
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-31"
         },
         "NASDAQCOM": {
           "id": "NASDAQCOM",
@@ -344,8 +344,8 @@
           "baseValue": 24936.33,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-30"
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-31"
         },
         "DJIA": {
           "id": "DJIA",
@@ -354,8 +354,8 @@
           "baseValue": 50455.94,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-30"
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-31"
         },
         "DGS10": {
           "id": "DGS10",
@@ -384,8 +384,8 @@
           "baseValue": 15.55,
           "horizonSessions": 5,
           "status": "pending",
-          "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-30"
+          "availableFutureSessions": 2,
+          "latestHistoryDate": "2026-12-31"
         },
         "DEXKOUS": {
           "id": "DEXKOUS",
@@ -395,7 +395,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-31"
+          "latestHistoryDate": "2027-01-01"
         },
         "DCOILWTICO": {
           "id": "DCOILWTICO",
@@ -405,7 +405,7 @@
           "horizonSessions": 5,
           "status": "pending",
           "availableFutureSessions": 1,
-          "latestHistoryDate": "2026-12-30"
+          "latestHistoryDate": "2026-12-31"
         }
       },
       "watchLevels": [
@@ -432,9 +432,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-29",
           "baseValue": 15.55,
-          "checkedThroughDate": "2026-12-30",
+          "checkedThroughDate": "2026-12-31",
           "min": 16.82,
-          "max": 16.82,
+          "max": 17.69,
           "touchedThresholds": []
         },
         {
@@ -446,8 +446,8 @@
           "status": "touched",
           "baseDate": "2026-12-29",
           "baseValue": 24936.33,
-          "checkedThroughDate": "2026-12-30",
-          "min": 24729.82,
+          "checkedThroughDate": "2026-12-31",
+          "min": 24493.17,
           "max": 24729.82,
           "touchedThresholds": [
             24936
@@ -462,9 +462,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-30",
           "baseValue": 1333,
-          "checkedThroughDate": "2026-12-31",
-          "min": 1336.5,
-          "max": 1336.5,
+          "checkedThroughDate": "2027-01-01",
+          "min": 1333,
+          "max": 1333,
           "touchedThresholds": []
         },
         {
@@ -476,9 +476,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-30",
           "baseValue": 1333,
-          "checkedThroughDate": "2026-12-31",
-          "min": 1336.5,
-          "max": 1336.5,
+          "checkedThroughDate": "2027-01-01",
+          "min": 1333,
+          "max": 1333,
           "touchedThresholds": []
         },
         {
@@ -550,9 +550,9 @@
           "status": "not_touched",
           "baseDate": "2026-12-29",
           "baseValue": 15.55,
-          "checkedThroughDate": "2026-12-30",
+          "checkedThroughDate": "2026-12-31",
           "min": 16.82,
-          "max": 16.82,
+          "max": 17.69,
           "touchedThresholds": []
         }
       ]
