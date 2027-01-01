@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:32:30.765Z",
+  "generatedAt": "2027-01-01T22:22:12.882Z",
   "title": "관심 종목 매크로·마이크로 분석",
   "description": "관심 목록은 코스피지수, 코스피 인버스 레버리지 ETF, NVIDIA, SK하이닉스, 삼성전자로 구성한다.",
   "source": {
@@ -7,12 +7,12 @@
     "briefingsPath": "data/briefings.json",
     "priceHistoryPath": "data/watchlist-prices.json",
     "configPath": "config/watchlist-stocks.json",
-    "snapshotGeneratedAt": "2026-12-31T22:32:11.418Z",
-    "latestBriefingDate": "2027-01-01",
-    "priceHistoryGeneratedAt": "2026-12-31T22:32:30.518Z"
+    "snapshotGeneratedAt": "2027-01-01T22:21:53.163Z",
+    "latestBriefingDate": "2027-01-02",
+    "priceHistoryGeneratedAt": "2027-01-01T22:22:12.646Z"
   },
   "macroBackdrop": {
-    "reportDate": "2027-01-01",
+    "reportDate": "2027-01-02",
     "title": "동반 약세, 10년물 5.06% · VIX 17.69",
     "summary": "미국 증시는 완만한 조정을 받았다. S&P500지수는 -0.90%, 나스닥 종합지수는 -0.96%, 다우존스30 산업평균지수는 -0.88%를 기록했다. S&P500, 나스닥, 다우가 모두 밀리며 위험 회피 심리가 지수 전반에 반영됐다. 주가는 밀렸지만 변동성 급등은 동반되지 않아 구조적 흐름의 훼손보다 속도 조절 성격이 강한 것으로 평가된다. 미 국채 10년물 금리는 5.06%로 주가 밸류에이션 부담이 큰 구간이다. 금리가 더 오를 경우 성장주의 금리 부담이 한층 커질 가능성이 있다. 미 국채 10년물 금리는 유효 연방기금금리(EFFR)보다 +0.92%p 높아 장기 자금 조달 부담이 남아 있다. 이번 브리핑의 주요 시계열은 허용 범위 안의 기준일을 유지해 자료 기반 해석에 큰 제약이 없다. 오늘 뉴스 흐름은 정책/연준, 매크로 지표, 시장 반응 축을 우선 확인해야 한다.",
     "signals": [
@@ -39,8 +39,8 @@
       },
       {
         "label": "달러/원",
-        "value": "1333원",
-        "change": "-0.26%",
+        "value": "1334원",
+        "change": "-0.19%",
         "tone": "up",
         "note": "외국인 매매와 환율 민감 업종의 핵심 변수다."
       }
@@ -2992,57 +2992,50 @@
         "수출 규제와 공급망 제약은 매출 가시성을 흔들 수 있다."
       ],
       "quote": {
-        "price": 136.67,
-        "changePercent": -2.46,
+        "price": 134.85,
+        "changePercent": -1.33,
         "currency": "USD",
         "source": "watchlist-prices"
       },
-      "price": 136.67,
-      "changePercent": -2.46,
+      "price": 134.85,
+      "changePercent": -1.33,
       "macroScore": 43,
       "macroTone": "중립",
       "macroToneClass": "neutral",
       "sectorSignal": null,
       "technical": {
         "status": "ready",
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "source": "nasdaq-historical",
         "sourceUrl": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
         "historyLength": 251,
-        "score": 22,
+        "score": 24,
         "tone": "하방 경계",
         "toneClass": "negative",
-        "summary": "하방 경계 신호다. 20거래일 수익률 -12.77%, RSI 53.3, 60일 추세 -42.79% 기준으로 판단했다.",
+        "summary": "하방 경계 신호다. 20거래일 수익률 -11.12%, RSI 58.8, 60일 추세 -43.63% 기준으로 판단했다.",
         "indicators": {
-          "close": 136.67,
-          "return1d": -2.46,
-          "return5d": 1.29,
-          "return20d": -12.77,
-          "return60d": -42.79,
-          "ma20": 135.525,
-          "ma60": 173.1958,
-          "ma120": 195.1166,
-          "rsi14": 53.3,
-          "macd": -5.7118,
-          "macdSignal": -8.6685,
-          "macdHistogram": 2.9567,
-          "dailyVolatility20d": 4.25,
-          "annualVolatility20d": 67.5,
-          "slope60d": -42.79,
-          "drawdown120d": -42.87,
+          "close": 134.85,
+          "return1d": -1.33,
+          "return5d": -4.23,
+          "return20d": -11.12,
+          "return60d": -43.63,
+          "ma20": 134.6815,
+          "ma60": 171.456,
+          "ma120": 194.5442,
+          "rsi14": 58.8,
+          "macd": -5.5384,
+          "macdSignal": -8.0425,
+          "macdHistogram": 2.504,
+          "dailyVolatility20d": 4.22,
+          "annualVolatility20d": 66.92,
+          "slope60d": -43.63,
+          "drawdown120d": -43.63,
           "support20d": 118.25,
-          "resistance20d": 153.43,
-          "volumeRatio20d": 0.63
+          "resistance20d": 152.33,
+          "volumeRatio20d": 0.57
         },
         "chart": {
           "points": [
-            {
-              "date": "2026-04-15",
-              "close": 198.87,
-              "ma20": 179.385,
-              "ma60": 183.1498,
-              "volume": 185338400
-            },
             {
               "date": "2026-04-16",
               "close": 198.35,
@@ -4295,6 +4288,13 @@
               "ma20": 135.525,
               "ma60": 173.1958,
               "volume": 158078700
+            },
+            {
+              "date": "2026-12-31",
+              "close": 134.85,
+              "ma20": 134.6815,
+              "ma60": 171.456,
+              "volume": 141320400
             }
           ]
         }
@@ -4324,7 +4324,7 @@
         ]
       },
       "forecast": {
-        "score": 31,
+        "score": 33,
         "toneClass": "negative",
         "confidence": "보통",
         "confidenceNote": "가격 이력과 일일 매크로 스냅샷만 반영한다.",
@@ -4332,17 +4332,17 @@
         "horizons": [
           {
             "label": "1주",
-            "expectedReturnPct": -3.78,
-            "upProbabilityPct": 39,
-            "rangeLowPct": -6.26,
-            "rangeHighPct": 6.26
+            "expectedReturnPct": -3.36,
+            "upProbabilityPct": 40,
+            "rangeLowPct": -5.71,
+            "rangeHighPct": 5.71
           },
           {
             "label": "1개월",
-            "expectedReturnPct": -13.94,
-            "upProbabilityPct": 35,
-            "rangeLowPct": -16.77,
-            "rangeHighPct": 16.77
+            "expectedReturnPct": -12.29,
+            "upProbabilityPct": 36,
+            "rangeLowPct": -15.12,
+            "rangeHighPct": 15.12
           }
         ]
       },
